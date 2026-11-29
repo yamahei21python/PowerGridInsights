@@ -1,140 +1,10 @@
 [
   {
-    "topic_name": "滋賀県米原市の系統用蓄電池「米原湖東蓄電所」の商業運転開始",
+    "topic_name": "グリーンエナジー蓄電所開発",
     "article_ids": [
-      37978,
-      294371
-    ],
-    "articles": [
-      {
-        "id": 37978,
-        "title": "国内最大548MWhの蓄電所、米原市に稼働へ - ニュース - メガソーラービジネス plus - 日経BP",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qY0N0LXhmcHgwdXJFNTQxbjJIZzFsNVdiazVaQjZrZS04N0lPdi1fVjkwSy13dXhrMjIxd2EyMlBqVDBtakxTby1TY0FBLUU5VF91OTBSaFpKX0xaRXk4b3NPWmFCeUdFbXpYaUZYVnVtaThS?oc=5",
-        "published": "Fri, 27 Nov 2026 13:31:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5qY0N0LXhmcHgwdXJFNTQxbjJIZzFsNVdiazVaQjZrZS04N0lPdi1fVjkwSy13dXhrMjIxd2EyMlBqVDBtakxTby1TY0FBLUU5VF91OTBSaFpKX0xaRXk4b3NPWmFCeUdFbXpYaUZYVnVtaThS?oc=5\" target=\"_blank\">国内最大548MWhの蓄電所、米原市に稼働へ - ニュース - メガソーラービジネス plus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BP</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Project",
-        "reason": "国内最大級の蓄電所稼働は重要な市場動向",
-        "score": 90,
-        "is_highly_important": true
-      },
-      {
-        "id": 294371,
-        "title": "テスラ製の大型蓄電池140台が滋賀・米原に 約5万世帯の1日分を蓄える国内最大級の蓄電所、12月1日稼働へ - 再都市化",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rNHNZVmdHaktZd2JvX2ZyUTdqMlplOVYtMlJmRVI1b1pNOHY5S3NGQzhMMEFIUTEtZHdlOTBWeDktN05GV3daU1p6U3J6ZlVZZW1qa2JsemtBdWJoNUE?oc=5",
-        "published": "Thu, 26 Nov 2026 21:00:15 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rNHNZVmdHaktZd2JvX2ZyUTdqMlplOVYtMlJmRVI1b1pNOHY5S3NGQzhMMEFIUTEtZHdlOTBWeDktN05GV3daU1p6U3J6ZlVZZW1qa2JsemtBdWJoNUE?oc=5\" target=\"_blank\">テスラ製の大型蓄電池140台が滋賀・米原に 約5万世帯の1日分を蓄える国内最大級の蓄電所、12月1日稼働へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">再都市化</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Project",
-        "reason": "米原蓄電所の詳細スペック",
-        "score": 80,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": true,
-    "analysis": {
-      "summary_points": [
-        "国内最大級となる出力134MW/容量548MWhの系統用蓄電池が稼働、テスラ製「Megapack」を採用し4.1時間の長時間放電を実現",
-        "「長期脱炭素電源オークション」を収益の核とし、20年間の固定収入で投資回収の予見性を担保する事業モデルを確立",
-        "廃棄物最終処分場跡地の有効活用やEPCに東芝プラントシステムを起用するなど、土地選定から施工まで最適化された国内ロールモデル"
-      ],
-      "insight": "本案件は、単なる容量の拡大以上に「長期脱炭素オークション」による収益の安定化が肝です。収益の約9割を還付する制約はあるものの、卸電力市場のボラティリティに過度に依存せず、インフラとして20年間の長期的キャッシュフローを確保した点は、日本市場における系統用蓄電池の投資適格性を決定づける重要な転換点と言えます。"
-    }
-  },
-  {
-    "topic_name": "エリーパワーとスズキによる定置用リチウムイオン電池の国内生産計画",
-    "article_ids": [
-      403432,
-      826559,
-      865682,
-      907483
-    ],
-    "articles": [
-      {
-        "id": 403432,
-        "title": "静岡・湖西に蓄電池生産拠点、29年10月稼働 - LOGISTICS TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zMWNTYlFEVWkxalg0M1FraG83S2xEU1NLTE1TVHdFT0VYSGhjbTI4TFVjM3lfQ0kzd05BMTIxcUl0cWFIX3YxN3JR?oc=5",
-        "published": "Fri, 27 Nov 2026 06:34:19 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zMWNTYlFEVWkxalg0M1FraG83S2xEU1NLTE1TVHdFT0VYSGhjbTI4TFVjM3lfQ0kzd05BMTIxcUl0cWFIX3YxN3JR?oc=5\" target=\"_blank\">静岡・湖西に蓄電池生産拠点、29年10月稼働</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGISTICS TODAY</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Industry",
-        "reason": "生産拠点新設による供給網への影響",
-        "score": 75,
-        "is_highly_important": true
-      },
-      {
-        "id": 826559,
-        "title": "【脱・中国依存】スズキが約447億円投じLFP電池を国内自製へ！BYD調達を見直し2029年稼働 - MSRweb",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OQVJkVVFHSS1BaENVYlJPNGhEdi1XMzJ6WkFleEV3U0xhb2Q1cDVCZ1NBbUFaMWl6TVRPRVRSRHcwRWhsd09z?oc=5",
-        "published": "Fri, 27 Nov 2026 02:00:22 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OQVJkVVFHSS1BaENVYlJPNGhEdi1XMzJ6WkFleEV3U0xhb2Q1cDVCZ1NBbUFaMWl6TVRPRVRSRHcwRWhsd09z?oc=5\" target=\"_blank\">【脱・中国依存】スズキが約447億円投じLFP電池を国内自製へ！BYD調達を見直し2029年稼働</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MSRweb</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Industry",
-        "reason": "電池の国内自製化は産業戦略上重要",
-        "score": 90,
-        "is_highly_important": true
-      },
-      {
-        "id": 865682,
-        "title": "【LFP】エリーパワーとスズキ、定置用リチウムイオン電池の開発・量産に向け「蓄電池に係る供給確保計画」が経済産業省に認定 - www.ctiweb.co.jp",
-        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPaEp4UVltRjlWTG41S3ZPOFhkNHhZbGM1WEVubXFOME55dGVEWFFVWWg4bkJpUkhMbmgxSEZQcl94OUR4bXNSZ2RlWkFZMkVwcDcyaUc0eFVhcEUwVThRblQ4RjdiRW1CT0lBa2VoSVN2THF0MzRFaVo3RUNtNEtkSzRRUlV1WnQyY0phVmRVbGpLTHJLS3Z6bUJtaUkwWVpmaHpFV2VvaHZMa1gwNzdLeDQyUUFqVmtMM2JNdjNSZ1plSV9WYWp3S01BNkh1TThHXzJLUVB3UXY0SXlkTEdmcHdPVUhqRzFFNU1uLUZWMnYzTWQ2U1BmOEhrZ2VYRF90ay10TF8ySzBESS05SlcwSGdvQ1lDRTlVVk1TOGxXRktQWkQzWUs2YkpISi1rWGZiMC1CX3BIVTZrektLQlk0MjhvZTdiQ0FFeW80SHNwdllpSGZPOWc?oc=5",
-        "published": "Fri, 27 Nov 2026 07:42:49 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gJBVV95cUxPaEp4UVltRjlWTG41S3ZPOFhkNHhZbGM1WEVubXFOME55dGVEWFFVWWg4bkJpUkhMbmgxSEZQcl94OUR4bXNSZ2RlWkFZMkVwcDcyaUc0eFVhcEUwVThRblQ4RjdiRW1CT0lBa2VoSVN2THF0MzRFaVo3RUNtNEtkSzRRUlV1WnQyY0phVmRVbGpLTHJLS3Z6bUJtaUkwWVpmaHpFV2VvaHZMa1gwNzdLeDQyUUFqVmtMM2JNdjNSZ1plSV9WYWp3S01BNkh1TThHXzJLUVB3UXY0SXlkTEdmcHdPVUhqRzFFNU1uLUZWMnYzTWQ2U1BmOEhrZ2VYRF90ay10TF8ySzBESS05SlcwSGdvQ1lDRTlVVk1TOGxXRktQWkQzWUs2YkpISi1rWGZiMC1CX3BIVTZrektLQlk0MjhvZTdiQ0FFeW80SHNwdl",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Industry",
-        "reason": "国の供給確保計画認定に関する公的情報",
-        "score": 90,
-        "is_highly_important": true
-      },
-      {
-        "id": 907483,
-        "title": "エリーパワーとスズキがリチウムイオン電池工場を建設、2029年10月に生産開始（MONOist） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMdjk0NkFKZjRseEYwRllOTV9NUFpmdHE0WUxLQThyTzUtd1FKSmR3WGtiT2hHTmZ2aEFsQURFQXlOX3l3TFhaWnlnRUNpWGxKb2NZWnFLNmF4elpEQ1A3bDdmcGc0UlBjUmxZZ3RtRlU3LUlBN1JvWWNncTVuT3c?oc=5",
-        "published": "Fri, 27 Nov 2026 03:45:14 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBMdjk0NkFKZjRseEYwRllOTV9NUFpmdHE0WUxLQThyTzUtd1FKSmR3WGtiT2hHTmZ2aEFsQURFQXlOX3l3TFhaWnlnRUNpWGxKb2NZWnFLNmF4elpEQ1A3bDdmcGc0UlBjUmxZZ3RtRlU3LUlBN1JvWWNncTVuT3c?oc=5\" target=\"_blank\">エリーパワーとスズキがリチウムイオン電池工場を建設、2029年10月に生産開始（MONOist）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Industry",
-        "reason": "国内生産拠点建設の要点",
-        "score": 85,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": true,
-    "analysis": {
-      "summary_points": [
-        "経済安全保障推進法に基づき、スズキとエリーパワーがLFP電池の国内生産拠点を静岡県湖西市に整備（2029年10月稼働）。",
-        "定置用と車載用を同一設計とする「デュアルユース」戦略を採用し、リパーパス（再利用）を前提とした循環モデルを構築。",
-        "総投資額447億円に対し、政府が最大187億円を助成。BYD等への外部依存から脱却し、コスト競争力と調達の安定性を両立させる。"
-      ],
-      "insight": "本件の本質は、単なる国内生産回帰ではなく「定置用と車載用の設計統合」による電池ライフサイクル価値の最大化にある。スズキの小型車向け生産ノウハウとエリーパワーのLFP長寿命技術の融合は、EVコスト低減の切り札となり得る。ただし、0.48GWhという生産規模はグローバルなメガファクトリーと比較して小規模であり、今後、国内での歩留まり改善と補助金終了後も自律可能なエコシステムを構築できるかが勝敗を分ける。"
-    }
-  },
-  {
-    "topic_name": "蓄電所事業22府県へ拡大",
-    "article_ids": [
-      528730,
       134026
     ],
     "articles": [
-      {
-        "id": 528730,
-        "title": "グリーンエナジー&カンパニー、系統用蓄電所が全国22府県に拡大 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9za0NwM1Z2dUM3OUVKS0dRTUZGLS1rckFFckxmUEJjYWJoR3NIRXZuOHcxZUJlcW55VmhxLUhSSFdBVnZOaHgzbzhpTU1pU0VCazQ1bzBDZjNzMzYzSDJ0SFVIQUg5bTExVjlRcw?oc=5",
-        "published": "Thu, 26 Nov 2026 23:26:32 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9za0NwM1Z2dUM3OUVKS0dRTUZGLS1rckFFckxmUEJjYWJoR3NIRXZuOHcxZUJlcW55VmhxLUhSSFdBVnZOaHgzbzhpTU1pU0VCazQ1bzBDZjNzMzYzSDJ0SFVIQUg5bTExVjlRcw?oc=5\" target=\"_blank\">グリーンエナジー&カンパニー、系統用蓄電所が全国22府県に拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Market",
-        "reason": "蓄電所ネットワークの拡大状況",
-        "score": 70,
-        "is_highly_important": false
-      },
       {
         "id": 134026,
         "title": "グリーンエナジーグループ、系統用蓄電所が全国22府県で計41件・約320MWhに。愛知県東郷町の蓄電所、売買契約を締結 - 山陽新聞",
@@ -143,64 +13,200 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wcWU5MFV0SWU5c2k2c0hFUFlReDdSVVN0bkFRaHJBMUxsSmdCZ0tqdVl4NHJBZTF6V0xaYUxrT2FZZDJSMFBSVUphSXhZbklDMUE?oc=5\" target=\"_blank\">グリーンエナジーグループ、系統用蓄電所が全国22府県で計41件・約320MWhに。愛知県東郷町の蓄電所、売買契約を締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market",
-        "reason": "蓄電所建設の地域展開数まとめ",
-        "score": 70,
-        "is_highly_important": false
+        "primary_category": "Market Trends",
+        "reason": "事業の全国展開状況を示す具体的な実績データであり有益。",
+        "score": 75,
+        "is_highly_important": true
       }
     ],
-    "is_grouped": true,
+    "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "系統用蓄電所の開発規模が全国22府県、計41件・合計320MWhに到達",
-        "愛知県東郷町の蓄電所（1,999kW/8,146.8kWh）を中部地方の企業へ売却",
-        "2029年4月期までに累計1GWhの開発目標を掲げ、事業ポートフォリオを加速"
+        "全国22府県で41件・約320MWhのパイプライン構築によるリスク分散とスケールメリットの獲得",
+        "FIT/FIP依存からの脱却を見据えた、系統用蓄電所の資産流動化（売買）モデルの確立",
+        "2029年までに1GWh達成を掲げ、再エネ調整力市場におけるニッチトップ戦略を加速"
       ],
-      "insight": "同社の強みは、2023年参入という後発ながら開発・施工から売却までを手掛けるアセットライトな循環モデルにある。FIT依存からの脱却を目指す再エネ事業者や蓄電容量を求める企業に対し、開発した案件を出口戦略として提供することで、電力需給調整市場での収益化と開発サイクルを両立させる、極めて現代的かつ効率的なディベロップメント手法と言える。"
+      "insight": "同社はFIT制度に依存しない「売買循環モデル」を確立しつつある。特に2MW未満の小規模分散型蓄電所を多数展開する戦略は、連系手続きや土地確保の柔軟性が高く、地域需給調整市場での収益化に有利だ。今後は単なる開発売却だけでなく、AI需給予測と連動した長期運用収益（バランシング）の精度が真の企業価値を左右する。"
     }
   },
   {
-    "topic_name": "系統用蓄電池の売り案件データ集計",
+    "topic_name": "系統用蓄電池のAI制御による収益最大化",
     "article_ids": [
-      267331,
-      451897
+      422902
     ],
     "articles": [
       {
-        "id": 267331,
-        "title": "蓄電所マーケット、系統用蓄電池の売り案件の一覧を11月22日から登録なしで公開（日英） 11月23日に土地の属性の絞り込みを追加、11月24日時点で281件 - valuepress",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtUS1RZzdreFhwQWhvekh5RXQxcF91VmRmSExwOUUyNk1KNGFDQzVqV1o3Q1dyQnlIajlEaGZOcEI2c1BReHNObzBhTkpzbXg0dHBEaWpFX1BZeGM?oc=5",
-        "published": "Fri, 27 Nov 2026 02:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtUS1RZzdreFhwQWhvekh5RXQxcF91VmRmSExwOUUyNk1KNGFDQzVqV1o3Q1dyQnlIajlEaGZOcEI2c1BReHNObzBhTkpzbXg0dHBEaWpFX1BZeGM?oc=5\" target=\"_blank\">蓄電所マーケット、系統用蓄電池の売り案件の一覧を11月22日から登録なしで公開（日英） 11月23日に土地の属性の絞り込みを追加、11月24日時点で281件</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">valuepress</font>",
+        "id": 422902,
+        "title": "【ネガポジ運用のサービス提供開始】入札量は最大で定格出力の2倍、収益向上が期待できる系統用蓄電池AIアグリゲーション「かせぐり」――価格上限が下がるなか、収益機会を広げる選択肢をグローアップが提供 - Excite エキサイト",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuXzloNnkwVm1jUnBfb2dSRWdKUzREMUdVeGVXeXhHbmluYnBYQkg3b1ctb1N4d0ZZX0daanJwdVRCWTkteU16SGkyZ1pEeXVadEhDcnJ4R0tqakhNcTdMS3NmTDZ4ZWdnRmNiUXJyNnpZX0U?oc=5",
+        "published": "Sat, 28 Nov 2026 16:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBuXzloNnkwVm1jUnBfb2dSRWdKUzREMUdVeGVXeXhHbmluYnBYQkg3b1ctb1N4d0ZZX0daanJwdVRCWTkteU16SGkyZ1pEeXVadEhDcnJ4R0tqakhNcTdMS3NmTDZ4ZWdnRmNiUXJyNnpZX0U?oc=5\" target=\"_blank\">【ネガポジ運用のサービス提供開始】入札量は最大で定格出力の2倍、収益向上が期待できる系統用蓄電池AIアグリゲーション「かせぐり」――価格上限が下がるなか、収益機会を広げる選択肢をグローアップが提供</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market",
-        "reason": "市場案件リストの公開は市場成熟の兆し",
-        "score": 70,
-        "is_highly_important": false
-      },
-      {
-        "id": 451897,
-        "title": "系統用蓄電池（蓄電所）の売り案件260件を管内・電圧・連系の見込みで集計 九州が69件、回答書の工期の中央値は18か月（2026年11月26日時点） - 時事ドットコム",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EODdSd3RnNm04cmdXbDZSaTR5ZmpSVElRVmhWQnV6N0xBMFBvZjBITUJoMHE3VkUzVzZnZ1hIREVmRk5YM3BLd3NiQjhpNWgwTkp1Q1FuWjNzQ0V3RVZZMHAtVklFNEZsd25r?oc=5",
-        "published": "Fri, 27 Nov 2026 02:46:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5EODdSd3RnNm04cmdXbDZSaTR5ZmpSVElRVmhWQnV6N0xBMFBvZjBITUJoMHE3VkUzVzZnZ1hIREVmRk5YM3BLd3NiQjhpNWgwTkp1Q1FuWjNzQ0V3RVZZMHAtVklFNEZsd25r?oc=5\" target=\"_blank\">系統用蓄電池（蓄電所）の売り案件260件を管内・電圧・連系の見込みで集計 九州が69件、回答書の工期の中央値は18か月（2026年11月26日時点）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Market",
-        "reason": "市場の定量的集計は分析価値が高い",
-        "score": 75,
-        "is_highly_important": false
+        "primary_category": "Market Trends",
+        "reason": "系統用蓄電池の収益性改善に関するサービス技術革新であり重要。",
+        "score": 85,
+        "is_highly_important": true
       }
     ],
-    "is_grouped": true,
+    "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "系統用蓄電池の流動性が大幅に向上し、市場情報がオープン化へ移行（登録不要の検索・フィルタリング実装）",
-        "九州・東京・中部エリアが全体の約7割を占め、高圧案件が主流の市場構成",
-        "連系までの工期中央値は18ヶ月。権利譲渡案件は完成渡しより工期が長く、開発難易度の差が明確化"
+        "定格出力の2倍の入札を可能にするネガポジ運用のAI最適化",
+        "容量市場・卸電力市場の価格低下局面における収益性確保の手段",
+        "アグリゲーション技術を通じた系統用蓄電池の運用効率の最大化"
       ],
-      "insight": "本データは蓄電池市場の『情報の非対称性』解消に向けた重要な一歩。特筆すべきは、工期中央値の差異。権利譲渡案件が24.5ヶ月を要する一方、完成渡しが11ヶ月という事実は、開発リスクを取るか、早期キャッシュフローを優先するかの投資選別がよりシビアになることを示唆しています。"
+      "insight": "容量市場の価格低下や卸市場のボラティリティ縮小が懸念される中、単なる充放電の最適化から、ネガポジ運用による実質的な入札容量の拡張へ戦場が移った。AIによる高精度な市場予測と運用アルゴリズムは、もはや収益の『上乗せ』ではなく、蓄電池投資回収における必須の『防衛線』となっている。"
+    }
+  },
+  {
+    "topic_name": "再生可能エネルギー発電所への蓄電池併設",
+    "article_ids": [
+      205098
+    ],
+    "articles": [
+      {
+        "id": 205098,
+        "title": "小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Q19wRk1GYWdVTFA4VG9EZVI0NlhMSmQ2WTJvRVFfTnVmVHMtNVpHTGR5cDRLbkMtNEFoUVB0WlRKajFJVXludG1oMnphaGo1X0E?oc=5",
+        "published": "Fri, 27 Nov 2026 22:59:57 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Q19wRk1GYWdVTFA4VG9EZVI0NlhMSmQ2WTJvRVFfTnVmVHMtNVpHTGR5cDRLbkMtNEFoUVB0WlRKajFJVXludG1oMnphaGo1X0E?oc=5\" target=\"_blank\">小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Regional Info",
+        "reason": "小豆島における再エネ導入案件として地域固有の一次情報。",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "FITからFIPへの移行を見据えた、再生可能エネルギーの経済的価値最大化の先駆け",
+        "卸電力市場と需給調整市場を組み合わせた「マルチユース運用」の実践",
+        "既存の太陽光発電所敷地を活用した、分散型蓄電資産の最適制御モデルの構築"
+      ],
+      "insight": "本案件の肝は、単なる出力制御回避の枠を超え、市場価格連動型のFIP制度下で収益を最大化する『マルチユース戦略』にある。卸市場と需給調整市場の価格差をアルゴリズムで最適充放電するモデルは、今後の再エネ事業者の生存戦略そのものだ。蓄電池を単なるバッファではなく、高度な収益創出エンジンへと昇華させる同社の動きは、今後の蓄電池併設事業のスタンダードとなる。"
+    }
+  },
+  {
+    "topic_name": "蓄電池の研究開発拠点整備",
+    "article_ids": [
+      704052
+    ],
+    "articles": [
+      {
+        "id": 704052,
+        "title": "ＡＩを活用したインフラ制御や蓄電池の研究開発拠点　北九州市若松区の学術研究都市に完成 - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81Tlg1ZFpWNjI5U2x4UjVtTXk4bkRwOWpNaHQ4YVhGUWFxTjRNOGt0UTU3TTE3Qm0zbGNtV2xxRjQwNVpST1lCbEVfV1AxaHljeGNZbEZIM0t5UnF1VXdMUDBLcUxFWjdkamtfVDlOa9IBdEFVX3lxTE83ZmtXT3QyUTBnM2E5OHQ3R3lxdkMtcWg5aVVBelN0dkJvaGFwMjk4X21Xczc2M1BZd0d2UUYzTm9zd0dpcDZicVJ2QW51VVZSa0s4cWJ2dWZ3SThfRFFucDlnOHlrUGc5cWZhWVJRc0NYdk9F?oc=5",
+        "published": "Fri, 27 Nov 2026 18:22:50 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE81Tlg1ZFpWNjI5U2x4UjVtTXk4bkRwOWpNaHQ4YVhGUWFxTjRNOGt0UTU3TTE3Qm0zbGNtV2xxRjQwNVpST1lCbEVfV1AxaHljeGNZbEZIM0t5UnF1VXdMUDBLcUxFWjdkamtfVDlOa9IBdEFVX3lxTE83ZmtXT3QyUTBnM2E5OHQ3R3lxdkMtcWg5aVVBelN0dkJvaGFwMjk4X21Xczc2M1BZd0d2UUYzTm9zd0dpcDZicVJ2QW51VVZSa0s4cWJ2dWZ3SThfRFFucDlnOHlrUGc5cWZhWVJRc0NYdk9F?oc=5\" target=\"_blank\">ＡＩを活用したインフラ制御や蓄電池の研究開発拠点　北九州市若松区の学術研究都市に完成</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Technology",
+        "reason": "研究開発拠点の設立は長期的な技術発展に寄与する重要案件。",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "正興電機製作所が北九州学術研究都市に約51億円を投じR&D拠点を新設",
+        "AIとインフラ監視制御技術を融合させ、次世代蓄電池の開発を加速",
+        "産学官連携による地域主導型の技術開発と社会実装モデルの構築"
+      ],
+      "insight": "インフラ制御の老舗が蓄電池に深く踏み込む点は重要だ。単なる電池開発ではなく、AI制御技術と組み合わせた「最適マネジメントの高度化」が狙いだろう。分散型電源の増加で電力品質の維持が困難になる中、ハード（電池）とソフト（AI制御）をセットで垂直統合的に開発する動きは、今後のグリッド安定化ビジネスの勝敗を分ける鍵となる。"
+    }
+  },
+  {
+    "topic_name": "国産LFP蓄電池の量産計画",
+    "article_ids": [
+      513134
+    ],
+    "articles": [
+      {
+        "id": 513134,
+        "title": "車載と定置の共用設計でリパーパスを前提化。スズキとエリーパワーが湖西市で量産する国産LFP電池の構造（MotorFan） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTNWwyTUJ1UWlzQjZBRTZaYjNhTmZ0dTBSUTNyYm1XdzhYOUZsR0Rfc3Rfb29mYXh4U0F4V2hhb1hRbzhXVFZsemFIdWx5Z09NZnRuTHZ1enRINDZDRVl4Nklpa0NFaGQxYnBrNTJJYXNoM3N0dE10Q3hnUlJhbTQ?oc=5",
+        "published": "Sat, 28 Nov 2026 03:15:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBTNWwyTUJ1UWlzQjZBRTZaYjNhTmZ0dTBSUTNyYm1XdzhYOUZsR0Rfc3Rfb29mYXh4U0F4V2hhb1hRbzhXVFZsemFIdWx5Z09NZnRuTHZ1enRINDZDRVl4Nklpa0NFaGQxYnBrNTJJYXNoM3N0dE10Q3hnUlJhbTQ?oc=5\" target=\"_blank\">車載と定置の共用設計でリパーパスを前提化。スズキとエリーパワーが湖西市で量産する国産LFP電池の構造（MotorFan）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Technology",
+        "reason": "車載・定置共用設計と量産化は技術革新として市場価値が高い。",
+        "score": 88,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "経済安保を梃子にした国産LFPの量産体制構築",
+        "設計段階からの『リパーパス前提化』によるライフサイクルコストの最適化",
+        "車載と定置の共通プラットフォーム化によるサプライチェーンの強靭化"
+      ],
+      "insight": "単なる国産回帰ではなく、車載と定置を跨ぐ共用設計が白眉。従来のリユースの足かせだった『BMS不整合』や『解体工数』を、設計段階から標準化で解消する戦略だ。スズキの軽自動車生産の効率性とエリーパワーの安全性評価を融合させ、蓄電池の残存価値を組み込んだビジネスモデルは、サーキュラーエコノミーにおける国内蓄電池産業の新たな勝ち筋となり得る。"
+    }
+  },
+  {
+    "topic_name": "大規模LFP蓄電池システムの電力網接続",
+    "article_ids": [
+      399852
+    ],
+    "articles": [
+      {
+        "id": 399852,
+        "title": "StarChargeが内モンゴルで1GW/4GWhのLFP蓄電池エネルギー貯蔵システム（BESS）を電力網に接続 - 時事ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKOVJMd1lPaFl1b3JrOEpxcFgxLUhyb1BJUkRraVhORmJtdEJMam9ITEVaWkxVYjRweWVmVk5jZjJZSnhsWmRpV3VrNm1LMUlDbFN3eUlYT254a2Zp?oc=5",
+        "published": "Sat, 28 Nov 2026 06:25:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKOVJMd1lPaFl1b3JrOEpxcFgxLUhyb1BJUkRraVhORmJtdEJMam9ITEVaWkxVYjRweWVmVk5jZjJZSnhsWmRpV3VrNm1LMUlDbFN3eUlYT254a2Zp?oc=5\" target=\"_blank\">StarChargeが内モンゴルで1GW/4GWhのLFP蓄電池エネルギー貯蔵システム（BESS）を電力網に接続</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Large-scale BESS",
+        "reason": "1GW/4GWh規模の大型プロジェクト稼働は市場影響が大きく重要。",
+        "score": 90,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "1GW/4GWhという世界最大級の系統形成型（Grid-forming）LFP蓄電池サイトの稼働",
+        "従来の追従型ではなく、自律的に電圧・周波数を制御するインバータ技術の広域実装",
+        "EV充電大手StarChargeによる垂直統合モデルとSOE（国有企業）との戦略的アライアンス"
+      ],
+      "insight": "単なる大規模蓄電池の設置にとどまらず、系統形成型（GFM）インバータを1GW規模で実装した点が極めて重要だ。これは再エネの出力変動を緩和するだけでなく、系統の慣性を補完し、脱炭素化が進む電力網の安定化を自律的に担う「動的なインフラ」への転換を意味する。中国の国家主導による実装スピードとLFP技術の圧倒的コスト競争力が、世界の電力システム設計の先行指標となるだろう。"
+    }
+  },
+  {
+    "topic_name": "低圧蓄電システムの実証公開",
+    "article_ids": [
+      102377
+    ],
+    "articles": [
+      {
+        "id": 102377,
+        "title": "グリーンエナジー＆カンパニー、低圧蓄電システム「GREEN CHORD」の実機を徳島市に公開 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWMXZLRTBVMngzN05kTEVlbUc0LXpoTlhUQ0VjOFBydDhwejdKSVktUFhrZjdlLWR5LVNpaDZ5V24tMXNCako1T19rM0VLenltY1E?oc=5",
+        "published": "Sat, 28 Nov 2026 11:54:26 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWMXZLRTBVMngzN05kTEVlbUc0LXpoTlhUQ0VjOFBydDhwejdKSVktUFhrZjdlLWR5LVNpaDZ5V24tMXNCako1T19rM0VLenltY1E?oc=5\" target=\"_blank\">グリーンエナジー＆カンパニー、低圧蓄電システム「GREEN CHORD」の実機を徳島市に公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Regional Info",
+        "reason": "徳島市での実機公開という地域的な進展ニュース。",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "低圧系統向け蓄電パッケージ『GREEN CHORD』の実機を徳島に初公開し、再エネ地産地消の解像度を向上",
+        "非常時対応機能を併設し、平時の検証拠点から有事のエネルギー自律拠点への多目的運用モデルを提示",
+        "低圧リソースの市場参入解禁を見越し、営農型太陽光や高圧蓄電まで含む包括的な分散電源ポートフォリオを構築"
+      ],
+      "insight": "低圧蓄電市場は、制度改正による市場参入の道筋が見えた今、スペック競争から『地域防災』と『自家消費モデルの可視化』のフェーズへ移行した。グリーンエナジー社は単なる設備販売に留まらず、実証拠点を通じて地域の合意形成と災害耐性を売ることで、参入障壁となる初期コストへの納得感を醸成する巧みな戦略を展開している。"
     }
   }
 ]
