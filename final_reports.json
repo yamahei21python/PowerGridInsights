@@ -1,372 +1,298 @@
 [
   {
-    "topic_name": "系統用蓄電所の稼働開始および需給調整市場参入",
+    "topic_name": "日本蓄電池株式会社による岐阜県揖斐郡の系統用蓄電施設受電",
     "article_ids": [
-      850963,
-      690282,
-      598907,
-      926736,
-      699072
+      144332,
+      241741
     ],
     "articles": [
       {
-        "id": 690282,
-        "title": "StarChargeが内モンゴルで1GW/4GWhのLFP蓄電池エネルギー貯蔵システム（BESS）を電力網に接続 - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZWXY2MVJKS09LaXhXR1pjN19sQmhvdWt3OXAxOTM1Qll2Z2k5S3prZ2NWMS1HZDJLVkNsNXRyLTl4QXBLVWlPbWh3YXlnYkR5Q2RVSUxUbGFrUE5NdGs2OFVrdDRJUVE?oc=5",
-        "published": "Mon, 30 Nov 2026 01:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZWXY2MVJKS09LaXhXR1pjN19sQmhvdWt3OXAxOTM1Qll2Z2k5S3prZ2NWMS1HZDJLVkNsNXRyLTl4QXBLVWlPbWh3YXlnYkR5Q2RVSUxUbGFrUE5NdGs2OFVrdDRJUVE?oc=5\" target=\"_blank\">StarChargeが内モンゴルで1GW/4GWhのLFP蓄電池エネルギー貯蔵システム（BESS）を電力網に接続</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "id": 144332,
+        "title": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始 - 高崎前橋経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RTkEyRU5IdXZ3eURvQzBUZkFpX3JMRGt4dmVsSnl3a2l0czlIVFM3ek9wb0I3c3I2ZTZqS25yTWtYYU1BZHlfTTNFZHk2UC0zNW05Und3?oc=5",
+        "published": "Thu, 03 Dec 2026 08:26:05 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RTkEyRU5IdXZ3eURvQzBUZkFpX3JMRGt4dmVsSnl3a2l0czlIVFM3ek9wb0I3c3I2ZTZqS25yTWtYYU1BZHlfTTNFZHk2UC0zNW05Und3?oc=5\" target=\"_blank\">【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">高崎前橋経済新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "海外動向",
-        "reason": "大規模蓄電池の系統接続事例",
-        "score": 70,
-        "is_highly_important": true
+        "primary_category": "Project",
+        "reason": "系統用蓄電所の稼働に関する地域固有の情報。",
+        "score": 75,
+        "is_highly_important": false
       },
       {
-        "id": 850963,
-        "title": "TAOKE ENERGY、群馬県太田市の2MW高圧蓄電所が需給調整市場で運用開始 - ニコニコニュース",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KMWlmdDdnNVktXy1yb2ZnNnJvOFhzYkNnZDdRWXBoaUxlVXZkdVJYckt4WmRnc25oMW1mRXhPVGJTM0dIMnV0SkU5VlFDZ0xRSGdSRnlZTEoydDZVTTAwNVZvMGlWN3dEX1pMdkI4TUFpLUlwdUpRVw?oc=5",
-        "published": "Mon, 30 Nov 2026 06:46:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9KMWlmdDdnNVktXy1yb2ZnNnJvOFhzYkNnZDdRWXBoaUxlVXZkdVJYckt4WmRnc25oMW1mRXhPVGJTM0dIMnV0SkU5VlFDZ0xRSGdSRnlZTEoydDZVTTAwNVZvMGlWN3dEX1pMdkI4TUFpLUlwdUpRVw?oc=5\" target=\"_blank\">TAOKE ENERGY、群馬県太田市の2MW高圧蓄電所が需給調整市場で運用開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+        "id": 241741,
+        "title": "【日本蓄電池との共同プロジェクト】岐阜県揖斐郡で約2MW系統用蓄電所が受電開始 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NkxXVUtiR1dVdVdJMGNLbkVHMFNmUUZ2SWw2S0pTd2FkLVpoQkYwM0ozcTB4dkI2emdjVmpJZGJkeFQya01wbTUwYWJwLVAwd3hUVGluM1pTa0k0cVpTV3lHc3Npb1d2d2c?oc=5",
+        "published": "Thu, 03 Dec 2026 03:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE42NkxXVUtiR1dVdVdJMGNLbkVHMFNmUUZ2SWw2S0pTd2FkLVpoQkYwM0ozcTB4dkI2emdjVmpJZGJkeFQya01wbTUwYWJwLVAwd3hUVGluM1pTa0k0cVpTV3lHc3Npb1d2d2c?oc=5\" target=\"_blank\">【日本蓄電池との共同プロジェクト】岐阜県揖斐郡で約2MW系統用蓄電所が受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "系統用蓄電池",
-        "reason": "需給調整市場での稼働実例",
+        "primary_category": "Project",
+        "reason": "岐阜県の系統用蓄電所プロジェクト進捗。",
         "score": 70,
-        "is_highly_important": true
-      },
-      {
-        "id": 598907,
-        "title": "Sustechがアグリゲーターを担う、クラダシ、辻・本郷スマートアセットが共同で運営する系統用蓄電所が埼玉にて本格運転開始 - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51T3U2WjNRTHJOZGNKZHluNEdNeWxTM2dwWWtWZGNxQ2ZJcThjZDdPVERmdFdGekg1NFlaV0VCZTVGekdNRlBLbUdYS21tMEM2UVQ1dE5zNWRDQ1k2dWprSFh3TklCQ050c1NPZF9uT0kxZw?oc=5",
-        "published": "Mon, 30 Nov 2026 07:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE51T3U2WjNRTHJOZGNKZHluNEdNeWxTM2dwWWtWZGNxQ2ZJcThjZDdPVERmdFdGekg1NFlaV0VCZTVGekdNRlBLbUdYS21tMEM2UVQ1dE5zNWRDQ1k2dWprSFh3TklCQ050c1NPZF9uT0kxZw?oc=5\" target=\"_blank\">Sustechがアグリゲーターを担う、クラダシ、辻・本郷スマートアセットが共同で運営する系統用蓄電所が埼玉にて本格運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "系統用蓄電池",
-        "reason": "アグリゲーターを介した蓄電所の稼働開始",
-        "score": 70,
-        "is_highly_important": true
-      },
-      {
-        "id": 926736,
-        "title": "クラダシ、岐阜と埼玉の系統用蓄電所2拠点を稼働開始 - ニュースメディアVOIX",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GQ1BFOEVwN0NwV3lKQXBwSVpPZTlRYkZjUC1Da0laLVBuU0JWLTBPSFBsM2dpNHUxRGJjRWFRajU5QUN5MzVUWWFZd1RRbERVR2RZ?oc=5",
-        "published": "Mon, 30 Nov 2026 08:04:03 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GQ1BFOEVwN0NwV3lKQXBwSVpPZTlRYkZjUC1Da0laLVBuU0JWLTBPSFBsM2dpNHUxRGJjRWFRajU5QUN5MzVUWWFZd1RRbERVR2RZ?oc=5\" target=\"_blank\">クラダシ、岐阜と埼玉の系統用蓄電所2拠点を稼働開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースメディアVOIX</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "系統用蓄電池",
-        "reason": "蓄電所稼働開始事例",
-        "score": 70,
-        "is_highly_important": true
-      },
-      {
-        "id": 699072,
-        "title": "群馬県太田市の2MW蓄電所、一次調整力で運用開始 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TSWFWdVZ3bEYzM0FhRlRVRTAyLXVtR2xlc3d5UTRVemxiTlBQX3Jkcm9zTG9QSDUwclVSMTRLbHZ2TUlEWUpZ?oc=5",
-        "published": "Mon, 30 Nov 2026 01:34:05 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TSWFWdVZ3bEYzM0FhRlRVRTAyLXVtR2xlc3d5UTRVemxiTlBQX3Jkcm9zTG9QSDUwclVSMTRLbHZ2TUlEWUpZ?oc=5\" target=\"_blank\">群馬県太田市の2MW蓄電所、一次調整力で運用開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "系統用蓄電池",
-        "reason": "一次調整力市場での蓄電所運用実績",
-        "score": 70,
-        "is_highly_important": true
+        "is_highly_important": false
       }
     ],
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "系統用蓄電所の稼働が全国規模で加速し、JEPX取引から需給調整市場（特に一次調整力）への本格参入が相次いでいる",
-        "アグリゲーション手法の高度化が進み、EMSによる最適化と市場横断的な収益最大化が事業性の分岐点となっている",
-        "中国では1GW/4GWh規模の系統形成型BESSが稼働し、電圧・周波数を自律制御する次世代インフラへのシフトが顕在化"
+        "日本蓄電池とリミックスポイントの共同開発による岐阜県揖斐郡の蓄電所（2MW/8MWh）が受電開始",
+        "CATL製バッテリーとTMEIC製PCSを採用し、需給調整・JEPX・容量市場での収益化を図る設計",
+        "リミックスポイントは全国48か所の開発目標を掲げ、既にグループ全体で9か所の受電を達成し規模拡大を加速"
       ],
-      "insight": "国内市場は開発ラッシュから『運用の収益化フェーズ』へ移行した。特に需給調整市場への参入は、単なるアービトラージを超え、高度な応答性能を要求するEMS技術の優劣が投資回収期間を直接左右する。一方、中国の事例はグリッドフォーミング技術による大規模系統安定化を示唆しており、国内でも今後、再エネ主力化に向けたインフラ自律化が投資の新たな焦点となるだろう。"
+      "insight": "本プロジェクトは、CATL×TMEICという業界スタンダードな構成による低リスク・高信頼な系統用蓄電モデルの典型例です。リミックスポイントの戦略的意図は、開発スピードと複数市場参入の「数」による収益源の分散化にあります。需給調整市場への参入が鍵となりますが、今後は台数増に伴うO&Mコストの最適化と、市場価格変動リスクに対する高度な運用アルゴリズムの優位性が収益の明暗を分けるでしょう。"
     }
   },
   {
-    "topic_name": "系統用蓄電池向けAIアグリゲーション「かせぐり」のネガポジ運用",
+    "topic_name": "北海道エリアの需給調整市場における一次調整力不足",
     "article_ids": [
-      190216,
-      251640
+      616196,
+      154511
     ],
     "articles": [
       {
-        "id": 190216,
-        "title": "【ネガポジ運用のサービス提供開始】入札量は最大で定格出力の2倍、収益向上が期待できる系統用蓄電池AIアグリゲーション「かせぐり」――価格上限が下がるなか、収益機会を広げる選択肢をグローアップが提供 放電(ポジワット)だけでなく充電の抑制(ネガワット)も調整力とし - 千葉テレビ放送株式会社",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZUmNCNHBFZ0tCUUN1c0FkYkxTdk1YX0VfWFJzcWRZaWxGNGloT3NQSS1KT2ZkWnoydzExQmdWNF82VkFzc0RzNjROaHkxdFJaLUwtWWI3NjZpdkY2QXVJ?oc=5",
-        "published": "Mon, 30 Nov 2026 15:46:51 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZUmNCNHBFZ0tCUUN1c0FkYkxTdk1YX0VfWFJzcWRZaWxGNGloT3NQSS1KT2ZkWnoydzExQmdWNF82VkFzc0RzNjROaHkxdFJaLUwtWWI3NjZpdkY2QXVJ?oc=5\" target=\"_blank\">【ネガポジ運用のサービス提供開始】入札量は最大で定格出力の2倍、収益向上が期待できる系統用蓄電池AIアグリゲーション「かせぐり」――価格上限が下がるなか、収益機会を広げる選択肢をグローアップが提供 放電(ポジワット)だけでなく充電の抑制(ネガワット)も調整力とし</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">千葉テレビ放送株式会社</font>",
+        "id": 616196,
+        "title": "大雪予報の12月3日、蓄電所（系統用蓄電池）や発電所が「待機」を売る北海道の市場で、一次調整力の申し込みが10月1日からで最少になりました - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SYkxBQWdVaGZ1dWU4d0FzLUwxQmtCa1lTOExzOFk2Q1FSSXo4NjVCWi1kUk4wdlpKLTh0R0lrZG83QVhSUHBXNU5qQUNOTkhrWV9aV3Ftak12YXBJRW1GdG9xZ3pNTUJXVTUyOU9fLUFlQQ?oc=5",
+        "published": "Thu, 03 Dec 2026 05:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1SYkxBQWdVaGZ1dWU4d0FzLUwxQmtCa1lTOExzOFk2Q1FSSXo4NjVCWi1kUk4wdlpKLTh0R0lrZG83QVhSUHBXNU5qQUNOTkhrWV9aV3Ftak12YXBJRW1GdG9xZ3pNTUJXVTUyOU9fLUFlQQ?oc=5\" target=\"_blank\">大雪予報の12月3日、蓄電所（系統用蓄電池）や発電所が「待機」を売る北海道の市場で、一次調整力の申し込みが10月1日からで最少になりました</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "VPP・蓄電池",
-        "reason": "需給調整市場での収益最大化手法の実装",
+        "primary_category": "Market Trend",
+        "reason": "需給調整市場の需給バランス変化を示す重要なデータ。",
         "score": 75,
-        "is_highly_important": true
+        "is_highly_important": false
       },
       {
-        "id": 251640,
-        "title": "入札量が最大で定格出力の2倍に広がる！グローアップ「かせぐり」ネガポジ運用 - ライブドアニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wdGoxSDJUVUVhSE5vNVhaNEZvNVUyZXNSdkV4RXVBSWVpRWdOcjRDQVNpLXlMUW5tYmstdWdrNE44WUpFdHpLdzkwc2NzZEpZMk1UMHRtQXpqWTR1ZXdr?oc=5",
-        "published": "Mon, 30 Nov 2026 15:06:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wdGoxSDJUVUVhSE5vNVhaNEZvNVUyZXNSdkV4RXVBSWVpRWdOcjRDQVNpLXlMUW5tYmstdWdrNE44WUpFdHpLdzkwc2NzZEpZMk1UMHRtQXpqWTR1ZXdr?oc=5\" target=\"_blank\">入札量が最大で定格出力の2倍に広がる！グローアップ「かせぐり」ネガポジ運用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
+        "id": 154511,
+        "title": "北海道の需給調整市場、12月3日に一次調整力の申し込みが期間中最少 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fQzJLSkR2RHJQXzRRZjZpR0o3QXdpRFBHYWhBOXlwa2tNNUkzTVRHYjh6ZjRkeUVFcmxMWnlnSHZ3aGhzeWtB?oc=5",
+        "published": "Thu, 03 Dec 2026 05:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fQzJLSkR2RHJQXzRRZjZpR0o3QXdpRFBHYWhBOXlwa2tNNUkzTVRHYjh6ZjRkeUVFcmxMWnlnSHZ3aGhzeWtB?oc=5\" target=\"_blank\">北海道の需給調整市場、12月3日に一次調整力の申し込みが期間中最少</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "VPP・蓄電池",
-        "reason": "ネガポジ運用技術の向上と市場機会の創出",
+        "primary_category": "Market Trend",
+        "reason": "需給調整市場の申し込み動向の速報性がある。",
         "score": 70,
-        "is_highly_important": true
+        "is_highly_important": false
       }
     ],
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "需給調整市場におけるネガポジ運用の導入で、入札容量を定格出力の最大2倍へ拡大",
-        "「充電の抑制」をネガワットとして活用し、充電機会損失を収益機会へ転換",
-        "高圧・低圧の両対象とAI運用を組み合わせ、市場価格下落局面での収益性維持を図る"
+        "北海道における一次調整力市場の供給制約が顕在化し、12月3日の入札量が観測史上最低を記録",
+        "揚水発電を持たない北海道エリアの構造的脆弱性と、気象リスクによる広域予備率低下が相まって価格が急騰",
+        "火力発電の余力低下や市場参加者の行動変容が疑われる中、調整力確保の不安定性が「待機」のプレミアム化を招いている"
       ],
-      "insight": "市場価格上限の低下やボラティリティの変化により、単純なアービトラージ（JEPX）の限界が露呈する中、物理的な蓄電池容量を超えた「運用上の出力最大化」が勝負を分ける。特に充電中をネガワット供出の好機と捉えるモデルは、稼働率の平準化と収益の多層化を実現する賢明な一手。アグリゲーターの真価は、AIの約定精度だけでなく、いかに需給調整市場の制度設計をハックした運用を構築できるかにシフトしている。"
+      "insight": "北海道の電力市場は、広域連系に依存しつつも物理的な制約を強く受ける「孤立小市場」の弊害を露呈している。特に調整力の供給源が火力発電の余力に強く依存する状況下では、気象要因による需給逼迫時に市場が機能不全（供給不足による価格吊り上げ）に陥りやすい。蓄電池の普及促進が急務だが、現行の市場設計では、短期的には調整力の「買い手」である送配電事業者のリスク管理コストが跳ね上がる構図が続く。"
     }
   },
   {
-    "topic_name": "系統用蓄電池の国内製造基盤整備に向けた補助金認定",
+    "topic_name": "エリーパワーとスズキによる定置用蓄電池の国内量産計画",
     "article_ids": [
-      511188
+      734217
     ],
     "articles": [
       {
-        "id": 511188,
-        "title": "スズキ・エリーパワー、蓄電池年産48万kW時の拠点整備…経産省が最大187億円補助 - ニュースイッチ by 日刊工業新聞社",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1va3ZoUm1FNGdMdmNfR1ZHUDJwTXRvNjhBTGUyTlExcE8tbDVCTEUxZkdzTlFFRUdUY2NoUnFsMThvZw?oc=5",
-        "published": "Mon, 30 Nov 2026 03:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE1va3ZoUm1FNGdMdmNfR1ZHUDJwTXRvNjhBTGUyTlExcE8tbDVCTEUxZkdzTlFFRUdUY2NoUnFsMThvZw?oc=5\" target=\"_blank\">スズキ・エリーパワー、蓄電池年産48万kW時の拠点整備…経産省が最大187億円補助</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースイッチ by 日刊工業新聞社</font>",
+        "id": 734217,
+        "title": "エリーパワーとスズキ、447億円規模で蓄電池の国内量産へ 2029年10月に生産開始を計画 - NOVAIST",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HaktBNjRscnVMMXppaFBMZmRnQ1JVU2xJYVRPa0M1ZnZJZi1rM3ZMQmdsaVJKWE9xVEx1SWkyUWN5cVlMLS1IU3lCS1F4eDRuZDM1bFJCQ2pMMWZDNlRlNHVObUM?oc=5",
+        "published": "Thu, 03 Dec 2026 09:11:05 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HaktBNjRscnVMMXppaFBMZmRnQ1JVU2xJYVRPa0M1ZnZJZi1rM3ZMQmdsaVJKWE9xVEx1SWkyUWN5cVlMLS1IU3lCS1F4eDRuZDM1bFJCQ2pMMWZDNlRlNHVObUM?oc=5\" target=\"_blank\">エリーパワーとスズキ、447億円規模で蓄電池の国内量産へ 2029年10月に生産開始を計画</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NOVAIST</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "蓄電池製造",
-        "reason": "大型補助金支給による国内蓄電池拠点強化の重要ニュース",
-        "score": 95,
+        "primary_category": "Industry",
+        "reason": "大規模な国内量産計画であり非常に重要。",
+        "score": 90,
         "is_highly_important": true
       }
     ],
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "経済安全保障推進法に基づき、スズキ・エリーパワー及び東芝・TBMの定置用蓄電池の国内量産計画を認定",
-        "スズキ・エリーパワーはLFP電池を採用し、2029年に年産48万kWhの拠点を静岡に整備",
-        "東芝・TBMは2028年供給開始を目指し、年産30万kWhの生産体制構築へ"
+        "経済安全保障推進法に基づき、スズキとエリーパワーが447億円を投じて国内に年0.48GWhの生産拠点を構築",
+        "LFP電池を軸に、定置用と車載用の双方に対応する設計で両要件の「性能ギャップ」を解消",
+        "設計段階からのリパーパス（再利用）を前提とした、ライフサイクル全体の価値最大化モデル"
       ],
-      "insight": "中国勢が圧倒的シェアを握るLFP系定置用蓄電池に対し、自動車・電機大手が異業種連携で国内供給網の構築を急ぐ構図です。年産規模は限定的ですが、経済安保の観点から「脱中国依存」のサプライチェーンを死守する姿勢が鮮明。今後は補助金依存を脱し、電力需給調整市場等での経済合理性をいかに確保できるかが鍵となります。"
+      "insight": "本件の真価は、量産規模の追及ではなく『用途の共用化』によるLFPの垂直統合にある。定置用で求められる高耐久性と、車載用で不可欠なエネルギー密度・コスト競争力を単一プラットフォームで両立させれば、スズキの軽自動車戦略と住宅エネルギー事業の境界は消失する。リパーパス前提の設計は、将来の電池残存価値を組み込んだ新たな金融ビジネスの予兆だ。"
     }
   },
   {
-    "topic_name": "パワーエックスによる岡山県玉野市の蓄電池工場建設",
+    "topic_name": "日本蓄電池株式会社の姶良市加治木町蓄電所への蓄電池設置",
     "article_ids": [
-      991015
+      985051
     ],
     "articles": [
       {
-        "id": 991015,
-        "title": "【独自】日本最大級の蓄電池工場建設へ - テレ東BIZ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwcUY4aktVMlJrZ3A0UHVkOUQ1VEZ0Yk1hb3RmV1hldkVJa3FyaEVVdWNGRUhPYTVjNDZOd2NWNkIxanJDU2tDRDNZcGpjdXlxVHNlcg?oc=5",
-        "published": "Mon, 30 Nov 2026 11:15:04 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwcUY4aktVMlJrZ3A0UHVkOUQ1VEZ0Yk1hb3RmV1hldkVJa3FyaEVVdWNGRUhPYTVjNDZOd2NWNkIxanJDU2tDRDNZcGpjdXlxVHNlcg?oc=5\" target=\"_blank\">【独自】日本最大級の蓄電池工場建設へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ東BIZ</font>",
+        "id": 985051,
+        "title": "姶良市加治木町の系統用蓄電施設「NC姶良市加治木町蓄電所」で蓄電池の設置が始まる - au Webポータル",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5idXRsOGRwOW1RbkJhZ2N3RTMyeG10ZlVrclh1WEVPTFBYNnVEMmN6eC0tV3l4M3NvOWRqMjlTbnZrZ1BlSEZmWl9NSXlzeHA1TV9sbVd4YzMzcXdlYndVNDVOV2JyMG50UGkxc3JR?oc=5",
+        "published": "Thu, 03 Dec 2026 08:06:28 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5idXRsOGRwOW1RbkJhZ2N3RTMyeG10ZlVrclh1WEVPTFBYNnVEMmN6eC0tV3l4M3NvOWRqMjlTbnZrZ1BlSEZmWl9NSXlzeHA1TV9sbVd4YzMzcXdlYndVNDVOV2JyMG50UGkxc3JR?oc=5\" target=\"_blank\">姶良市加治木町の系統用蓄電施設「NC姶良市加治木町蓄電所」で蓄電池の設置が始まる</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "蓄電池製造",
-        "reason": "国内最大級の蓄電池工場建設という重大なニュース",
-        "score": 95,
-        "is_highly_important": true
+        "primary_category": "Project",
+        "reason": "具体的な施設建設進捗のため重要。",
+        "score": 70,
+        "is_highly_important": false
       }
     ],
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "パワーエックスが岡山県玉野市に年産最大5GWhの蓄電池工場を建設",
-        "船舶用蓄電池およびEV用蓄電池の垂直統合による生産体制の構築",
-        "洋上風力と電気運搬船を核とした新たなエネルギーサプライチェーンの具現化"
+        "分析エラー"
       ],
-      "insight": "単なる蓄電池製造ではなく、『電気運搬船』というニッチかつ高付加価値な海上物流インフラに最適化した電池供給網の構築が勝機。年間5GWhの生産能力はギガファクトリーとしては中規模だが、三菱UFJ・三井物産を巻き込んだ開発資金調達と用途特化型の戦略は、汎用電池で中国勢に挑まない賢明な市場選定と言える。"
+      "insight": "リトライ上限到達"
     }
   },
   {
-    "topic_name": "蓄電池事業の収益改善手法",
+    "topic_name": "エコ革による系統用蓄電所の系統連系と運転開始",
     "article_ids": [
-      766129
+      441165
     ],
     "articles": [
       {
-        "id": 766129,
-        "title": "【蓄電池事業の競争⼒は、収益予測だけでなく、運転開始後に計画と実績の差を捉え、改善につなげる⼒にも左右される】―収益予測から実績改善へ。拡⼤する蓄電池事業の競争⼒を左右する運 - PwC",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xOEM3TGNmRzR1QzlNYzl0NmtWTF9iLWhqMlFWcEZkZ1FrY2NnVHczeWU0TE1tcjdNalllZUdXMVpnWmsyQWQ0b2I3MFlHTHlENlZuRjFzUkFaMHN4bkV2d2czMnFqdGk2d3IyNlRmV0NuZlpWRm5YQW9Wbw?oc=5",
-        "published": "Mon, 30 Nov 2026 03:50:54 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE8xOEM3TGNmRzR1QzlNYzl0NmtWTF9iLWhqMlFWcEZkZ1FrY2NnVHczeWU0TE1tcjdNalllZUdXMVpnWmsyQWQ0b2I3MFlHTHlENlZuRjFzUkFaMHN4bkV2d2czMnFqdGk2d3IyNlRmV0NuZlpWRm5YQW9Wbw?oc=5\" target=\"_blank\">【蓄電池事業の競争⼒は、収益予測だけでなく、運転開始後に計画と実績の差を捉え、改善につなげる⼒にも左右される】―収益予測から実績改善へ。拡⼤する蓄電池事業の競争⼒を左右する運</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PwC</font>",
+        "id": 441165,
+        "title": "エコ革、系統用蓄電池事業が本格稼働フェーズへ。全国11か所の系統用蓄電所が系統連系完了、3か所が運転開始。 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xa3JkNEcyYWkyNUJxSEcwVHBxaDJ2NFdfTFlVX0J1cW1GVENzVmlWY2xkSFpVc1A5MmJvaXhOdmp4bXBneWpoNlZQZ0FGYXdDRHZTWHF5NkJCaDhs?oc=5",
+        "published": "Wed, 02 Dec 2026 18:18:03 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xa3JkNEcyYWkyNUJxSEcwVHBxaDJ2NFdfTFlVX0J1cW1GVENzVmlWY2xkSFpVc1A5MmJvaXhOdmp4bXBneWpoNlZQZ0FGYXdDRHZTWHF5NkJCaDhs?oc=5\" target=\"_blank\">エコ革、系統用蓄電池事業が本格稼働フェーズへ。全国11か所の系統用蓄電所が系統連系完了、3か所が運転開始。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "蓄電池事業",
-        "reason": "PwCによる蓄電池運用の重要論点の提示",
+        "primary_category": "Project",
+        "reason": "事業の本格稼働フェーズ移行として重要。",
+        "score": 70,
+        "is_highly_important": false
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "全国11か所で系統連系を完了し、うち3か所が稼働を開始。",
+        "総容量は約82.7MWh、開発から施工まで一貫した垂直統合モデル。",
+        "再エネの出力制御問題を見据え、全国規模でのインフラ供給を加速。"
+      ],
+      "insight": "特筆すべきは、全国6県に跨る分散配置の迅速な開発力です。小中規模の蓄電池を各地に点在させる戦略は、特定の送電線混雑緩和や地域主導の需給調整に寄与します。今後は、卸電力市場や需給調整市場での収益化のみならず、地域マイクログリッドとの親和性をどう高めるか、エコ革の運用アルゴリズムの真価が問われるフェーズに入ったと言えます。"
+    }
+  },
+  {
+    "topic_name": "テスラPowerwall 3の東京都DR補助金対象化",
+    "article_ids": [
+      170348
+    ],
+    "articles": [
+      {
+        "id": 170348,
+        "title": "テスラ家庭用蓄電池 Powerwall 3、東京都DR補助金の対象に - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMzh2Y040bVI1c0c2dGlUQ2hhUVVnTFlyOUNrYTJSdkJobkZSY2JjZWF0c3NjOEtmN0RrNExsN2w2eWFfcUUxQm5tR2lXaWJiLXlYOXM3UFR0czZ5OWcySHF2SGNMTTN2?oc=5",
+        "published": "Wed, 02 Dec 2026 19:51:33 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMzh2Y040bVI1c0c2dGlUQ2hhUVVnTFlyOUNrYTJSdkJobkZSY2JjZWF0c3NjOEtmN0RrNExsN2w2eWFfcUUxQm5tR2lXaWJiLXlYOXM3UFR0czZ5OWcySHF2SGNMTTN2?oc=5\" target=\"_blank\">テスラ家庭用蓄電池 Powerwall 3、東京都DR補助金の対象に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Policy",
+        "reason": "補助金対象拡大は需要喚起に直結する。",
         "score": 75,
-        "is_highly_important": true
+        "is_highly_important": false
       }
     ],
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "蓄電池事業の焦点が『開発・調達』から『長期運営・アセットマネジメント』へパラダイムシフトしている",
-        "多様なステークホルダーに対し、収益性、契約履行、設備品質、将来価値を定量的に説明する能力が不可欠",
-        "案件数の拡大に伴い、膨大な運転データを事業価値へ変換する『共通指標』と『業務標準化』が競争力の源泉となる"
+        "テスラPowerwall 3が東京都のDR(デマンドレスポンス)補助金対象に認定",
+        "家庭用蓄電池を活用したVPP構築の加速とグリッド安定化への期待",
+        "日本市場におけるテスラの販売戦略と補助金活用による競合優位性の確保"
       ],
-      "insight": "蓄電池の収益源が単一の市場収益から複雑な運用・保守リスクへと構造変化する中、真の勝者は『データ駆動型のアセットマネジメント』を構築できたプレイヤーだ。特に劣化予測を反映した収益の最適化と、金融機関へ説明可能な透明性の両立は、今後、資本コスト（WACC）を左右する重要な経営戦略として重みを増すだろう。"
+      "insight": "Powerwall 3の認定は、単なる機器普及を超え、東京都が目指す分散型エネルギーリソース（DER）の本格運用を象徴する出来事です。高い充放電能力と統合制御機能を備える同機がDR市場に参入することで、従来の国内メーカー製蓄電池との性能・収益性の差が浮き彫りになり、VPP市場の標準化が急加速するでしょう。"
     }
   },
   {
-    "topic_name": "系統用蓄電池の運転開始計画",
+    "topic_name": "Tekoma Energyによる九州の系統用蓄電池の商業運転開始",
     "article_ids": [
-      620168
+      159995
     ],
     "articles": [
       {
-        "id": 620168,
-        "title": "蓄電所（系統用蓄電池）の売り案件はいつ動き出すのか 国の審議会が電力網につなぐ決まりを議論する中、予定の決まった117件のうち58件は2027年度に運転開始 - valuepress",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnUzh1U1lGUGgyUnBZNHJTMUZzR0ZDekoySEFsMkh4ZTNKMDdadHJlcVRYaUx6djJuLUIxbGxvSjJ2VmllRVJlS1lCenVPaEY3UVVWSTJHZzM5dkU?oc=5",
-        "published": "Mon, 30 Nov 2026 05:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnUzh1U1lGUGgyUnBZNHJTMUZzR0ZDekoySEFsMkh4ZTNKMDdadHJlcVRYaUx6djJuLUIxbGxvSjJ2VmllRVJlS1lCenVPaEY3UVVWSTJHZzM5dkU?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）の売り案件はいつ動き出すのか 国の審議会が電力網につなぐ決まりを議論する中、予定の決まった117件のうち58件は2027年度に運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">valuepress</font>",
+        "id": 159995,
+        "title": "Tekoma Energy、九州の蓄電池2案件で商業運転開始 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VM3Q0aWd3OWx1bF9JQmwxZm42T29qVEdnSmJZRUNmaEJSOEtWcGdIRXFaYWhabXo0bWRESWlBS1c5aHRMdU9R?oc=5",
+        "published": "Thu, 03 Dec 2026 00:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VM3Q0aWd3OWx1bF9JQmwxZm42T29qVEdnSmJZRUNmaEJSOEtWcGdIRXFaYWhabXo0bWRESWlBS1c5aHRMdU9R?oc=5\" target=\"_blank\">Tekoma Energy、九州の蓄電池2案件で商業運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "系統用蓄電池",
-        "reason": "系統接続案件の進捗率を示す定点観測データ",
-        "score": 80,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "2027年度に系統用蓄電池の稼働が集中する「2027年ピーク」の到来",
-        "特高案件は2028年度以降にシフトしており、系統制約と工事期間の長期化が鮮明",
-        "市場の未確定案件が140件存在し、接続検討段階での流動性と出口戦略の重要性が増大"
-      ],
-      "insight": "2027年度の稼働集中は、容量市場等の制度設計との整合性を狙った開発ラッシュの帰結だ。しかし特高案件の遅れは、系統混雑と工期長期化による「プロジェクトの目詰まり」を示唆する。今後は単なる設備保有から、市場価格変動リスクをヘッジする運用収益能力への選別が激化し、アセットの出口戦略と稼働後のO&M効率化が投資価値を決定づけるフェーズに突入した。"
-    }
-  },
-  {
-    "topic_name": "需給調整市場の一次調整力取引価格の分析",
-    "article_ids": [
-      22655
-    ],
-    "articles": [
-      {
-        "id": 22655,
-        "title": "需給調整市場の一次調整力（オフライン枠）、11月は全国2.80円で前月並み エリア別では東京が約7割低下、関西が約3倍に上昇（速報） - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oeE5LWXptZUlMTl9hOTcxQ3dqYUw3QnpQOW5wUXYwNlkzd29UMGRla2pfcUhNZmkxQVlFeF9qZ3o3eWpzNmh0QldQVmFvWExhS2xkb0t4M2Nza011SXB6QjEybnBJTEJlXzdKYWtEUkpQZw?oc=5",
-        "published": "Tue, 01 Dec 2026 01:30:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1oeE5LWXptZUlMTl9hOTcxQ3dqYUw3QnpQOW5wUXYwNlkzd29UMGRla2pfcUhNZmkxQVlFeF9qZ3o3eWpzNmh0QldQVmFvWExhS2xkb0t4M2Nza011SXB6QjEybnBJTEJlXzdKYWtEUkpQZw?oc=5\" target=\"_blank\">需給調整市場の一次調整力（オフライン枠）、11月は全国2.80円で前月並み エリア別では東京が約7割低下、関西が約3倍に上昇（速報）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "電力市場",
-        "reason": "需給調整市場の価格動向、市場分析用データ",
-        "score": 80,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "需給調整市場の一次調整力単価は上限価格引下げの影響で8月比7割減の低水準で安定化",
-        "エリア間で需給状況が乖離し、東京・東北の軟化に対し関西・中国が急騰する逆転現象が発生",
-        "関西電力管内での揚水発電の運用変更による募集量増が価格急騰の主因と推察される"
-      ],
-      "insight": "上限価格の引き下げにより市場価格は構造的に抑制され、収益性は一段とシビアなフェーズへ移行した。特に関西・中国の急騰は、広域連系線の制約下で特定の需給要因が局所的なスパイクを誘発した結果であり、蓄電池事業者は全国一律のモデルではなく、エリアごとの募集量変動を精緻に捉えたアセットアロケーションが求められる。"
-    }
-  },
-  {
-    "topic_name": "系統用蓄電池の火災リスクと保険に関するウェビナー",
-    "article_ids": [
-      680091
-    ],
-    "articles": [
-      {
-        "id": 680091,
-        "title": "系統用蓄電池にはどんな保険が関わってくるのか――火災リスクと保安規制の構造を読み解くウェビナーを開催 - 産経ニュース",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42Z2FyWmxKcmNySUxmMFJXT0pxZEt3MzgzZXpyMnVQWmNiOE5iYlBodkpxcjFvZXM2enBybFhEMDlEQTBNaXEwS294c1hxRUVmdUMzY0UzQWwyQUZTVUMxM1RMNXVMNm5UZkFJZjkzbDE3VmJZckJ6dHlLSQ?oc=5",
-        "published": "Mon, 30 Nov 2026 09:30:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE42Z2FyWmxKcmNySUxmMFJXT0pxZEt3MzgzZXpyMnVQWmNiOE5iYlBodkpxcjFvZXM2enBybFhEMDlEQTBNaXEwS294c1hxRUVmdUMzY0UzQWwyQUZTVUMxM1RMNXVMNm5UZkFJZjkzbDE3VmJZckJ6dHlLSQ?oc=5\" target=\"_blank\">系統用蓄電池にはどんな保険が関わってくるのか――火災リスクと保安規制の構造を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">産経ニュース</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "系統用蓄電池",
-        "reason": "系統用蓄電池の保険・保安規制という重要課題",
+        "primary_category": "Project",
+        "reason": "商業運転開始は重要な進捗情報。",
         "score": 70,
-        "is_highly_important": true
+        "is_highly_important": false
       }
     ],
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "系統用蓄電池の火災リスクにおいて、本質的な出火要因は設備設計より『維持管理の不備』に偏在している。",
-        "法規制の強化（報告義務範囲の拡大）により、安価な運用が許容されない法的・財務的コスト構造へとシフトしている。",
-        "卸電力市場のボラティリティ増大に伴い、火災等の事故による『稼働停止リスク』が単なる設備損失以上の経営インパクトを招く。"
+        "Tekoma Energyが九州エリアで初の系統用蓄電池（2MW/8MWh×2件）を商業運転開始",
+        "東京ガスをアグリゲーターに迎え、JEPX等の電力市場での収益化と出力抑制回避を両立",
+        "日本国内で1GWh規模の蓄電池パイプラインを抱え、IPPとして本格的なポートフォリオ拡大へ"
       ],
-      "insight": "系統用蓄電池投資の成否は、ハードの安全性以上に『O&M（運用・保守）の品質管理能力』に帰結する。特に消防法や電気事業法に基づく規制コストの増大は、小規模な参入障壁となり、今後は保険料とリスクヘッジを考慮した高度なアセットマネジメントができないプレイヤーが市場から淘汰されるフェーズに突入したと言える。"
+      "insight": "九州は再エネ比率が高く、出力制御回避ニーズが極めて高い戦略的市場。小規模（2MW級）からの実証的開始は、今後の大規模開発に向けたアグリゲーション知見の蓄積が狙いだろう。東京ガスとの提携により、需給調整市場での収益性確保と、開発側（Tekoma）の資本回転率を高める「開発・運用分離モデル」の完成度が鍵となる。"
     }
   },
   {
-    "topic_name": "シャープ「COCORO ENERGY」へのサイバー攻撃",
+    "topic_name": "岐阜下呂・埼玉滑川の蓄電所稼働",
     "article_ids": [
-      39979
+      104769
     ],
     "articles": [
       {
-        "id": 39979,
-        "title": "シャープ「COCORO ENERGY」にサイバー攻撃、HEMSの全機能停止が長期化|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0dDR2xTYlE2ZThCcjVxY0psUWJxYTlzZTVHU2loMl8yS3BNbjlnS0ViMS1ZX1F5aVlRQlJ5dktBX2xMenU0NVRUQmZIYUs2Nk4xQkZ4UGtaMVZWNXlXaWczMkxOMjBET282UWtDNHU5Y0M5dDBHTzV3NXhLaUFYWjY2d0NjcnFFMnNibDB5VVRiNWp0Tkd6c3J2TEtsbEdz?oc=5",
-        "published": "Tue, 01 Dec 2026 02:15:58 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0dDR2xTYlE2ZThCcjVxY0psUWJxYTlzZTVHU2loMl8yS3BNbjlnS0ViMS1ZX1F5aVlRQlJ5dktBX2xMenU0NVRUQmZIYUs2Nk4xQkZ4UGtaMVZWNXlXaWczMkxOMjBET282UWtDNHU5Y0M5dDBHTzV3NXhLaUFYWjY2d0NjcnFFMnNibDB5VVRiNWp0Tkd6c3J2TEtsbEdz?oc=5\" target=\"_blank\">シャープ「COCORO ENERGY」にサイバー攻撃、HEMSの全機能停止が長期化|セキュリティニュースのセキュリティ対策Lab</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">合同会社ロケットボーイズ</font>",
+        "id": 104769,
+        "title": "岐阜下呂・埼玉滑川の蓄電所が稼働、JEPXで取引開始 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wQnNNRnJ0eGNwSDVudXhuT0plNnpIOWYwbVIwdGdnS04xUlpUajFraFl1SC1mdGhlQWJJV0hOWmtEQzJvR1NJ?oc=5",
+        "published": "Thu, 03 Dec 2026 08:49:13 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wQnNNRnJ0eGNwSDVudXhuT0plNnpIOWYwbVIwdGdnS04xUlpUajFraFl1SC1mdGhlQWJJV0hOWmtEQzJvR1NJ?oc=5\" target=\"_blank\">岐阜下呂・埼玉滑川の蓄電所が稼働、JEPXで取引開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "サイバーセキュリティ",
-        "reason": "HEMSへのサイバー攻撃と機能停止リスク",
-        "score": 70,
-        "is_highly_important": true
+        "primary_category": "Project",
+        "reason": "稼働開始と取引開始の重要ニュース。",
+        "score": 75,
+        "is_highly_important": false
       }
     ],
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "開発用サーバー経由の不正アクセスにより、クラウド連携機能が約1ヶ月間にわたり長期停止",
-        "蓄電池自体は自律運転を維持するも、AI制御や遠隔最適化機能が機能不全に陥る",
-        "段階的なサービス再開を予定するが、クラウド依存度の高さが改めてリスクとして露呈"
+        "クラダシと辻・本郷スマートアセットによる共同事業で岐阜下呂・埼玉滑川の2MW/8MWh蓄電所が稼働",
+        "GK-TKスキームを活用し、東芝およびSustechをアグリゲーターに選定した堅実な運用体制を構築",
+        "JEPXでの収益化を足掛かりに、将来的な需給調整市場への参入を射程に入れた事業モデルの拡大"
       ],
-      "insight": "VPPやAI制御が普及する今、今回の件は分散型電源における『クラウド・単一障害点（SPOF）』の危うさを象徴しています。物理的な発電・蓄電機能は維持されても、収益性や効率を司るクラウドが遮断されれば、実質的にHEMSはただの『箱』に戻ります。今後はオフライン環境での自律制御（エッジコンピューティング）の強靭化が、製品競争力の最重要項目となるでしょう。"
+      "insight": "本件の要諦は、小売事業者等が手がける系統用蓄電池事業において『アセットマネジメント(AM)の分業』を徹底している点にある。クラダシは自社のアグリゲーション能力に固執せず、東芝やSustechという実績あるアグリゲーターを使い分けることで、ボラティリティの激しい市場環境下で安定的な収益化を狙う戦略が見える。今後はJEPX裁定取引から需給調整市場へのポートフォリオ移行が焦点となるだろう。"
     }
   },
   {
-    "topic_name": "AIデータセンター向け電源設備の需要拡大",
+    "topic_name": "日創グループによる岩手県での蓄電池併設太陽光発電所建設",
     "article_ids": [
-      266654
+      712749
     ],
     "articles": [
       {
-        "id": 266654,
-        "title": "日本の人工知能（AI）データセンター向け電源市場：AIインフラブーム、400MW規模のデータセンタープロジェクト、電力設備需要の拡大が大きな事業機会を創出 - ZDNET Japan",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHQXBURW51dWlhV05xajFaemNtYzNmYTNsckd3c2dLYXdzRmtfVWpUamplZXkxY1lhNWtOMll2ZHNMWHZwRE9TYXJ0UWpFcl92NnNN?oc=5",
-        "published": "Tue, 01 Dec 2026 06:30:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHQXBURW51dWlhV05xajFaemNtYzNmYTNsckd3c2dLYXdzRmtfVWpUamplZXkxY1lhNWtOMll2ZHNMWHZwRE9TYXJ0UWpFcl92NnNN?oc=5\" target=\"_blank\">日本の人工知能（AI）データセンター向け電源市場：AIインフラブーム、400MW規模のデータセンタープロジェクト、電力設備需要の拡大が大きな事業機会を創出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET Japan</font>",
+        "id": 712749,
+        "title": "日創グループ、蓄電池併設の太陽光発電所 岩手で建設 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bXQtcGl6QzBCNkl5LWpLU1JEOFRJTWtnS1VTX3hFaExydTJkZ1dqam5HM2JraXpMWEkxM0ZqbnA3d01NLUhhRlFCeXkwS3hmdVhCX19IMl9WTHRpR3VXN0pKREF3YlFxNUhoWQ?oc=5",
+        "published": "Thu, 03 Dec 2026 10:51:40 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE12bXQtcGl6QzBCNkl5LWpLU1JEOFRJTWtnS1VTX3hFaExydTJkZ1dqam5HM2JraXpMWEkxM0ZqbnA3d01NLUhhRlFCeXkwS3hmdVhCX19IMl9WTHRpR3VXN0pKREF3YlFxNUhoWQ?oc=5\" target=\"_blank\">日創グループ、蓄電池併設の太陽光発電所 岩手で建設</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "電力市場",
-        "reason": "AIデータセンターによる電力インフラ需要増",
+        "primary_category": "Project",
+        "reason": "地域案件であるが太陽光と併設の動向として重要。",
         "score": 70,
-        "is_highly_important": true
+        "is_highly_important": false
       }
     ],
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "AIサーバーの超高密度化に伴う、ラックレベルから施設全体に至る電力アーキテクチャの刷新需要",
-        "2034年までの需要急増（約7.1GW規模）に向けた、電源インフラのミッションクリティカルな信頼性確保",
-        "電力レジリエンス強化を目的とした、蓄電池（BESS）と統合型エネルギー管理システムの本格導入"
+        "日創グループが岩手県八幡平市にて蓄電池併設型の太陽光発電所を初建設",
+        "寒冷地特有の積雪・凍結リスクに対応した高位置設置の特注設計を採用",
+        "2028年稼働を目途に、電力需要の高い東北エリアでの自社発電網を構築"
       ],
-      "insight": "AIデータセンターの電力需要は、単なる容量拡大ではなく『高密度化による熱と電力の最適制御』が鍵です。今後は既存のUPSや配電設備を統合し、冷却効率と連動させたインテリジェントな電力管理が差別化要因となります。特にリチウムイオン電池を活用した蓄電システムは、電力ピークカットを担う必須装備として、次世代データセンターの設計思想を根本から変えるでしょう。"
+      "insight": "本件は単なる再エネ導入ではなく、寒冷地における『発電・蓄電の最適化』を狙った市場参入です。特に雪害対策と電力需要地への近接性を両立させた設計は、脱炭素化が急務な製造業拠点を擁する東北圏での高付加価値な再エネ供給モデルとして、今後類似案件のベンチマークとなるでしょう。"
     }
   }
 ]

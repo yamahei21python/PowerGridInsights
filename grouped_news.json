@@ -1,0 +1,67 @@
+[
+  {
+    "topic_name": "日本蓄電池株式会社による岐阜県揖斐郡の系統用蓄電施設受電",
+    "article_ids": [
+      144332,
+      241741
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "北海道エリアの需給調整市場における一次調整力不足",
+    "article_ids": [
+      616196,
+      154511
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "エリーパワーとスズキによる定置用蓄電池の国内量産計画",
+    "article_ids": [
+      734217
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "日本蓄電池株式会社の姶良市加治木町蓄電所への蓄電池設置",
+    "article_ids": [
+      985051
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "エコ革による系統用蓄電所の系統連系と運転開始",
+    "article_ids": [
+      441165
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "テスラPowerwall 3の東京都DR補助金対象化",
+    "article_ids": [
+      170348
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "Tekoma Energyによる九州の系統用蓄電池の商業運転開始",
+    "article_ids": [
+      159995
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "クラダシ関連の岐阜下呂・埼玉滑川蓄電所の稼働",
+    "article_ids": [
+      104769
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "日創グループによる岩手県での蓄電池併設太陽光発電所建設",
+    "article_ids": [
+      712749
+    ],
+    "is_grouped": false
+  }
+]
