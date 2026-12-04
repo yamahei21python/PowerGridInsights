@@ -1,0 +1,46 @@
+[
+  {
+    "topic_name": "日本蓄電池株式会社によるNC揖斐川町谷汲名札蓄電所の受電開始",
+    "article_ids": [
+      144332,
+      241741
+    ],
+    "articles": [
+      {
+        "id": 144332,
+        "title": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始 - 高崎前橋経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RTkEyRU5IdXZ3eURvQzBUZkFpX3JMRGt4dmVsSnl3a2l0czlIVFM3ek9wb0I3c3I2ZTZqS25yTWtYYU1BZHlfTTNFZHk2UC0zNW05Und3?oc=5",
+        "published": "Thu, 03 Dec 2026 08:26:05 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RTkEyRU5IdXZ3eURvQzBUZkFpX3JMRGt4dmVsSnl3a2l0czlIVFM3ek9wb0I3c3I2ZTZqS25yTWtYYU1BZHlfTTNFZHk2UC0zNW05Und3?oc=5\" target=\"_blank\">【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">高崎前橋経済新聞</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Project",
+        "reason": "系統用蓄電所の受電開始という具体的な進捗。",
+        "score": 75,
+        "is_highly_important": true
+      },
+      {
+        "id": 241741,
+        "title": "【日本蓄電池との共同プロジェクト】岐阜県揖斐郡で約2MW系統用蓄電所が受電開始 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NkxXVUtiR1dVdVdJMGNLbkVHMFNmUUZ2SWw2S0pTd2FkLVpoQkYwM0ozcTB4dkI2emdjVmpJZGJkeFQya01wbTUwYWJwLVAwd3hUVGluM1pTa0k0cVpTV3lHc3Npb1d2d2c?oc=5",
+        "published": "Thu, 03 Dec 2026 03:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE42NkxXVUtiR1dVdVdJMGNLbkVHMFNmUUZ2SWw2S0pTd2FkLVpoQkYwM0ozcTB4dkI2emdjVmpJZGJkeFQya01wbTUwYWJwLVAwd3hUVGluM1pTa0k0cVpTV3lHc3Npb1d2d2c?oc=5\" target=\"_blank\">【日本蓄電池との共同プロジェクト】岐阜県揖斐郡で約2MW系統用蓄電所が受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Project",
+        "reason": "系統用蓄電所の稼働開始という重要情報。",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "日本蓄電池とリミックスポイントの共同開発による約2MW/8MWh規模の系統用蓄電所が受電開始",
+        "CATL製セルとTMEIC製PCSの組み合わせを採用し、高効率な需給調整市場・容量市場への最適運用を志向",
+        "リミックスポイントは2029年3月期までに48か所の開発を目標としており、系統用蓄電を経営の重点成長領域と位置付け"
+      ],
+      "insight": "本案件は典型的な2MW/8MWh（4時間定格）の標準的な構成だが、注目はリミックスポイントの急拡大戦略にある。CATLとTMEICという堅実なサプライチェーンを構築し、需給調整市場での収益化を前提とした「量産・多拠点化」にシフトしている点は評価できる。今後は調達価格の変動リスクをどうヘッジし、特定市場の価格下落局面でいかに多市場（JEPX・容量）との最適スイッチングを行うかが収益性の分水嶺となる。"
+    }
+  }
+]

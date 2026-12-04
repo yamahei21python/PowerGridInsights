@@ -8,9 +8,9 @@
     "site_name": "Googleニュース",
     "source_type": "rss",
     "primary_category": "Project",
-    "reason": "系統用蓄電所の稼働に関する地域固有の情報。",
+    "reason": "系統用蓄電所の受電開始という具体的な進捗。",
     "score": 75,
-    "is_highly_important": false
+    "is_highly_important": true
   },
   {
     "id": 734217,
@@ -20,10 +20,23 @@
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HaktBNjRscnVMMXppaFBMZmRnQ1JVU2xJYVRPa0M1ZnZJZi1rM3ZMQmdsaVJKWE9xVEx1SWkyUWN5cVlMLS1IU3lCS1F4eDRuZDM1bFJCQ2pMMWZDNlRlNHVObUM?oc=5\" target=\"_blank\">エリーパワーとスズキ、447億円規模で蓄電池の国内量産へ 2029年10月に生産開始を計画</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NOVAIST</font>",
     "site_name": "Googleニュース",
     "source_type": "rss",
-    "primary_category": "Industry",
-    "reason": "大規模な国内量産計画であり非常に重要。",
+    "primary_category": "Market Trend",
+    "reason": "447億円規模の大型国内量産計画で影響大。",
     "score": 90,
     "is_highly_important": true
+  },
+  {
+    "id": 253377,
+    "title": "従来製品の半分程度に小型化 蓄電池「メガパワー２５００」 パワーエックス、出荷スタート - 山陽新聞",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84QTh4WFRLRERBZnExWnRsOWhwY0dIaTlfMHJySGlfemwzclBZaFNZZ1lXQjgteFFqaXFlSGRuUlk0c19YMTZTZTBsRXd5Tm5CczNKWWM3R0Z6OVVuN2pCR1pSY24xaHQyX29FREZMbw?oc=5",
+    "published": "Thu, 03 Dec 2026 02:08:39 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE84QTh4WFRLRERBZnExWnRsOWhwY0dIaTlfMHJySGlfemwzclBZaFNZZ1lXQjgteFFqaXFlSGRuUlk0c19YMTZTZTBsRXd5Tm5CczNKWWM3R0Z6OVVuN2pCR1pSY24xaHQyX29FREZMbw?oc=5\" target=\"_blank\">従来製品の半分程度に小型化 蓄電池「メガパワー２５００」 パワーエックス、出荷スタート</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+    "site_name": "Googleニュース",
+    "source_type": "rss",
+    "primary_category": "Product",
+    "reason": "個別企業の製品出荷情報。地方紙のため地域情報優先。",
+    "score": 70,
+    "is_highly_important": false
   },
   {
     "id": 83590,
@@ -34,9 +47,9 @@
     "site_name": "Googleニュース",
     "source_type": "rss",
     "primary_category": "Project",
-    "reason": "系統用蓄電所の採用事例として重要。",
-    "score": 70,
-    "is_highly_important": false
+    "reason": "地域固有の系統用蓄電池プロジェクト情報。",
+    "score": 75,
+    "is_highly_important": true
   },
   {
     "id": 985051,
@@ -47,7 +60,7 @@
     "site_name": "Googleニュース",
     "source_type": "rss",
     "primary_category": "Project",
-    "reason": "具体的な施設建設進捗のため重要。",
+    "reason": "地域における系統用蓄電施設の実装開始。",
     "score": 70,
     "is_highly_important": false
   },
@@ -60,9 +73,9 @@
     "site_name": "Googleニュース",
     "source_type": "rss",
     "primary_category": "Market Trend",
-    "reason": "需給調整市場の需給バランス変化を示す重要なデータ。",
-    "score": 75,
-    "is_highly_important": false
+    "reason": "電力需給市場の調整力に関する重要な市場動向。",
+    "score": 80,
+    "is_highly_important": true
   },
   {
     "id": 44058,
@@ -73,9 +86,9 @@
     "site_name": "Googleニュース",
     "source_type": "rss",
     "primary_category": "Policy",
-    "reason": "自治体の規制強化は将来的な事業リスクとして重要。",
-    "score": 70,
-    "is_highly_important": false
+    "reason": "蓄電所建設規制への自治体の動き。",
+    "score": 80,
+    "is_highly_important": true
   },
   {
     "id": 441165,
@@ -86,9 +99,35 @@
     "site_name": "Googleニュース",
     "source_type": "rss",
     "primary_category": "Project",
-    "reason": "事業の本格稼働フェーズ移行として重要。",
+    "reason": "系統用蓄電事業の本格稼働という進捗。",
+    "score": 75,
+    "is_highly_important": true
+  },
+  {
+    "id": 833211,
+    "title": "九州エリア高圧系統用蓄電池2件のアグリゲーション契約を東京ガス株式会社と締結 - ニコニコニュース",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95a1ExVkF0YmRDUmQ1NnpYNkd5akVCZ1V1Tm9KM1hOcXlIX1ktQnN1ZEwtZDFtWGdEbTFPN1ZyN0hIZTB3M0F1N0NtZHBENVVkRkdSV014ams3N1hhZjZJNFpOeUVoUVRWa0hScnR2MXZ4ZmZTOWc?oc=5",
+    "published": "Thu, 03 Dec 2026 02:00:21 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE95a1ExVkF0YmRDUmQ1NnpYNkd5akVCZ1V1Tm9KM1hOcXlIX1ktQnN1ZEwtZDFtWGdEbTFPN1ZyN0hIZTB3M0F1N0NtZHBENVVkRkdSV014ams3N1hhZjZJNFpOeUVoUVRWa0hScnR2MXZ4ZmZTOWc?oc=5\" target=\"_blank\">九州エリア高圧系統用蓄電池2件のアグリゲーション契約を東京ガス株式会社と締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+    "site_name": "Googleニュース",
+    "source_type": "rss",
+    "primary_category": "Market Trend",
+    "reason": "アグリゲーション契約締結の具体的事例。",
     "score": 70,
     "is_highly_important": false
+  },
+  {
+    "id": 469631,
+    "title": "耐久性や安全性に優れた蓄電池を採用した新出光の系統用蓄電所＝熊本県長洲町 - 発火リスク低減の系統用蓄電池に脚光 住民不安払拭へ、再エネ拡大の切り札に - 写真・画像(1/1) - 西日本新聞me",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wZUZNU0V2aXNlOC1kTGs3NUFCeDlXOV93cVdRZmR5Z3Bxd2tBc1FhWjgwZTJQT0tscXo2MU1hcjY0Z3VSOXE4QnE0X3ZUNHJYYUZPMHpjaw?oc=5",
+    "published": "Wed, 02 Dec 2026 21:11:55 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wZUZNU0V2aXNlOC1kTGs3NUFCeDlXOV93cVdRZmR5Z3Bxd2tBc1FhWjgwZTJQT0tscXo2MU1hcjY0Z3VSOXE4QnE0X3ZUNHJYYUZPMHpjaw?oc=5\" target=\"_blank\">耐久性や安全性に優れた蓄電池を採用した新出光の系統用蓄電所＝熊本県長洲町 - 発火リスク低減の系統用蓄電池に脚光 住民不安払拭へ、再エネ拡大の切り札に - 写真・画像(1/1)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">西日本新聞me</font>",
+    "site_name": "Googleニュース",
+    "source_type": "rss",
+    "primary_category": "Project",
+    "reason": "地域固有の蓄電所建設による住民不安払拭の試み。",
+    "score": 75,
+    "is_highly_important": true
   },
   {
     "id": 241741,
@@ -99,9 +138,9 @@
     "site_name": "Googleニュース",
     "source_type": "rss",
     "primary_category": "Project",
-    "reason": "岐阜県の系統用蓄電所プロジェクト進捗。",
-    "score": 70,
-    "is_highly_important": false
+    "reason": "系統用蓄電所の稼働開始という重要情報。",
+    "score": 75,
+    "is_highly_important": true
   },
   {
     "id": 415463,
@@ -111,100 +150,22 @@
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrNnpxNnJiSUNKYlhDNHRLWVRCckZEY2tCZXhBSVRuRVdFTXprQ0tfQkwxX0VpUEtueDhxb1ZwREI1LU93ellOcE90T1VaQQ?oc=5\" target=\"_blank\">【独自】スズキ 初の蓄電池生産拠点をソニー湖西工場跡地に建設へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">静岡新聞DIGITAL</font>",
     "site_name": "Googleニュース",
     "source_type": "rss",
-    "primary_category": "Industry",
-    "reason": "大手メーカーの生産拠点決定は非常に重要。",
-    "score": 95,
+    "primary_category": "Market Trend",
+    "reason": "大手企業による国内生産拠点設置の独自報道。",
+    "score": 90,
     "is_highly_important": true
   },
   {
-    "id": 170348,
-    "title": "テスラ家庭用蓄電池 Powerwall 3、東京都DR補助金の対象に - ニコニコニュース",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMzh2Y040bVI1c0c2dGlUQ2hhUVVnTFlyOUNrYTJSdkJobkZSY2JjZWF0c3NjOEtmN0RrNExsN2w2eWFfcUUxQm5tR2lXaWJiLXlYOXM3UFR0czZ5OWcySHF2SGNMTTN2?oc=5",
-    "published": "Wed, 02 Dec 2026 19:51:33 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMzh2Y040bVI1c0c2dGlUQ2hhUVVnTFlyOUNrYTJSdkJobkZSY2JjZWF0c3NjOEtmN0RrNExsN2w2eWFfcUUxQm5tR2lXaWJiLXlYOXM3UFR0czZ5OWcySHF2SGNMTTN2?oc=5\" target=\"_blank\">テスラ家庭用蓄電池 Powerwall 3、東京都DR補助金の対象に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-    "site_name": "Googleニュース",
-    "source_type": "rss",
-    "primary_category": "Policy",
-    "reason": "補助金対象拡大は需要喚起に直結する。",
-    "score": 75,
-    "is_highly_important": false
-  },
-  {
-    "id": 159995,
-    "title": "Tekoma Energy、九州の蓄電池2案件で商業運転開始 - Dellows News",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VM3Q0aWd3OWx1bF9JQmwxZm42T29qVEdnSmJZRUNmaEJSOEtWcGdIRXFaYWhabXo0bWRESWlBS1c5aHRMdU9R?oc=5",
-    "published": "Thu, 03 Dec 2026 00:00:02 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VM3Q0aWd3OWx1bF9JQmwxZm42T29qVEdnSmJZRUNmaEJSOEtWcGdIRXFaYWhabXo0bWRESWlBS1c5aHRMdU9R?oc=5\" target=\"_blank\">Tekoma Energy、九州の蓄電池2案件で商業運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+    "id": 494381,
+    "title": "系統用蓄電池事業推進へ共同検討 ＪＲ西と中国電力 基本合意書に調印 - 山陽新聞",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nX0xtN19YWW5aOEZtNUYyOW5yM3h3aW1ObVdDc191eVQwZTFDWGk3SlRYN1NOOWVYZExyMUJ3bFFSQWNHSUpxcVRsTmNRb2FqY0g2bDNwOTR2NURYeXJIRFhfa2xfRTRkMmFqSXdSaw?oc=5",
+    "published": "Fri, 04 Dec 2026 05:57:41 GMT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9nX0xtN19YWW5aOEZtNUYyOW5yM3h3aW1ObVdDc191eVQwZTFDWGk3SlRYN1NOOWVYZExyMUJ3bFFSQWNHSUpxcVRsTmNRb2FqY0g2bDNwOTR2NURYeXJIRFhfa2xfRTRkMmFqSXdSaw?oc=5\" target=\"_blank\">系統用蓄電池事業推進へ共同検討 ＪＲ西と中国電力 基本合意書に調印</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
     "site_name": "Googleニュース",
     "source_type": "rss",
     "primary_category": "Project",
-    "reason": "商業運転開始は重要な進捗情報。",
-    "score": 70,
-    "is_highly_important": false
-  },
-  {
-    "id": 485261,
-    "title": "系統用蓄電所ファンドを組成 2カ所・4MW・15年運用へ 東急建設ら3社 - 環境ビジネスオンライン",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01RGxEaWFwWGlOLXlPUzVvSEtJSGxkYm5Wd05FcnItanhJTUpDSFRZblRVUDF4eFZUejJhakM5a0ZsdTRmZUhvVUNLS1A1amZHTGtwZmdjVUJ6bDNjRmFaYW90dGlaT0FyVjJWUHFxSTRkRU5mLVV2bEV4ajE?oc=5",
-    "published": "Thu, 03 Dec 2026 06:15:53 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE01RGxEaWFwWGlOLXlPUzVvSEtJSGxkYm5Wd05FcnItanhJTUpDSFRZblRVUDF4eFZUejJhakM5a0ZsdTRmZUhvVUNLS1A1amZHTGtwZmdjVUJ6bDNjRmFaYW90dGlaT0FyVjJWUHFxSTRkRU5mLVV2bEV4ajE?oc=5\" target=\"_blank\">系統用蓄電所ファンドを組成 2カ所・4MW・15年運用へ 東急建設ら3社</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">環境ビジネスオンライン</font>",
-    "site_name": "Googleニュース",
-    "source_type": "rss",
-    "primary_category": "Project",
-    "reason": "建設会社が関与するファンド組成事例。",
-    "score": 75,
-    "is_highly_important": false
-  },
-  {
-    "id": 154511,
-    "title": "北海道の需給調整市場、12月3日に一次調整力の申し込みが期間中最少 - Dellows News",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fQzJLSkR2RHJQXzRRZjZpR0o3QXdpRFBHYWhBOXlwa2tNNUkzTVRHYjh6ZjRkeUVFcmxMWnlnSHZ3aGhzeWtB?oc=5",
-    "published": "Thu, 03 Dec 2026 05:00:02 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fQzJLSkR2RHJQXzRRZjZpR0o3QXdpRFBHYWhBOXlwa2tNNUkzTVRHYjh6ZjRkeUVFcmxMWnlnSHZ3aGhzeWtB?oc=5\" target=\"_blank\">北海道の需給調整市場、12月3日に一次調整力の申し込みが期間中最少</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-    "site_name": "Googleニュース",
-    "source_type": "rss",
-    "primary_category": "Market Trend",
-    "reason": "需給調整市場の申し込み動向の速報性がある。",
-    "score": 70,
-    "is_highly_important": false
-  },
-  {
-    "id": 104769,
-    "title": "岐阜下呂・埼玉滑川の蓄電所が稼働、JEPXで取引開始 - Dellows News",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wQnNNRnJ0eGNwSDVudXhuT0plNnpIOWYwbVIwdGdnS04xUlpUajFraFl1SC1mdGhlQWJJV0hOWmtEQzJvR1NJ?oc=5",
-    "published": "Thu, 03 Dec 2026 08:49:13 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wQnNNRnJ0eGNwSDVudXhuT0plNnpIOWYwbVIwdGdnS04xUlpUajFraFl1SC1mdGhlQWJJV0hOWmtEQzJvR1NJ?oc=5\" target=\"_blank\">岐阜下呂・埼玉滑川の蓄電所が稼働、JEPXで取引開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-    "site_name": "Googleニュース",
-    "source_type": "rss",
-    "primary_category": "Project",
-    "reason": "稼働開始と取引開始の重要ニュース。",
-    "score": 75,
-    "is_highly_important": false
-  },
-  {
-    "id": 108751,
-    "title": "川合弘人【富士見町議会】 大規模蓄電池施設の建設にどう対応するか 富士見町が条例の見直しを検討へ - 選挙ドットコム",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWU5vM3JrNTNPT1l6QldBZ21ZVXBfNDFnWnB6YzJKVGxmUmtjdzBkWWpqNUtPSUV6UkFSNzZXSGUxSVZ1Nm9ITzhjVnRSWUEtM09kSHlra0s1OVpGN25z?oc=5",
-    "published": "Thu, 03 Dec 2026 15:46:02 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWU5vM3JrNTNPT1l6QldBZ21ZVXBfNDFnWnB6YzJKVGxmUmtjdzBkWWpqNUtPSUV6UkFSNzZXSGUxSVZ1Nm9ITzhjVnRSWUEtM09kSHlra0s1OVpGN25z?oc=5\" target=\"_blank\">川合弘人【富士見町議会】 大規模蓄電池施設の建設にどう対応するか 富士見町が条例の見直しを検討へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">選挙ドットコム</font>",
-    "site_name": "Googleニュース",
-    "source_type": "rss",
-    "primary_category": "Policy",
-    "reason": "自治体の条例見直しは開発動向に関わる重要な情報。",
-    "score": 75,
-    "is_highly_important": false
-  },
-  {
-    "id": 712749,
-    "title": "日創グループ、蓄電池併設の太陽光発電所 岩手で建設 - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bXQtcGl6QzBCNkl5LWpLU1JEOFRJTWtnS1VTX3hFaExydTJkZ1dqam5HM2JraXpMWEkxM0ZqbnA3d01NLUhhRlFCeXkwS3hmdVhCX19IMl9WTHRpR3VXN0pKREF3YlFxNUhoWQ?oc=5",
-    "published": "Thu, 03 Dec 2026 10:51:40 GMT",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE12bXQtcGl6QzBCNkl5LWpLU1JEOFRJTWtnS1VTX3hFaExydTJkZ1dqam5HM2JraXpMWEkxM0ZqbnA3d01NLUhhRlFCeXkwS3hmdVhCX19IMl9WTHRpR3VXN0pKREF3YlFxNUhoWQ?oc=5\" target=\"_blank\">日創グループ、蓄電池併設の太陽光発電所 岩手で建設</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-    "site_name": "Googleニュース",
-    "source_type": "rss",
-    "primary_category": "Project",
-    "reason": "地域案件であるが太陽光と併設の動向として重要。",
-    "score": 70,
-    "is_highly_important": false
+    "reason": "大手企業間の共同検討開始という重要ニュース。",
+    "score": 85,
+    "is_highly_important": true
   }
 ]
