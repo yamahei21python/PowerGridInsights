@@ -1,46 +1,60 @@
 [
   {
-    "topic_name": "日本蓄電池株式会社によるNC揖斐川町谷汲名札蓄電所の受電開始",
+    "topic_name": "需給調整市場における系統用蓄電池の運用データ分析",
     "article_ids": [
-      144332,
-      241741
+      795209,
+      493352,
+      62129
     ],
     "articles": [
       {
-        "id": 144332,
-        "title": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始 - 高崎前橋経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RTkEyRU5IdXZ3eURvQzBUZkFpX3JMRGt4dmVsSnl3a2l0czlIVFM3ek9wb0I3c3I2ZTZqS25yTWtYYU1BZHlfTTNFZHk2UC0zNW05Und3?oc=5",
-        "published": "Thu, 03 Dec 2026 08:26:05 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RTkEyRU5IdXZ3eURvQzBUZkFpX3JMRGt4dmVsSnl3a2l0czlIVFM3ek9wb0I3c3I2ZTZqS25yTWtYYU1BZHlfTTNFZHk2UC0zNW05Und3?oc=5\" target=\"_blank\">【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">高崎前橋経済新聞</font>",
+        "id": 795209,
+        "title": "プレスリリース：揚水発電が止まると、蓄電所（系統用蓄電池）が「待機」を売る市場の買う量が増えます 中国地方は12月1日、1種類で12MWが66MWに増えました（PR TIMES） - 毎日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUTJRa0lLX3ZtcE1uNUVoYzZzLVpiM0RYWDZ6SUdWUXBEZWRMazRPVE03UktHTnNwT2pOMUJ1OHlJbk9rcl9EZHF0dEd4VTNTbWFvTWc0dGxSWUd3T0hmdUllcE5BeU5x?oc=5",
+        "published": "Fri, 04 Dec 2026 06:23:09 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUTJRa0lLX3ZtcE1uNUVoYzZzLVpiM0RYWDZ6SUdWUXBEZWRMazRPVE03UktHTnNwT2pOMUJ1OHlJbk9rcl9EZHF0dEd4VTNTbWFvTWc0dGxSWUd3T0hmdUllcE5BeU5x?oc=5\" target=\"_blank\">プレスリリース：揚水発電が止まると、蓄電所（系統用蓄電池）が「待機」を売る市場の買う量が増えます 中国地方は12月1日、1種類で12MWが66MWに増えました（PR TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Project",
-        "reason": "系統用蓄電所の受電開始という具体的な進捗。",
-        "score": 75,
+        "primary_category": "Market Trend",
+        "reason": "系統用蓄電池の市場運用に関する具体的データ。",
+        "score": 70,
         "is_highly_important": true
       },
       {
-        "id": 241741,
-        "title": "【日本蓄電池との共同プロジェクト】岐阜県揖斐郡で約2MW系統用蓄電所が受電開始 - PR TIMES",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NkxXVUtiR1dVdVdJMGNLbkVHMFNmUUZ2SWw2S0pTd2FkLVpoQkYwM0ozcTB4dkI2emdjVmpJZGJkeFQya01wbTUwYWJwLVAwd3hUVGluM1pTa0k0cVpTV3lHc3Npb1d2d2c?oc=5",
-        "published": "Thu, 03 Dec 2026 03:00:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE42NkxXVUtiR1dVdVdJMGNLbkVHMFNmUUZ2SWw2S0pTd2FkLVpoQkYwM0ozcTB4dkI2emdjVmpJZGJkeFQya01wbTUwYWJwLVAwd3hUVGluM1pTa0k0cVpTV3lHc3Npb1d2d2c?oc=5\" target=\"_blank\">【日本蓄電池との共同プロジェクト】岐阜県揖斐郡で約2MW系統用蓄電所が受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "id": 493352,
+        "title": "蓄電所（系統用蓄電池）の市場ノート12月号を公開 11月に管区ごとに値段が違った訳と、12月に見込まれる7つの出来事を、公表データでまとめました - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0M2RXajRoN2kyQ0FRa2YxSlJxSlpKdnI0eE1vZ3lGcUgtRTh2U0s0V3d0TVlvc1NYYTBjMnNFX3NKOUFlWEhBTUM1MkpncEF5N1dHUDZMblR0Q29vRHhaTjJfMGQ4VWRuSFNfM1A4ZTcyZw?oc=5",
+        "published": "Fri, 04 Dec 2026 10:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFA0M2RXajRoN2kyQ0FRa2YxSlJxSlpKdnI0eE1vZ3lGcUgtRTh2U0s0V3d0TVlvc1NYYTBjMnNFX3NKOUFlWEhBTUM1MkpncEF5N1dHUDZMblR0Q29vRHhaTjJfMGQ4VWRuSFNfM1A4ZTcyZw?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）の市場ノート12月号を公開 11月に管区ごとに値段が違った訳と、12月に見込まれる7つの出来事を、公表データでまとめました</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Project",
-        "reason": "系統用蓄電所の稼働開始という重要情報。",
-        "score": 75,
+        "primary_category": "Market Analysis",
+        "reason": "系統運用における市場動向の詳細解説。",
+        "score": 70,
+        "is_highly_important": true
+      },
+      {
+        "id": 62129,
+        "title": "大雪予報の12月3日、蓄電所（系統用蓄電池）や発電所が「待機」を売る北海道の市場で、一次調整力の申し込みが10月1日からで最少になりました - 時事ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EWGxFY2NPbC1KSlAzbzU1TEVpRVlYelBCMW10eHhlUlRsZnVvUTNqLWROTGc3Z2d3VmpyWC1fQXFYSE5KY1FvdnJEeFJBalc1ZHV1a2R6ZDlTUVRoeWM2aWVIVEIxVWtvNEJB?oc=5",
+        "published": "Thu, 03 Dec 2026 23:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1EWGxFY2NPbC1KSlAzbzU1TEVpRVlYelBCMW10eHhlUlRsZnVvUTNqLWROTGc3Z2d3VmpyWC1fQXFYSE5KY1FvdnJEeFJBalc1ZHV1a2R6ZDlTUVRoeWM2aWVIVEIxVWtvNEJB?oc=5\" target=\"_blank\">大雪予報の12月3日、蓄電所（系統用蓄電池）や発電所が「待機」を売る北海道の市場で、一次調整力の申し込みが10月1日からで最少になりました</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "系統用蓄電池の需給調整の具体データ。",
+        "score": 70,
         "is_highly_important": true
       }
     ],
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "日本蓄電池とリミックスポイントの共同開発による約2MW/8MWh規模の系統用蓄電所が受電開始",
-        "CATL製セルとTMEIC製PCSの組み合わせを採用し、高効率な需給調整市場・容量市場への最適運用を志向",
-        "リミックスポイントは2029年3月期までに48か所の開発を目標としており、系統用蓄電を経営の重点成長領域と位置付け"
+        "需給調整市場におけるエリア間価格差の拡大と、揚水発電の休止に伴う調整力調達構造の変化",
+        "一次調整力価格の低下傾向と三次調整力2の価格上昇という商品間の需給乖離",
+        "気象リスクや予備率低下局面における応札減少と、それによる価格高騰の顕在化"
       ],
-      "insight": "本案件は典型的な2MW/8MWh（4時間定格）の標準的な構成だが、注目はリミックスポイントの急拡大戦略にある。CATLとTMEICという堅実なサプライチェーンを構築し、需給調整市場での収益化を前提とした「量産・多拠点化」にシフトしている点は評価できる。今後は調達価格の変動リスクをどうヘッジし、特定市場の価格下落局面でいかに多市場（JEPX・容量）との最適スイッチングを行うかが収益性の分水嶺となる。"
+      "insight": "系統用蓄電池の収益構造は、JEPXの裁定取引に加え、需給調整市場の需給タイト化による「スパイク価格」の取り込みへシフトしている。特に揚水発電のメンテ休止が調整力需要を押し上げる構造が定着しつつあり、今後は気象予測に基づいた予備率低下時の機動的なプライシング戦略が、蓄電所運用のアルゴリズムにおける最大の差別化要因となるだろう。"
     }
   }
 ]
