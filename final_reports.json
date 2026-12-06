@@ -1,60 +1,46 @@
 [
   {
-    "topic_name": "需給調整市場における系統用蓄電池の運用データ分析",
+    "topic_name": "系統用蓄電池取引プラットフォーム「BLUEHOUR」の公開",
     "article_ids": [
-      795209,
-      493352,
-      62129
+      5415,
+      254701
     ],
     "articles": [
       {
-        "id": 795209,
-        "title": "プレスリリース：揚水発電が止まると、蓄電所（系統用蓄電池）が「待機」を売る市場の買う量が増えます 中国地方は12月1日、1種類で12MWが66MWに増えました（PR TIMES） - 毎日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUTJRa0lLX3ZtcE1uNUVoYzZzLVpiM0RYWDZ6SUdWUXBEZWRMazRPVE03UktHTnNwT2pOMUJ1OHlJbk9rcl9EZHF0dEd4VTNTbWFvTWc0dGxSWUd3T0hmdUllcE5BeU5x?oc=5",
-        "published": "Fri, 04 Dec 2026 06:23:09 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUTJRa0lLX3ZtcE1uNUVoYzZzLVpiM0RYWDZ6SUdWUXBEZWRMazRPVE03UktHTnNwT2pOMUJ1OHlJbk9rcl9EZHF0dEd4VTNTbWFvTWc0dGxSWUd3T0hmdUllcE5BeU5x?oc=5\" target=\"_blank\">プレスリリース：揚水発電が止まると、蓄電所（系統用蓄電池）が「待機」を売る市場の買う量が増えます 中国地方は12月1日、1種類で12MWが66MWに増えました（PR TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+        "id": 5415,
+        "title": "系統用蓄電池案件の売主と買主をつなぐ取引プラットフォーム「BLUEHOUR」を公開 - 北海道新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMTlzMWpyYmVuTW9IbVJBN0RiRklSQkJGYjRMbW5sQTB5NE9lT2tMUlhUdVhWaXJtc2ZOeThCUXVDQ1VuQnJEc3VES2thRlhoT0Z6OThLT0hfWUdBWUFkaUtkOXhmMjE2WVJMUllRbnBSdVh1aUpxZFMtNVFtXzQ5QUJrdDNBeFdo?oc=5",
+        "published": "Fri, 04 Dec 2026 23:07:03 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMTlzMWpyYmVuTW9IbVJBN0RiRklSQkJGYjRMbW5sQTB5NE9lT2tMUlhUdVhWaXJtc2ZOeThCUXVDQ1VuQnJEc3VES2thRlhoT0Z6OThLT0hfWUdBWUFkaUtkOXhmMjE2WVJMUllRbnBSdVh1aUpxZFMtNVFtXzQ5QUJrdDNBeFdo?oc=5\" target=\"_blank\">系統用蓄電池案件の売主と買主をつなぐ取引プラットフォーム「BLUEHOUR」を公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trend",
-        "reason": "系統用蓄電池の市場運用に関する具体的データ。",
-        "score": 70,
+        "primary_category": "Market",
+        "reason": "系統用蓄電池の取引プラットフォーム公開。市場の流動化。",
+        "score": 75,
         "is_highly_important": true
       },
       {
-        "id": 493352,
-        "title": "蓄電所（系統用蓄電池）の市場ノート12月号を公開 11月に管区ごとに値段が違った訳と、12月に見込まれる7つの出来事を、公表データでまとめました - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0M2RXajRoN2kyQ0FRa2YxSlJxSlpKdnI0eE1vZ3lGcUgtRTh2U0s0V3d0TVlvc1NYYTBjMnNFX3NKOUFlWEhBTUM1MkpncEF5N1dHUDZMblR0Q29vRHhaTjJfMGQ4VWRuSFNfM1A4ZTcyZw?oc=5",
-        "published": "Fri, 04 Dec 2026 10:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFA0M2RXajRoN2kyQ0FRa2YxSlJxSlpKdnI0eE1vZ3lGcUgtRTh2U0s0V3d0TVlvc1NYYTBjMnNFX3NKOUFlWEhBTUM1MkpncEF5N1dHUDZMblR0Q29vRHhaTjJfMGQ4VWRuSFNfM1A4ZTcyZw?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）の市場ノート12月号を公開 11月に管区ごとに値段が違った訳と、12月に見込まれる7つの出来事を、公表データでまとめました</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "id": 254701,
+        "title": "RIA PARTNERSが系統用蓄電池取引プラットフォームBLUEHOURを公開 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82ZzlUcXBxdE1ESVEtZDFmRWpCNDRaOXNjcXE0dGFvVk84VWZibWJVTFZsUlhveGF5dnFOWncwVUdzS1o0UXFz?oc=5",
+        "published": "Sat, 05 Dec 2026 11:40:33 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE82ZzlUcXBxdE1ESVEtZDFmRWpCNDRaOXNjcXE0dGFvVk84VWZibWJVTFZsUlhveGF5dnFOWncwVUdzS1o0UXFz?oc=5\" target=\"_blank\">RIA PARTNERSが系統用蓄電池取引プラットフォームBLUEHOURを公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Analysis",
-        "reason": "系統運用における市場動向の詳細解説。",
+        "primary_category": "Market",
+        "reason": "取引プラットフォームの発表。再掲・市場の動き。",
         "score": 70,
-        "is_highly_important": true
-      },
-      {
-        "id": 62129,
-        "title": "大雪予報の12月3日、蓄電所（系統用蓄電池）や発電所が「待機」を売る北海道の市場で、一次調整力の申し込みが10月1日からで最少になりました - 時事ドットコム",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EWGxFY2NPbC1KSlAzbzU1TEVpRVlYelBCMW10eHhlUlRsZnVvUTNqLWROTGc3Z2d3VmpyWC1fQXFYSE5KY1FvdnJEeFJBalc1ZHV1a2R6ZDlTUVRoeWM2aWVIVEIxVWtvNEJB?oc=5",
-        "published": "Thu, 03 Dec 2026 23:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1EWGxFY2NPbC1KSlAzbzU1TEVpRVlYelBCMW10eHhlUlRsZnVvUTNqLWROTGc3Z2d3VmpyWC1fQXFYSE5KY1FvdnJEeFJBalc1ZHV1a2R6ZDlTUVRoeWM2aWVIVEIxVWtvNEJB?oc=5\" target=\"_blank\">大雪予報の12月3日、蓄電所（系統用蓄電池）や発電所が「待機」を売る北海道の市場で、一次調整力の申し込みが10月1日からで最少になりました</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Market Trend",
-        "reason": "系統用蓄電池の需給調整の具体データ。",
-        "score": 70,
-        "is_highly_important": true
+        "is_highly_important": false
       }
     ],
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "需給調整市場におけるエリア間価格差の拡大と、揚水発電の休止に伴う調整力調達構造の変化",
-        "一次調整力価格の低下傾向と三次調整力2の価格上昇という商品間の需給乖離",
-        "気象リスクや予備率低下局面における応札減少と、それによる価格高騰の顕在化"
+        "系統用蓄電池の権利譲渡・完成売り案件を扱う法人向け専用プラットフォーム「BLUEHOUR」が始動",
+        "権利者確認と系統接続状況の精査により、情報の不透明さや二重媒介等の商流リスクを排除",
+        "NDA締結から交渉までを一気通貫で管理し、海外投資家も視野に入れた英語対応を実装"
       ],
-      "insight": "系統用蓄電池の収益構造は、JEPXの裁定取引に加え、需給調整市場の需給タイト化による「スパイク価格」の取り込みへシフトしている。特に揚水発電のメンテ休止が調整力需要を押し上げる構造が定着しつつあり、今後は気象予測に基づいた予備率低下時の機動的なプライシング戦略が、蓄電所運用のアルゴリズムにおける最大の差別化要因となるだろう。"
+      "insight": "接続申込に対し稼働実績が極端に少ない現状（約0.4%）は、開発の停滞と出口戦略の未整備を物語る。本作の真価は単なるマッチングではなく、市場のボトルネックである『情報の非対称性』をプラットフォーマーが仲介権限で統制し、金融商品としての流動性を担保しようとする点にある。蓄電池が不動産に近い資産クラスへと昇華する重要な一歩だ。"
     }
   }
 ]
