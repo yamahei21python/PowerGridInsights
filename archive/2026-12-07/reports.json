@@ -1,0 +1,46 @@
+[
+  {
+    "topic_name": "系統用蓄電池の新規事業とプラットフォーム",
+    "article_ids": [
+      920107,
+      277932
+    ],
+    "articles": [
+      {
+        "id": 920107,
+        "title": "系統用蓄電池案件の売主と買主をつなぐ取引プラットフォーム「BLUEHOUR」を公開 - 北海道新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVF96TnFUeFNlTDZzLUhFNEZCN21mUzBkVTI5SEk3SkVKaTJjeENtbk9GdTBLLVh3SF9JVjJ0UkFLRDdaTzQtYnpXT2JxZHVhTXBKUktrdXRSX3BXSGpNaGxlSVBnQnVJcFdHdVdzcFJrQUVBZDRBQlhSSlBwVFZxUTUtRURmaDVZ?oc=5",
+        "published": "Sat, 05 Dec 2026 21:49:45 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVF96TnFUeFNlTDZzLUhFNEZCN21mUzBkVTI5SEk3SkVKaTJjeENtbk9GdTBLLVh3SF9JVjJ0UkFLRDdaTzQtYnpXT2JxZHVhTXBKUktrdXRSX3BXSGpNaGxlSVBnQnVJcFdHdVdzcFJrQUVBZDRBQlhSSlBwVFZxUTUtRURmaDVZ?oc=5\" target=\"_blank\">系統用蓄電池案件の売主と買主をつなぐ取引プラットフォーム「BLUEHOUR」を公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "市場動向",
+        "reason": "系統用蓄電池の取引プラットフォーム開設は市場整備に寄与。",
+        "score": 70,
+        "is_highly_important": true
+      },
+      {
+        "id": 277932,
+        "title": "エコ革、系統用蓄電池事業が本格稼働フェーズへ。全国11か所の系統用蓄電所が系統連系完了、3か所が運転開始。 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObnlqajdvSV90OWtkSkphTmpucTNvdUlHaV85bXI1QW1xLU8zRUpnV0tRSDhhc2d5NFpWakhCODlQV2pWUTN5c2JNVTB0RjhING5KWGVyS0l2Ym16SWVFQ1BqQlJfd21KRUx1d1MzWG5MTWdfd1M1cmJOdEY4VnJVSVpIN3FNb1ZSTW5vdXpB?oc=5",
+        "published": "Sun, 06 Dec 2026 00:56:15 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxObnlqajdvSV90OWtkSkphTmpucTNvdUlHaV85bXI1QW1xLU8zRUpnV0tRSDhhc2d5NFpWakhCODlQV2pWUTN5c2JNVTB0RjhING5KWGVyS0l2Ym16SWVFQ1BqQlJfd21KRUx1d1MzWG5MTWdfd1M1cmJOdEY4VnJVSVpIN3FNb1ZSTW5vdXpB?oc=5\" target=\"_blank\">エコ革、系統用蓄電池事業が本格稼働フェーズへ。全国11か所の系統用蓄電所が系統連系完了、3か所が運転開始。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "蓄電池プロジェクト",
+        "reason": "複数の系統用蓄電池が本格稼働した重要な動向。",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "系統用蓄電池の流動性を高める取引プラットフォーム『BLUEHOUR』が登場",
+        "エコ革が全国11か所の系統連系を達成し、蓄電池事業が本格稼働フェーズへ移行",
+        "開発・施工から運用・取引まで、蓄電池インフラの商流が垂直統合から市場型へと進化"
+      ],
+      "insight": "系統用蓄電池が乱立するなか、物理的な開発（エコ革の事例）に加え、金融的出口戦略である『BLUEHOUR』のようなプラットフォームが登場したことは、市場の成熟を意味する。今後は蓄電池の資産価値の透明化が加速し、開発主導のモデルから、REITやファンドを見据えた資産運用・取引の高度化が競争の焦点となる。"
+    }
+  }
+]
