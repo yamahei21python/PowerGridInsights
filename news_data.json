@@ -1,661 +1,67 @@
 {
-  "updated_at": "2026-12-10 09:10:23",
-  "total_count": 99,
+  "updated_at": "2026-12-11 02:13:48",
+  "total_count": 53,
   "articles": [
     {
-      "id": 114489,
-      "title": "IGホールディングスの矢花社長「AI導入支援や蓄電池事業が成長」 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWFZxSHdHdUhxX0d5c3BzTUs1blpFc3oxSDcwLW0tTFNVMENrSEI5bVlyY00zbUt3VEpwdlktcXl6c25ESmk3bGRHNy1oWVpBV0hUSTIwSEhJZ1l0QkRQd3h1VTBac3V3V25KVg?oc=5",
-      "published": "Wed, 09 Dec 2026 19:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWFZxSHdHdUhxX0d5c3BzTUs1blpFc3oxSDcwLW0tTFNVMENrSEI5bVlyY00zbUt3VEpwdlktcXl6c25ESmk3bGRHNy1oWVpBV0hUSTIwSEhJZ1l0QkRQd3h1VTBac3V3V25KVg?oc=5\" target=\"_blank\">IGホールディングスの矢花社長「AI導入支援や蓄電池事業が成長」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "id": 403076,
+      "title": "はじめに：『「蓄電池」が生むエネルギーの価格破壊と新ビジネス 電力系統を100年ぶりに刷新』 - 日経BOOKプラス",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YQTFOZFd3ZDJSRm11ZE0wSHE1LWYwUFVjWC1RcTQ5Z3J5VVBhZF8yQVRadS1mb0Q3TDFYY3Bwa0FfZ241OTZMOVRFT0JjT0tpNnZMS2VCSnRFU2xnb2xORDJmeW5VY0NOZEp5Zg?oc=5",
+      "published": "Thu, 10 Dec 2026 20:02:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5YQTFOZFd3ZDJSRm11ZE0wSHE1LWYwUFVjWC1RcTQ5Z3J5VVBhZF8yQVRadS1mb0Q3TDFYY3Bwa0FfZ241OTZMOVRFT0JjT0tpNnZMS2VCSnRFU2xnb2xORDJmeW5VY0NOZEp5Zg?oc=5\" target=\"_blank\">はじめに：『「蓄電池」が生むエネルギーの価格破壊と新ビジネス 電力系統を100年ぶりに刷新』</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BOOKプラス</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 852333,
-      "title": "中国の海博思創、蓄電池システム集成設備の生産プロジェクトを1年延期 2028年1月に - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sLXU2NVd4NjcyN0EwSXhPbXV6b190bjFHYUFHWXBxQkVsRmRIRW5Cc28xY01FdW04UVotOXRYSzhFbHZxTzJJTWs2WmxlVXhOS3FRWHpNQmZ5VFdNTThQVjFxTzZkS3BIU1hZZjRqU3BreENY?oc=5",
-      "published": "Wed, 09 Dec 2026 11:55:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9sLXU2NVd4NjcyN0EwSXhPbXV6b190bjFHYUFHWXBxQkVsRmRIRW5Cc28xY01FdW04UVotOXRYSzhFbHZxTzJJTWs2WmxlVXhOS3FRWHpNQmZ5VFdNTThQVjFxTzZkS3BIU1hZZjRqU3BreENY?oc=5\" target=\"_blank\">中国の海博思創、蓄電池システム集成設備の生産プロジェクトを1年延期 2028年1月に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+      "id": 404280,
+      "title": "「固体蓄電池」の県内普及目指す 立神鐵工所が説明会 沖縄 - 琉球新報デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80TkFUZDNWNGtQVUt3UG1wSEZqMXNMVjlmV2gzVjlIWWlyeE80UnFLTnJwVWltSkRsVjI0S2tQZGJYcTd1WFJzUlU5QkJmYVEtbEdfenhKOEx3eWIwUzdXNVl3?oc=5",
+      "published": "Thu, 10 Dec 2026 20:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE80TkFUZDNWNGtQVUt3UG1wSEZqMXNMVjlmV2gzVjlIWWlyeE80UnFLTnJwVWltSkRsVjI0S2tQZGJYcTd1WFJzUlU5QkJmYVEtbEdfenhKOEx3eWIwUzdXNVl3?oc=5\" target=\"_blank\">「固体蓄電池」の県内普及目指す 立神鐵工所が説明会 沖縄</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">琉球新報デジタル</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 996692,
-      "title": "グッドフェローズ、蓄電池候補地を系統連系の観点で点数化 - ニュース - メガソーラービジネス plus - 日経BP",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWXM5VzZKUGRsb242MENDdGQydVZmVTVnb1p4VEJocE5XRWR6ZV9fYjVlWjFqY1NDXzE0RWdBQnpIZXVqUnljRUF3eE96M21xVVd2d1pGZEVESGVHa3czSU9IR0ZjQTAxWXFMb2xrc3BmX2tl?oc=5",
-      "published": "Wed, 09 Dec 2026 01:13:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWXM5VzZKUGRsb242MENDdGQydVZmVTVnb1p4VEJocE5XRWR6ZV9fYjVlWjFqY1NDXzE0RWdBQnpIZXVqUnljRUF3eE96M21xVVd2d1pGZEVESGVHa3czSU9IR0ZjQTAxWXFMb2xrc3BmX2tl?oc=5\" target=\"_blank\">グッドフェローズ、蓄電池候補地を系統連系の観点で点数化 - ニュース - メガソーラービジネス plus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BP</font>",
+      "id": 95089,
+      "title": "JAXA宇宙戦略基金、衛星部品の国産化へ 採択7社が太陽電池・蓄電池などの開発状況を報告 - 月刊「事業構想」オンライン",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbkZzZEF1N0o4a3ZxalMtd19DaERldHNneFlXWEFkRUpLUm1vSEtlMnROY1lCaEJGc29mR2xOVFJkenZ4UlBGcm0tclgwMGpBR1ZmZDd4NlZWQ0dSVTRGcnV1SlItdmw1LWhrSnB0SHM0WjhUcGhCV1gwQy1TVHZyZVR3MzJWZw?oc=5",
+      "published": "Fri, 11 Dec 2026 01:30:10 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQbkZzZEF1N0o4a3ZxalMtd19DaERldHNneFlXWEFkRUpLUm1vSEtlMnROY1lCaEJGc29mR2xOVFJkenZ4UlBGcm0tclgwMGpBR1ZmZDd4NlZWQ0dSVTRGcnV1SlItdmw1LWhrSnB0SHM0WjhUcGhCV1gwQy1TVHZyZVR3MzJWZw?oc=5\" target=\"_blank\">JAXA宇宙戦略基金、衛星部品の国産化へ 採択7社が太陽電池・蓄電池などの開発状況を報告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">月刊「事業構想」オンライン</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 832482,
-      "title": "次世代蓄電池など研究開発センター開設 正興電機、北九州学研都市に [福岡県] - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Idjh0R1dBNG40ODNGWnBtc2NNRlJiSFpCT1hjbUUzZlVFeFJ0enM0bzFVQzVUTmFKMHpPRENkLWQxWlBiLXhQajdJdjlfVHpicFNtcXotcWJ2Z1BoT1RLTHVyanFhdWs?oc=5",
-      "published": "Wed, 09 Dec 2026 07:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Idjh0R1dBNG40ODNGWnBtc2NNRlJiSFpCT1hjbUUzZlVFeFJ0enM0bzFVQzVUTmFKMHpPRENkLWQxWlBiLXhQajdJdjlfVHpicFNtcXotcWJ2Z1BoT1RLTHVyanFhdWs?oc=5\" target=\"_blank\">次世代蓄電池など研究開発センター開設 正興電機、北九州学研都市に [福岡県]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
+      "id": 250155,
+      "title": "需給調整市場の蓄電池枠、東京81％・中部96％が埋まる - ニュース - メガソーラービジネス plus - 日経BP",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14cmtnX1c4TGxtRmE5QnVUUDdhVExnWlFaY2NaV1phRnZnZzF3eklsMnRjRXJyVUxORzJOSmxpWXA4aGV4a3hRUmhxZmFZcDZDMHdteXNrUU5zcjV6WGRfdk9EclpuSjVEdFRBT2ZmOGVfQkN4?oc=5",
+      "published": "Thu, 10 Dec 2026 02:27:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE14cmtnX1c4TGxtRmE5QnVUUDdhVExnWlFaY2NaV1phRnZnZzF3eklsMnRjRXJyVUxORzJOSmxpWXA4aGV4a3hRUmhxZmFZcDZDMHdteXNrUU5zcjV6WGRfdk9EclpuSjVEdFRBT2ZmOGVfQkN4?oc=5\" target=\"_blank\">需給調整市場の蓄電池枠、東京81％・中部96％が埋まる - ニュース - メガソーラービジネス plus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BP</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 845333,
-      "title": "再エネ導入補助 拡充検討 市長表明 蓄電池など対象 - 北海道新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRVXV4ZXdrV3lJSEdOaHJfRGxnVGtUV1N5a2hJNUM5UWVCcDA1WDNHLXNtVTR3VUtvbnNVZlBDUDVkLVR4emd0SmNqM3o2WDM3ZlV2R1ZncGEzUQ?oc=5",
-      "published": "Wed, 09 Dec 2026 20:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRVXV4ZXdrV3lJSEdOaHJfRGxnVGtUV1N5a2hJNUM5UWVCcDA1WDNHLXNtVTR3VUtvbnNVZlBDUDVkLVR4emd0SmNqM3o2WDM3ZlV2R1ZncGEzUQ?oc=5\" target=\"_blank\">再エネ導入補助 拡充検討 市長表明 蓄電池など対象</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
+      "id": 556004,
+      "title": "パワーエックス、過去最多４０台の大型蓄電池を納入、蓄電容量１０９．６ＭＷｈ - https://kabu-ir.com/",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaRTBKcHhSeGYyeEo5QWdVWnV0dDBXSzdaUlRVdTdfSm9ucE5KQUVLZl9LeldjM1UtWThpOTVuQmktekpyWEdRc1E1b3FjSGxYVFdfdQ?oc=5",
+      "published": "Thu, 10 Dec 2026 22:17:16 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaRTBKcHhSeGYyeEo5QWdVWnV0dDBXSzdaUlRVdTdfSm9ucE5KQUVLZl9LeldjM1UtWThpOTVuQmktekpyWEdRc1E1b3FjSGxYVFdfdQ?oc=5\" target=\"_blank\">パワーエックス、過去最多４０台の大型蓄電池を納入、蓄電容量１０９．６ＭＷｈ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://kabu-ir.com/</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 798596,
-      "title": "ウォルマート、家庭用蓄電池向けにベース・パワーとタックスエクイティ契約を締結 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZWmNBYmZITEFLWXFtUDdaalhKUWxydXlsc01YODh5a3N0X0d4UkUybkpqNmdORVZDMllzTVpDNlprRVRRNHgyTkRJcEhwZm4wU0xNNlc2LXRJZlpDTldFd3B2cWN5dVBoV04tMkxXaWs?oc=5",
-      "published": "Wed, 09 Dec 2026 21:36:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZWmNBYmZITEFLWXFtUDdaalhKUWxydXlsc01YODh5a3N0X0d4UkUybkpqNmdORVZDMllzTVpDNlprRVRRNHgyTkRJcEhwZm4wU0xNNlc2LXRJZlpDTldFd3B2cWN5dVBoV04tMkxXaWs?oc=5\" target=\"_blank\">ウォルマート、家庭用蓄電池向けにベース・パワーとタックスエクイティ契約を締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</font>",
+      "id": 460305,
+      "title": "デジタルグリッド、蓄電池事業が245MWに到達も業績予想は据え置き - Tokyo Brief",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFFDblF1VmhHRXFwcjV1VURqWm15TC1Ld3A1Rlp0cW91X1hPZ0tOLUctWWc0c2VPU29NTVpqdlBlM1ZKTjN4aVZncE10T0hGRGptcVhSTEIyU29ub0JoWmtQNThqRVVNU2o4T0Fwa05laFY0b3JkVkNfX2NlcGlOcW5CSHpqNUxiY0hrRnNyS0tBU2xqMGlYNw?oc=5",
+      "published": "Thu, 10 Dec 2026 11:00:58 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFFDblF1VmhHRXFwcjV1VURqWm15TC1Ld3A1Rlp0cW91X1hPZ0tOLUctWWc0c2VPU29NTVpqdlBlM1ZKTjN4aVZncE10T0hGRGptcVhSTEIyU29ub0JoWmtQNThqRVVNU2o4T0Fwa05laFY0b3JkVkNfX2NlcGlOcW5CSHpqNUxiY0hrRnNyS0tBU2xqMGlYNw?oc=5\" target=\"_blank\">デジタルグリッド、蓄電池事業が245MWに到達も業績予想は据え置き</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tokyo Brief</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 915052,
-      "title": "従来製品の半分程度に小型化 蓄電池「メガパワー２５００」 パワーエックス、出荷スタート - 山陽新聞",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzOG5PX0dJdTN5UlZIYS1ORGdKOURpZk1jZTk2czZZSWJrb1RKdnNON0FqVHVLNnI4VGp2WkY0ZUJHS0RiMjVLVFotMEtaLV8ycU5ITGNRRFNvRjFXZkl2d25TR3FqM2VlTVZaRVRB?oc=5",
-      "published": "Wed, 09 Dec 2026 04:53:32 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFAzOG5PX0dJdTN5UlZIYS1ORGdKOURpZk1jZTk2czZZSWJrb1RKdnNON0FqVHVLNnI4VGp2WkY0ZUJHS0RiMjVLVFotMEtaLV8ycU5ITGNRRFNvRjFXZkl2d25TR3FqM2VlTVZaRVRB?oc=5\" target=\"_blank\">従来製品の半分程度に小型化 蓄電池「メガパワー２５００」 パワーエックス、出荷スタート</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 671972,
-      "title": "Saftへ日本国内の蓄電池プロジェクト2件を発注 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qcDBzWF9DVHRLa3BmZ0poNGR4RkNLcE5aSnktWlNsVUZ2c0pXSEo5OExTbTdqTThOOWZlZlVVb2FreXdQR2YwU2RMa2tsOVV6YTFjTnotLVBGbERCREpzSjN5amtJaGhK?oc=5",
-      "published": "Wed, 09 Dec 2026 19:45:29 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qcDBzWF9DVHRLa3BmZ0poNGR4RkNLcE5aSnktWlNsVUZ2c0pXSEo5OExTbTdqTThOOWZlZlVVb2FreXdQR2YwU2RMa2tsOVV6YTFjTnotLVBGbERCREpzSjN5amtJaGhK?oc=5\" target=\"_blank\">Saftへ日本国内の蓄電池プロジェクト2件を発注</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 618075,
-      "title": "駐車場で発電、自家消費 蓄電池搭載のソーラーカーポート » - Housing Tribune Online",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dk81VUhFR1BwNE4zTEFzczNPUmRMeEEyTzFoM2V6YXJsYkJERWstS1pwRWVRVkt2NUNXSm9ZTkxjeU9vcU9uZ2JVX05oYU9KSWU0NHJ3ajJ6S244ZjEyWA?oc=5",
-      "published": "Wed, 09 Dec 2026 05:04:15 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dk81VUhFR1BwNE4zTEFzczNPUmRMeEEyTzFoM2V6YXJsYkJERWstS1pwRWVRVkt2NUNXSm9ZTkxjeU9vcU9uZ2JVX05oYU9KSWU0NHJ3ajJ6S244ZjEyWA?oc=5\" target=\"_blank\">駐車場で発電、自家消費 蓄電池搭載のソーラーカーポート »</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Housing Tribune Online</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 496431,
-      "title": "BlueBankが手がける経営者のための蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNVG5CbHEtekYtcG40YVdkVEpjZ0lybjlJWDU0cFZTX3lvLWIwZk5yVndpUkMzN3I3YlZ6a2k2ZmhFd0dsU0t1RHFHdEd5NHdTUmFMb1RfR0V1akdQWkJZektXbE1YeDlQbHc?oc=5",
-      "published": "Wed, 09 Dec 2026 08:14:43 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBNVG5CbHEtekYtcG40YVdkVEpjZ0lybjlJWDU0cFZTX3lvLWIwZk5yVndpUkMzN3I3YlZ6a2k2ZmhFd0dsU0t1RHFHdEd5NHdTUmFMb1RfR0V1akdQWkJZektXbE1YeDlQbHc?oc=5\" target=\"_blank\">BlueBankが手がける経営者のための蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 788889,
-      "title": "蓄電所（系統用蓄電池）が待機を売る市場の値段の見通しを、北海道から九州まで9つの管区ごとに理由つきで毎朝公開 管区を横に並べて比べられます｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNMlpWSzlEbGdBSVY2OUhXZWZPVnZwbVlLTHV0WUpseDE2MHU0aEkzM2FUTFRGalZ5MmNVdEFTVjdmbDZPU01nSzFacFNoeHoxdUgwd19ZcXltdDl1QWE4UlRTaFJMdmNqZkJUUzVCU0RjUQ?oc=5",
-      "published": "Wed, 09 Dec 2026 12:10:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBNMlpWSzlEbGdBSVY2OUhXZWZPVnZwbVlLTHV0WUpseDE2MHU0aEkzM2FUTFRGalZ5MmNVdEFTVjdmbDZPU01nSzFacFNoeHoxdUgwd19ZcXltdDl1QWE4UlRTaFJMdmNqZkJUUzVCU0RjUQ?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）が待機を売る市場の値段の見通しを、北海道から九州まで9つの管区ごとに理由つきで毎朝公開 管区を横に並べて比べられます｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 36963,
-      "title": "IGホールディングス、18日上場 IBM製品や蓄電池販売 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JYnN6YUdBQmJMdFNXcmVwQTdweUx1aWRhSjVWMV92M09ucFNiZ1VFNEViWFlTUk15aHRuUE8xZXNnaE9NTVIzRFFCQ2FkSzF3Z0JDVjVCaE9GRTRQam9oUmFtUkpqRlBHT1B4aQ?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9JYnN6YUdBQmJMdFNXcmVwQTdweUx1aWRhSjVWMV92M09ucFNiZ1VFNEViWFlTUk15aHRuUE8xZXNnaE9NTVIzRFFCQ2FkSzF3Z0JDVjVCaE9GRTRQam9oUmFtUkpqRlBHT1B4aQ?oc=5\" target=\"_blank\">IGホールディングス、18日上場 IBM製品や蓄電池販売</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 797476,
-      "title": "富良野市 再生エネ導入の補助拡充を検討 蓄電池や煙突も対象 市議会一般質問 - 北海道新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ITlE4SUNQN0xYc1pkRWhtd2N6djl1MnlUQ3gwMXBMQjktTTBLbndvck5CWERzTDdLbkh5NGJhUENuVlpVY3R2aDZqWWM4VnA5a1V4SllsQzRaUQ?oc=5",
-      "published": "Wed, 09 Dec 2026 07:04:28 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ITlE4SUNQN0xYc1pkRWhtd2N6djl1MnlUQ3gwMXBMQjktTTBLbndvck5CWERzTDdLbkh5NGJhUENuVlpVY3R2aDZqWWM4VnA5a1V4SllsQzRaUQ?oc=5\" target=\"_blank\">富良野市 再生エネ導入の補助拡充を検討 蓄電池や煙突も対象 市議会一般質問</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 238858,
-      "title": "大規模蓄電所向けラインナップ拡充 新型蓄電池や周辺装置を開発 販売強化狙いにパワーエックス - 山陽新聞",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QZ0NnSGxCbUlGd3ZvOUtWYklUS0hXNU1tMDZPSlJrN1VOdV9WUVF1M3hrLXdMNjRWM2c3dWY0N0pkaS1Bd1hCbHhsbmxoU0s4T3gySExVYWVINnN0X2htNkZzTFlMeFV6M3BOS1pfWQ?oc=5",
-      "published": "Wed, 09 Dec 2026 02:02:47 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5QZ0NnSGxCbUlGd3ZvOUtWYklUS0hXNU1tMDZPSlJrN1VOdV9WUVF1M3hrLXdMNjRWM2c3dWY0N0pkaS1Bd1hCbHhsbmxoU0s4T3gySExVYWVINnN0X2htNkZzTFlMeFV6M3BOS1pfWQ?oc=5\" target=\"_blank\">大規模蓄電所向けラインナップ拡充 新型蓄電池や周辺装置を開発 販売強化狙いにパワーエックス</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 8277,
-      "title": "系統用蓄電池事業推進へ共同検討 ＪＲ西と中国電力 基本合意書に調印 - 山陽新聞",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oZGpXTW96Umx4QlJBWFdmVXpPYWVOaFhPS1Z2aE5WZ3FOYVpsWUdUeUw5My1xLTBGdjBwaDM3T0JMWVhsbFkwaG9keGNsZlRBdlR6dVNMS1hqbTl2cUN5ZXBic0dGV0lqcXF0MFBIb2Fib1U?oc=5",
-      "published": "Wed, 09 Dec 2026 01:29:29 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9oZGpXTW96Umx4QlJBWFdmVXpPYWVOaFhPS1Z2aE5WZ3FOYVpsWUdUeUw5My1xLTBGdjBwaDM3T0JMWVhsbFkwaG9keGNsZlRBdlR6dVNMS1hqbTl2cUN5ZXBic0dGV0lqcXF0MFBIb2Fib1U?oc=5\" target=\"_blank\">系統用蓄電池事業推進へ共同検討 ＪＲ西と中国電力 基本合意書に調印</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 462510,
-      "title": "系統用蓄電池（蓄電所）の待機の値段を、海外の研究の11の経験則と比べた調査を公開 日本の需給調整市場の公表データで、そのまま当てはまった物はありませんでした - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1memktd2JyNmNXLWVaQ0ZIamJ4TnV1Y2lIOEdtemZiSVJwVUlTS0gxeW9ZNzhtXzh0YzZfR1doSzVYdExBMUpfNW9mbjFKMnpUdDNtOHkxcU5xa2ZTa183eVNmRUk2czNjTVZhWWRyT2ZQeWFjblpveThWNA?oc=5",
-      "published": "Wed, 09 Dec 2026 14:00:26 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1memktd2JyNmNXLWVaQ0ZIamJ4TnV1Y2lIOEdtemZiSVJwVUlTS0gxeW9ZNzhtXzh0YzZfR1doSzVYdExBMUpfNW9mbjFKMnpUdDNtOHkxcU5xa2ZTa183eVNmRUk2czNjTVZhWWRyT2ZQeWFjblpveThWNA?oc=5\" target=\"_blank\">系統用蓄電池（蓄電所）の待機の値段を、海外の研究の11の経験則と比べた調査を公開 日本の需給調整市場の公表データで、そのまま当てはまった物はありませんでした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 72009,
-      "title": "エナジー・ボールトのオーストラリア蓄電池プロジェクト、系統連系承認を取得 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SNkoteEh2cXh6SXU1ZWkzUTg1NUE5WEp0dlN4al83Tkd0RkRwRTVJTjRqQjNYRWNzX28yTTdobDJ0MzJieThndVZfQVdDWnRFVGhnWkd5TzZwMGdaMUcxNkN2NWtxWklYZnlRTEY0QTQ?oc=5",
-      "published": "Wed, 09 Dec 2026 14:05:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5SNkoteEh2cXh6SXU1ZWkzUTg1NUE5WEp0dlN4al83Tkd0RkRwRTVJTjRqQjNYRWNzX28yTTdobDJ0MzJieThndVZfQVdDWnRFVGhnWkd5TzZwMGdaMUcxNkN2NWtxWklYZnlRTEY0QTQ?oc=5\" target=\"_blank\">エナジー・ボールトのオーストラリア蓄電池プロジェクト、系統連系承認を取得</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 883678,
-      "title": "プライム・スター、レドックスフロー蓄電池システム「Enflow」の中核制御を担うEMSで「JC-STAR（レベル1）」適合ラベルを取得！ - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PMWVXTUtpOXlYdXczTEM0M1M1WVhTYWxodFAtczM1Yml5ckZzTXplMTlMS3ZVbEpGdGZydmZ2dG1qVko1WWxFVnJLcVNCdFVYOWEtMw?oc=5",
-      "published": "Wed, 09 Dec 2026 15:48:38 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PMWVXTUtpOXlYdXczTEM0M1M1WVhTYWxodFAtczM1Yml5ckZzTXplMTlMS3ZVbEpGdGZydmZ2dG1qVko1WWxFVnJLcVNCdFVYOWEtMw?oc=5\" target=\"_blank\">プライム・スター、レドックスフロー蓄電池システム「Enflow」の中核制御を担うEMSで「JC-STAR（レベル1）」適合ラベルを取得！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 63026,
-      "title": "鹿児島の蓄電池火災は何を変えたのか――安全基準と事故報告制度の見直しを読み解くウェビナーを開催 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kVm9iRjEtaHhvS3Nwc3VpczBQd0NqbDRaR0o2d1BTQjZSX25wZWlqaVZhc1pIX0Q2RjdRUEt2U3FTaU1jQVhWR1E2MThkV3ZVVG5OdUstSHBFYW0zc09pa2VIZ2M4eDd6TFdHTmVGT3RHQVpIOVE?oc=5",
-      "published": "Wed, 09 Dec 2026 19:21:32 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9kVm9iRjEtaHhvS3Nwc3VpczBQd0NqbDRaR0o2d1BTQjZSX25wZWlqaVZhc1pIX0Q2RjdRUEt2U3FTaU1jQVhWR1E2MThkV3ZVVG5OdUstSHBFYW0zc09pa2VIZ2M4eDd6TFdHTmVGT3RHQVpIOVE?oc=5\" target=\"_blank\">鹿児島の蓄電池火災は何を変えたのか――安全基準と事故報告制度の見直しを読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 255453,
-      "title": "Fox ESSの家庭用蓄電池「Avocado」、フランスの展示会でデビュー - ニュースと統計 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHZGb1RBSW1jeXJBakJuSjhSUlFUek5WMzhxeGMzTmQ0VVN6bnJvZHFZeDFmQW9LZEo5NlZ2aUFzZk1qU1RCX0dvVzM0RWlfazM0anRUYVVLTUszWnJ0c2Fqb0pSMkJWeFU0Z2w2Sk5QZ1B1QlJSUmk4SHBWM05sMmd4cE9ncFgxYTF3SU1PTVQtVzlwQzBUUDYzTUJ1VmhNVm44YThGQWtWLWxKUlJYTW1JSGljdFE?oc=5",
-      "published": "Wed, 09 Dec 2026 12:41:16 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHZGb1RBSW1jeXJBakJuSjhSUlFUek5WMzhxeGMzTmQ0VVN6bnJvZHFZeDFmQW9LZEo5NlZ2aUFzZk1qU1RCX0dvVzM0RWlfazM0anRUYVVLTUszWnJ0c2Fqb0pSMkJWeFU0Z2w2Sk5QZ1B1QlJSUmk4SHBWM05sMmd4cE9ncFgxYTF3SU1PTVQtVzlwQzBUUDYzTUJ1VmhNVm44YThGQWtWLWxKUlJYTW1JSGljdFE?oc=5\" target=\"_blank\">Fox ESSの家庭用蓄電池「Avocado」、フランスの展示会でデビュー - ニュースと統計</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 140316,
-      "title": "日本充電式電池市場、2035年に138億5360万米ドル規模へ拡大、年平均成長率（CAGR）6.46％を記録する次世代蓄電技術・EV普及・エネルギー貯蔵需要の成長戦略と投資機会 - Newscast.jp",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tdWpyTG5vLWJOenZ3R2JVWWIxUHhXa3pFc2h4RGxJMXFUcnlucHhYWmgwSzRYY3kzZE5jZ2hLc1I0ak1OV2dEaFZ6WGlpMTQ?oc=5",
-      "published": "Wed, 09 Dec 2026 00:30:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tdWpyTG5vLWJOenZ3R2JVWWIxUHhXa3pFc2h4RGxJMXFUcnlucHhYWmgwSzRYY3kzZE5jZ2hLc1I0ak1OV2dEaFZ6WGlpMTQ?oc=5\" target=\"_blank\">日本充電式電池市場、2035年に138億5360万米ドル規模へ拡大、年平均成長率（CAGR）6.46％を記録する次世代蓄電技術・EV普及・エネルギー貯蔵需要の成長戦略と投資機会</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newscast.jp</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 962249,
-      "title": "蓄電所（系統用蓄電池）を電力網につなぐまでの月数、回答書の中央値は東京8か月・九州27か月 データセンターの優先誘導エ - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96cHJRbEJ0N1lYNmRxSmJIUkdveV9GUUhPWUJBVTJ5VmlrUU5ZNGRJUWlFY3RJUXpYbTRqMGZWWklJRUZOYVlOWnVQT1dhMGpTb1FXeg?oc=5",
-      "published": "Wed, 09 Dec 2026 03:21:36 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE96cHJRbEJ0N1lYNmRxSmJIUkdveV9GUUhPWUJBVTJ5VmlrUU5ZNGRJUWlFY3RJUXpYbTRqMGZWWklJRUZOYVlOWnVQT1dhMGpTb1FXeg?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）を電力網につなぐまでの月数、回答書の中央値は東京8か月・九州27か月 データセンターの優先誘導エ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 77023,
-      "title": "【スマートハウス検討層の意識調査】6割以上が、太陽光発電や蓄電池導入に満足！ メリット1位は「電気代の削減」 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ndFZTbWtBQjNOU0dMSVpiWE1wUlNVbDM4LWpXZTJ0WmdRRVZrdEU0QmhzT2pXTl9tTTNjenZYV0otQ0dXVHktMklpMHNfNjFSeTRHTXRGVUdkc3NVdm5DajJBaDBsOWlzNGc?oc=5",
-      "published": "Wed, 09 Dec 2026 01:00:03 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5ndFZTbWtBQjNOU0dMSVpiWE1wUlNVbDM4LWpXZTJ0WmdRRVZrdEU0QmhzT2pXTl9tTTNjenZYV0otQ0dXVHktMklpMHNfNjFSeTRHTXRGVUdkc3NVdm5DajJBaDBsOWlzNGc?oc=5\" target=\"_blank\">【スマートハウス検討層の意識調査】6割以上が、太陽光発電や蓄電池導入に満足！ メリット1位は「電気代の削減」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 176790,
-      "title": "系統用蓄電池の事業成立に必要な収益水準はどこにあるか BALEEN、月次マーケットレポート11月号で標準モデルの「成立 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RalBkN1VLSnpqTVJSVTYxMmNrZWtnX05jSTk1c09LY2NCWGZBZVdEM0JEU01IZE1HUXNMSFRtVkU5MWJfZzFLVVVlREUxbDZtd1BsTw?oc=5",
-      "published": "Wed, 09 Dec 2026 06:48:20 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RalBkN1VLSnpqTVJSVTYxMmNrZWtnX05jSTk1c09LY2NCWGZBZVdEM0JEU01IZE1HUXNMSFRtVkU5MWJfZzFLVVVlREUxbDZtd1BsTw?oc=5\" target=\"_blank\">系統用蓄電池の事業成立に必要な収益水準はどこにあるか BALEEN、月次マーケットレポート11月号で標準モデルの「成立</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 804976,
-      "title": "系統用蓄電池の安全基準を解説するウェビナーを開催予定 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53UzJoT3lRR3NUd2s2NDlKMXc0eG9wbDRhRk53ZW96VE1TZFIxXzNWSkdlSlNKN2Q0ZHMycEpKRkgtLXlJZnJR?oc=5",
-      "published": "Wed, 09 Dec 2026 09:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE53UzJoT3lRR3NUd2s2NDlKMXc0eG9wbDRhRk53ZW96VE1TZFIxXzNWSkdlSlNKN2Q0ZHMycEpKRkgtLXlJZnJR?oc=5\" target=\"_blank\">系統用蓄電池の安全基準を解説するウェビナーを開催予定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 906717,
-      "title": "RSアセットアドバイザーズ、Saftと蓄電池供給契約 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JX1pYQmZXRXZ2a3dQeUJ1bnBoUWFOLW91dmo4UDdVd2dlcFo1Y0Z6Ry1XZDkzZjlURzJDZElGU0JZR0VFLWhv?oc=5",
-      "published": "Wed, 09 Dec 2026 09:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JX1pYQmZXRXZ2a3dQeUJ1bnBoUWFOLW91dmo4UDdVd2dlcFo1Y0Z6Ry1XZDkzZjlURzJDZElGU0JZR0VFLWhv?oc=5\" target=\"_blank\">RSアセットアドバイザーズ、Saftと蓄電池供給契約</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 783953,
-      "title": "BlueBank、宮城県登米市の系統用蓄電池「OwnersFund Energy 1号」が運転開始 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYUldORkxsR0tKaXBhZmliaUhQSXV2OTJiYXV6cWRIR3B5NnZDTFNmUnB1eEMwQVlpUHNNMi1GWGRpSVNRZWVz?oc=5",
-      "published": "Wed, 09 Dec 2026 08:14:43 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYUldORkxsR0tKaXBhZmliaUhQSXV2OTJiYXV6cWRIR3B5NnZDTFNmUnB1eEMwQVlpUHNNMi1GWGRpSVNRZWVz?oc=5\" target=\"_blank\">BlueBank、宮城県登米市の系統用蓄電池「OwnersFund Energy 1号」が運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 224743,
-      "title": "Swatten、住宅用・C&I向けモジュール式高圧電池HQ14-Fを発表 - ニュースと統計 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ25OMnRuOWcxWlM1Undzc0RiZnRrWF83czNWQ2t5aHZuX1BNWEVKbFNCQ1A1Z0tucHpfeXlEUWhYODZtTHUxeFdSbkFzbHZNYzhSNy1fdFlKeTFsUkgzRmNkWVpsLWRaWDEtVnFBSkV4Q0dKRV91VW1YWXhPZlR4Wjljcko5MmdXMHZ4YWpmekxmV1JuMDZLbUN4VkJzMGxQSF9meG1VRkJxT3BPc3hvdUctRmtDOExUTURPR3hn?oc=5",
-      "published": "Wed, 09 Dec 2026 12:01:17 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ25OMnRuOWcxWlM1Undzc0RiZnRrWF83czNWQ2t5aHZuX1BNWEVKbFNCQ1A1Z0tucHpfeXlEUWhYODZtTHUxeFdSbkFzbHZNYzhSNy1fdFlKeTFsUkgzRmNkWVpsLWRaWDEtVnFBSkV4Q0dKRV91VW1YWXhPZlR4Wjljcko5MmdXMHZ4YWpmekxmV1JuMDZLbUN4VkJzMGxQSF9meG1VRkJxT3BPc3hvdUctRmtDOExUTURPR3hn?oc=5\" target=\"_blank\">Swatten、住宅用・C&amp;I向けモジュール式高圧電池HQ14-Fを発表 - ニュースと統計</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 232104,
-      "title": "崖の上の家と、家庭の蓄電池――暮らしを守る負担を、どう分け合うか｜Soichi Noguchi - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9tdUpxSE44TE8xVnNlYnhsbHhfaHlfRFk4UkZEbzFpX0tUVU5iVjNNY19JNzlsXzRSWTRF?oc=5",
-      "published": "Wed, 09 Dec 2026 11:14:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9tdUpxSE44TE8xVnNlYnhsbHhfaHlfRFk4UkZEbzFpX0tUVU5iVjNNY19JNzlsXzRSWTRF?oc=5\" target=\"_blank\">崖の上の家と、家庭の蓄電池――暮らしを守る負担を、どう分け合うか｜Soichi Noguchi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 661522,
-      "title": "BlueBankが手がける経営者のための蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始 (2026年12月9日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CZUdweFBNMzFnQlhqWXZ6TVhBaXdSckhScnMwQm9SMWh0cUpLdFpzUmpPZTRiblRDMlFvZ2N6SVFwM21aVEVhV2JXUVFwSmxEUFRhSWFYNi1Rc0NYVElXLWhn?oc=5",
-      "published": "Wed, 09 Dec 2026 08:14:43 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CZUdweFBNMzFnQlhqWXZ6TVhBaXdSckhScnMwQm9SMWh0cUpLdFpzUmpPZTRiblRDMlFvZ2N6SVFwM21aVEVhV2JXUVFwSmxEUFRhSWFYNi1Rc0NYVElXLWhn?oc=5\" target=\"_blank\">BlueBankが手がける経営者のための蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始 (2026年12月9日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 485217,
-      "title": "電力変換システム市場、2035年までに250億米ドルに拡大予測｜蓄電池導入拡大・再生可能エネルギー・スマートグリッド技術が成長を牽引 - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5USE00WS1mZkZSODlieWFfSGVMRmg1Z1RUOWRzTG9BZWh5ZjRSaFRIcmpiMWtnNEdEQlMyTHZWbzhBYkNnYnlPSXVGeE16Rmt6azBlYjByVnBFSXRzSVVvYWxwYWJxV0xnZUE?oc=5",
-      "published": "Wed, 09 Dec 2026 01:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5USE00WS1mZkZSODlieWFfSGVMRmg1Z1RUOWRzTG9BZWh5ZjRSaFRIcmpiMWtnNEdEQlMyTHZWbzhBYkNnYnlPSXVGeE16Rmt6azBlYjByVnBFSXRzSVVvYWxwYWJxV0xnZUE?oc=5\" target=\"_blank\">電力変換システム市場、2035年までに250億米ドルに拡大予測｜蓄電池導入拡大・再生可能エネルギー・スマートグリッド技術が成長を牽引</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 509566,
-      "title": "【スマートハウス検討層の意識調査】6割以上が、太陽光発電や蓄電池導入に満足！ メリット1位は「電気代の削減」 - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yWFQzcmpDcTRPajNUQVdJT1pCQmhheGtpZmd5WlpwaHdLS3l0aVZ4bTZUamxjODJWQVNCdVN2WUtJQUxEOVlRa3ZmQVZMS05OZFJBT2R6UUVJdU1QcllNa2dR?oc=5",
-      "published": "Wed, 09 Dec 2026 01:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yWFQzcmpDcTRPajNUQVdJT1pCQmhheGtpZmd5WlpwaHdLS3l0aVZ4bTZUamxjODJWQVNCdVN2WUtJQUxEOVlRa3ZmQVZMS05OZFJBT2R6UUVJdU1QcllNa2dR?oc=5\" target=\"_blank\">【スマートハウス検討層の意識調査】6割以上が、太陽光発電や蓄電池導入に満足！ メリット1位は「電気代の削減」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 22330,
-      "title": "電力変換システム市場、2035年までに250億米ドルに拡大予測｜蓄電池導入拡大・再生可能エネルギー・スマートグリッド技術が成長を牽引 - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nUEJhZTJPRXdMaUZ1b3pkWW5WcVotRVZBSW93SVhzV3paY2h0VW5zNkJsZElqMVVtcGZHUGlzR2YzN0dYWGJQeUFYNUpFUHNVYk5JWlR5OHEybUJsdmRqdEpYWDFhdllQa0FLZFBVajdrTkR0czFKbGlQd04?oc=5",
-      "published": "Wed, 09 Dec 2026 01:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1nUEJhZTJPRXdMaUZ1b3pkWW5WcVotRVZBSW93SVhzV3paY2h0VW5zNkJsZElqMVVtcGZHUGlzR2YzN0dYWGJQeUFYNUpFUHNVYk5JWlR5OHEybUJsdmRqdEpYWDFhdllQa0FLZFBVajdrTkR0czFKbGlQd04?oc=5\" target=\"_blank\">電力変換システム市場、2035年までに250億米ドルに拡大予測｜蓄電池導入拡大・再生可能エネルギー・スマートグリッド技術が成長を牽引</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 371918,
-      "title": "【画像】【スマートハウス検討層の意識調査】6割以上が、太陽光発電や蓄電池導入に満足！ メリット1位は「電気代の削減」 1/12 - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tUURBUnNNdzk1WWZmZDdqcE5WdUpqV25KLUtTaHpYM2k5YjRyZU1ONjU4UzhBS2NDNDVmVDljR1FZcFNHRy1LTHBFd3g5UlRmeHkzNGVDd0w1QWU4OUNNa09UWnk2Zl9MZDBOaEZPNXNJYlZjMlZv?oc=5",
-      "published": "Wed, 09 Dec 2026 01:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE8tUURBUnNNdzk1WWZmZDdqcE5WdUpqV25KLUtTaHpYM2k5YjRyZU1ONjU4UzhBS2NDNDVmVDljR1FZcFNHRy1LTHBFd3g5UlRmeHkzNGVDd0w1QWU4OUNNa09UWnk2Zl9MZDBOaEZPNXNJYlZjMlZv?oc=5\" target=\"_blank\">【画像】【スマートハウス検討層の意識調査】6割以上が、太陽光発電や蓄電池導入に満足！ メリット1位は「電気代の削減」 1/12</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 781522,
-      "title": "系統用蓄電池の事業成立に必要な収益水準はどこにあるか BALEEN、月次マーケットレポート11月号で標準モデルの「成立ライン」を初公開（試行） - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DZFBqYmV5dFBnTW5OU3JLSEVjaDNrUHBmR2xlT1Nvd2hFZXAxM2FVdU5JV1VwM0ZNU3ZhRjA2RzZoTWpDZ0J6YWJUWW9EcXNDaEg2YkhEMFB0QTVpTXI3RWRMWGlfNWlxS2c?oc=5",
-      "published": "Wed, 09 Dec 2026 01:30:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1DZFBqYmV5dFBnTW5OU3JLSEVjaDNrUHBmR2xlT1Nvd2hFZXAxM2FVdU5JV1VwM0ZNU3ZhRjA2RzZoTWpDZ0J6YWJUWW9EcXNDaEg2YkhEMFB0QTVpTXI3RWRMWGlfNWlxS2c?oc=5\" target=\"_blank\">系統用蓄電池の事業成立に必要な収益水準はどこにあるか BALEEN、月次マーケットレポート11月号で標準モデルの「成立ライン」を初公開（試行）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 493954,
-      "title": "【東芝】デジタルツインを活用し、電力需給の調整に活用できる設備を統合制御する技術を開発｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Tby12T2c0c0FPb3EyQXdIaVV4WHdiSUVIQkRYMmR5TTdEUzdjWkw3cUZMWGptclpHanQwbjNLQjRBMGJaUWxuTDRxLTVhczlJUTZCSUdsZE14ZnRpTy1WbjJldnhoVzR6d2tmYUl3?oc=5",
-      "published": "Wed, 09 Dec 2026 04:51:04 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1Tby12T2c0c0FPb3EyQXdIaVV4WHdiSUVIQkRYMmR5TTdEUzdjWkw3cUZMWGptclpHanQwbjNLQjRBMGJaUWxuTDRxLTVhczlJUTZCSUdsZE14ZnRpTy1WbjJldnhoVzR6d2tmYUl3?oc=5\" target=\"_blank\">【東芝】デジタルツインを活用し、電力需給の調整に活用できる設備を統合制御する技術を開発｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 610501,
-      "title": "電力変換システム市場、2035年までに250億米ドルに拡大予測｜蓄電池導入拡大・再生可能エネルギー・スマートグリッド技 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XNEk0WTJ1eXJzaUg3djc2VFhDV3JVTmZCa2l0QkJnaVZIMlF2WUtieVZ2QV9XeGJQYlVoVW5iSWVYUy1mZm94ZG16NEZ3UVp2TkRlOTVmRE1LbERvZXZVZHFUODc3YUJLcEFXRGhrT3F5WVk?oc=5",
-      "published": "Wed, 09 Dec 2026 01:09:14 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5XNEk0WTJ1eXJzaUg3djc2VFhDV3JVTmZCa2l0QkJnaVZIMlF2WUtieVZ2QV9XeGJQYlVoVW5iSWVYUy1mZm94ZG16NEZ3UVp2TkRlOTVmRE1LbERvZXZVZHFUODc3YUJLcEFXRGhrT3F5WVk?oc=5\" target=\"_blank\">電力変換システム市場、2035年までに250億米ドルに拡大予測｜蓄電池導入拡大・再生可能エネルギー・スマートグリッド技</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 328466,
-      "title": "サイエンスエックス、需給調整市場の海外経験則11件を検証 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqbER4VFVVWFJ5VXp0dGFOT3dRODBsbUtHa3ZoNTlZcW9mQ1NhTWpMTTh2SXExNHFjNmVoYmsyMW9rZTV1eXU0?oc=5",
-      "published": "Wed, 09 Dec 2026 05:00:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqbER4VFVVWFJ5VXp0dGFOT3dRODBsbUtHa3ZoNTlZcW9mQ1NhTWpMTTh2SXExNHFjNmVoYmsyMW9rZTV1eXU0?oc=5\" target=\"_blank\">サイエンスエックス、需給調整市場の海外経験則11件を検証</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 41191,
-      "title": "SkyDrive、タイのホテル大手デュシットとMoU締結 観光分野で空飛ぶクルマ活用を検討 - LIGARE（リガーレ）",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PWHZIZGRGc0VxUTRUTFNYb3dTdnZqZ0pUY2t5NWdOSGp2QU1ZYmNrcnZQaTBocmxoa3FBdjZVbmQ3VGk5ZzFCaFRQVF81X2RLUnJXR2NDYw?oc=5",
-      "published": "Wed, 09 Dec 2026 05:24:57 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PWHZIZGRGc0VxUTRUTFNYb3dTdnZqZ0pUY2t5NWdOSGp2QU1ZYmNrcnZQaTBocmxoa3FBdjZVbmQ3VGk5ZzFCaFRQVF81X2RLUnJXR2NDYw?oc=5\" target=\"_blank\">SkyDrive、タイのホテル大手デュシットとMoU締結 観光分野で空飛ぶクルマ活用を検討</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGARE（リガーレ）</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 989275,
-      "title": "系統用蓄電池の事業成立に必要な収益水準はどこにあるか BALEEN、月次マーケットレポート11月号で標準モデルの「成立 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qel9BeU1lQTlXLV9CSTFRdXpuQ1dRWXhxalV3aXpub0FzWHVCdTJxczExNHc1RVpGMlZSQUdpeFVCRS1lVzBuX1EzTFRvWWdKeGUxMlNXTDU4TGNMY21nQzI0QlFKMkY4?oc=5",
-      "published": "Wed, 09 Dec 2026 06:48:20 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qel9BeU1lQTlXLV9CSTFRdXpuQ1dRWXhxalV3aXpub0FzWHVCdTJxczExNHc1RVpGMlZSQUdpeFVCRS1lVzBuX1EzTFRvWWdKeGUxMlNXTDU4TGNMY21nQzI0QlFKMkY4?oc=5\" target=\"_blank\">系統用蓄電池の事業成立に必要な収益水準はどこにあるか BALEEN、月次マーケットレポート11月号で標準モデルの「成立</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 454655,
-      "title": "再エネ取引RE Bridge(R) 風力発電にも関心高まる｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ldjBDZ1lMUW5aZXhOWWZRNGlUREVtbFgxSDJmV2RMVnZBdjFiMU5McDFQTHo2QVNNSXJhZ011azJTUlNZa0U3eV9ub0pjV0ItNFBVRUlFbWFpd3d4YlFGaWtFNnpseDFfclI5TGtvNjRMUQ?oc=5",
-      "published": "Wed, 09 Dec 2026 01:15:39 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1ldjBDZ1lMUW5aZXhOWWZRNGlUREVtbFgxSDJmV2RMVnZBdjFiMU5McDFQTHo2QVNNSXJhZ011azJTUlNZa0U3eV9ub0pjV0ItNFBVRUlFbWFpd3d4YlFGaWtFNnpseDFfclI5TGtvNjRMUQ?oc=5\" target=\"_blank\">再エネ取引RE Bridge(R) 風力発電にも関心高まる｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 368120,
-      "title": "BlueBankが手がける経営者のための蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzR3Y3MzNNd3ZnOFBfTk1HZkN4b1FsakVHQ3JVSUNDNTFnN2JZZTFEcTluOWdNb1ozajBsNTB5UkN5ZTZ2VkJNX1F5MWR3dGdvajh6UmZlVi0wbEVobDFRaW9ObVdUYWpLLXpLbThXWDFjWFFuazZUX3ZrYw?oc=5",
-      "published": "Wed, 09 Dec 2026 18:45:36 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBzR3Y3MzNNd3ZnOFBfTk1HZkN4b1FsakVHQ3JVSUNDNTFnN2JZZTFEcTluOWdNb1ozajBsNTB5UkN5ZTZ2VkJNX1F5MWR3dGdvajh6UmZlVi0wbEVobDFRaW9ObVdUYWpLLXpLbThXWDFjWFFuazZUX3ZrYw?oc=5\" target=\"_blank\">BlueBankが手がける経営者のための蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 319673,
-      "title": "【グリーンエナジー 2027年4月期 第2四半期決算】売上高52.3%増の109億円、営業利益2.7倍の8.2億円で通期予想を上方修正 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UOThfeUU5V0VTVzhTQVNncTRCcVRJS2R5NlZkV2lYejhzYlpnek1qWXVHSkdTUzB1aDd5T0k5RWU2QlV1UmFlcWI3TWJVTFB6Q01ndzhueWdndnk2TXJqUnBtdk9FSGlGd2c?oc=5",
-      "published": "Wed, 09 Dec 2026 07:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9UOThfeUU5V0VTVzhTQVNncTRCcVRJS2R5NlZkV2lYejhzYlpnek1qWXVHSkdTUzB1aDd5T0k5RWU2QlV1UmFlcWI3TWJVTFB6Q01ndzhueWdndnk2TXJqUnBtdk9FSGlGd2c?oc=5\" target=\"_blank\">【グリーンエナジー 2027年4月期 第2四半期決算】売上高52.3%増の109億円、営業利益2.7倍の8.2億円で通期予想を上方修正</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 405407,
-      "title": "グリーンエナジー&カンパニー、上期増収増益で通期予想を上方修正 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwai1vTm9DRDJPZGlzNTBxVFJNTEZrQ1RIUG01MW16ZDBBdXFOMElKSWd1WnBXSGVGZG10cXRpSFBJcG1BOEhj?oc=5",
-      "published": "Wed, 09 Dec 2026 07:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwai1vTm9DRDJPZGlzNTBxVFJNTEZrQ1RIUG01MW16ZDBBdXFOMElKSWd1WnBXSGVGZG10cXRpSFBJcG1BOEhj?oc=5\" target=\"_blank\">グリーンエナジー&カンパニー、上期増収増益で通期予想を上方修正</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 48007,
-      "title": "蓄電所（系統用蓄電池）を電力網につなぐまでの月数、回答書の中央値は東京8か月・九州27か月 データセンターの優先誘導エリアが話題の中、売り案件を集計 | サイエンスエックス株式会社のプレスリリース - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IUVd3el9sVHE2Vm41RGNhdHZITUViWW9PU1JJNFV1MjBUQjRscjQ4RGw3c2x0dF92OG95NVVUclY0b0c5TFhScjRINTIydFhKcl85S1llOHk0TEpFVndSUmdGNG9CbUhZbkE?oc=5",
-      "published": "Wed, 09 Dec 2026 01:00:03 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5IUVd3el9sVHE2Vm41RGNhdHZITUViWW9PU1JJNFV1MjBUQjRscjQ4RGw3c2x0dF92OG95NVVUclY0b0c5TFhScjRINTIydFhKcl85S1llOHk0TEpFVndSUmdGNG9CbUhZbkE?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）を電力網につなぐまでの月数、回答書の中央値は東京8か月・九州27か月 データセンターの優先誘導エリアが話題の中、売り案件を集計 | サイエンスエックス株式会社のプレスリリース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 436325,
-      "title": "RIA PARTNERS、BALEENの2026年11月号を公開 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OcTNxU3R5NW83ZGxKSEpXSV9EUlZuVmRHTEY0d19qRV96aFlqU1JGMjRaVXZSS3BOa0FWX0p6RkhtNUtZM3Jn?oc=5",
-      "published": "Wed, 09 Dec 2026 01:30:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OcTNxU3R5NW83ZGxKSEpXSV9EUlZuVmRHTEY0d19qRV96aFlqU1JGMjRaVXZSS3BOa0FWX0p6RkhtNUtZM3Jn?oc=5\" target=\"_blank\">RIA PARTNERS、BALEENの2026年11月号を公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 332958,
-      "title": "リミックスポイント (3825) : IRwith(IR情報) [Remixpoint] - みんかぶ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CMVFvek1FbGh1eDlQVU1NcjNjeUdlUWUwMGVNcGJMY1BlZlpVUzJyV0s4MmN6X3hfMncxXzFSUVdRMGxsdWNr?oc=5",
-      "published": "Wed, 09 Dec 2026 06:30:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CMVFvek1FbGh1eDlQVU1NcjNjeUdlUWUwMGVNcGJMY1BlZlpVUzJyV0s4MmN6X3hfMncxXzFSUVdRMGxsdWNr?oc=5\" target=\"_blank\">リミックスポイント (3825) : IRwith(IR情報) [Remixpoint]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">みんかぶ</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 11983,
-      "title": "キャピタランド、大阪府内でデータセンター建設に着手 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sWWtGcF85U091YU9JbW9pUzg4MXZhczYxa1J0R29aWm5zSnVxbmxBaVdYeU1DdDFoRHA5c3kwUjVQQk5SNUVR?oc=5",
-      "published": "Wed, 09 Dec 2026 10:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sWWtGcF85U091YU9JbW9pUzg4MXZhczYxa1J0R29aWm5zSnVxbmxBaVdYeU1DdDFoRHA5c3kwUjVQQk5SNUVR?oc=5\" target=\"_blank\">キャピタランド、大阪府内でデータセンター建設に着手</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 277733,
-      "title": "ヒョンデがBEVミニバン発売、貨物登録の航続560km車ほか2種 - LIGARE（リガーレ）",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Hd0x0bkYtUEhUalpBZ2hxRFczREJqUzd3bWxUbjJXaGNuZ3ozcExnQzVtTVVDVGNFMUt3Z2Z0QUE1U0hsaXRiV1B6UDRZVTdMeHc?oc=5",
-      "published": "Wed, 09 Dec 2026 01:20:44 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Hd0x0bkYtUEhUalpBZ2hxRFczREJqUzd3bWxUbjJXaGNuZ3ozcExnQzVtTVVDVGNFMUt3Z2Z0QUE1U0hsaXRiV1B6UDRZVTdMeHc?oc=5\" target=\"_blank\">ヒョンデがBEVミニバン発売、貨物登録の航続560km車ほか2種</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGARE（リガーレ）</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 746505,
-      "title": "株式会社エー・ディー・ワークスにおける組織再編及び人事体制の変更に関するお知らせ｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sWUF1QXVveUN1X01ybTRtWTd2R2l0NkJtSF8yeW1SOURvb2hxTXRVX2F4V3dGcG5qVUFTM2t0UkJuTU1mMGZZekJOMndXcnk1R2pSbEJ4TDJUVFZ4aFJLSHpTWC1wempSS1JEUWoxRk9UUQ?oc=5",
-      "published": "Wed, 09 Dec 2026 06:30:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5sWUF1QXVveUN1X01ybTRtWTd2R2l0NkJtSF8yeW1SOURvb2hxTXRVX2F4V3dGcG5qVUFTM2t0UkJuTU1mMGZZekJOMndXcnk1R2pSbEJ4TDJUVFZ4aFJLSHpTWC1wempSS1JEUWoxRk9UUQ?oc=5\" target=\"_blank\">株式会社エー・ディー・ワークスにおける組織再編及び人事体制の変更に関するお知らせ｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 57236,
-      "title": "Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11RE4wb3BYb2lTVEhoNTlEV1FROUtQV2ptcHZUY0RPcjVtbUtEYUFPODlVWVB1b3M0Z01tR1Zuc1c1LUZWVk5sMXQtQWdIcThmNVRwTWN2ZmVCVzktLTJlMERCTzBwS25wdUE?oc=5",
-      "published": "Wed, 09 Dec 2026 04:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE11RE4wb3BYb2lTVEhoNTlEV1FROUtQV2ptcHZUY0RPcjVtbUtEYUFPODlVWVB1b3M0Z01tR1Zuc1c1LUZWVk5sMXQtQWdIcThmNVRwTWN2ZmVCVzktLTJlMERCTzBwS25wdUE?oc=5\" target=\"_blank\">Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 666161,
-      "title": "旭プレシジョンのmonday.com導入事例を公開 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BVW5ObGN3VGtPcjFsZTU4eUl6SlhNQXdfRkVpYXFFai1WQTRIWXN5dnJ6ZWZpUlFzYmdrQVZLejBhN2V1NFVR?oc=5",
-      "published": "Wed, 09 Dec 2026 02:00:03 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BVW5ObGN3VGtPcjFsZTU4eUl6SlhNQXdfRkVpYXFFai1WQTRIWXN5dnJ6ZWZpUlFzYmdrQVZLejBhN2V1NFVR?oc=5\" target=\"_blank\">旭プレシジョンのmonday.com導入事例を公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 759879,
-      "title": "ログリー、ウルテク AI BPaaSの提供を開始 先行導入5社を募集 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qdUV2eGF6eHVQYk9GSkZ3dkNuaEliNEF4a2IxR0hmcHlVUE16V1lZcVZBVWhzYVRjUWQ3cDBKRl9Hb2VyQTZN?oc=5",
-      "published": "Wed, 09 Dec 2026 06:30:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qdUV2eGF6eHVQYk9GSkZ3dkNuaEliNEF4a2IxR0hmcHlVUE16V1lZcVZBVWhzYVRjUWQ3cDBKRl9Hb2VyQTZN?oc=5\" target=\"_blank\">ログリー、ウルテク AI BPaaSの提供を開始 先行導入5社を募集</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 963417,
-      "title": "AIと動力：「パワーGX」が忘れた安い電力 - キヤノングローバル戦略研究所",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcVNlakIzdnlicW9VdFdXMUhMR0QtTUY3S3UwN05oSHdGOVlvV0VLc18tNm9SeWRydTg5VkdzbWxrbldsNEtMVHhqRkZYRnhjalBiQnZFWTVLdw?oc=5",
-      "published": "Wed, 09 Dec 2026 04:09:46 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcVNlakIzdnlicW9VdFdXMUhMR0QtTUY3S3UwN05oSHdGOVlvV0VLc18tNm9SeWRydTg5VkdzbWxrbldsNEtMVHhqRkZYRnhjalBiQnZFWTVLdw?oc=5\" target=\"_blank\">AIと動力：「パワーGX」が忘れた安い電力</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">キヤノングローバル戦略研究所</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 696465,
-      "title": "アクティブバッテリー熱調整冷却ユニット市場2035年へ：系統蓄電需要が成長を牽引 - ニュースと統計 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTXRNeUtTLWJzWVNjRjVXOGhqSE1fdlpKb2tpZDJ1UW5qUzRzc2JnM1ZwU0d0RnNFMXlWOXVaLUQ3blZRRXJuWDBPeEhXRGl5NmowY1NWQnZGaUtQUlhLRXQ5dmZoTXBhWUpHMWhtc0RObnJuX1NYaGdpQ2hlZnd4U0ZKdDNIYkFQMnJQQWJxZV9rZi1QazlsTm1VV2JsRy1VeDBzV1YtUExJeGVreERFZVN3eTlGTXdsM3hSaDJUUGE3UWZmWDJiLWFmSmhwazlab0VwYjhuR0ozczh3M0E?oc=5",
-      "published": "Wed, 09 Dec 2026 13:56:05 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTXRNeUtTLWJzWVNjRjVXOGhqSE1fdlpKb2tpZDJ1UW5qUzRzc2JnM1ZwU0d0RnNFMXlWOXVaLUQ3blZRRXJuWDBPeEhXRGl5NmowY1NWQnZGaUtQUlhLRXQ5dmZoTXBhWUpHMWhtc0RObnJuX1NYaGdpQ2hlZnd4U0ZKdDNIYkFQMnJQQWJxZV9rZi1QazlsTm1VV2JsRy1VeDBzV1YtUExJeGVreERFZVN3eTlGTXdsM3hSaDJUUGE3UWZmWDJiLWFmSmhwazlab0VwYjhuR0ozczh3M0E?oc=5\" target=\"_blank\">アクティブバッテリー熱調整冷却ユニット市場2035年へ：系統蓄電需要が成長を牽引 - ニュースと統計</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 826910,
-      "title": "エナリス専務執行役員・小林輝夫が「ソーラージャーナル主催 第40回PVビジネスセミナー」に登壇〜「再エネ調達が直面する構造課題と運用高度化を支える技術要件」をテーマに講演〜 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LeDFmY2NBZmNYcXpHRzhqNHhneEFEaWJxOUZKaWVDcHdPUFBQYkxuMXpoa3B4akpmNmNETlhZQjhBcGJKT1RNMVY1NUlXRjRoZnliN0xCWFhWNHBJbGVHdzlKTHlJdm5oZHc?oc=5",
-      "published": "Wed, 09 Dec 2026 06:10:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1LeDFmY2NBZmNYcXpHRzhqNHhneEFEaWJxOUZKaWVDcHdPUFBQYkxuMXpoa3B4akpmNmNETlhZQjhBcGJKT1RNMVY1NUlXRjRoZnliN0xCWFhWNHBJbGVHdzlKTHlJdm5oZHc?oc=5\" target=\"_blank\">エナリス専務執行役員・小林輝夫が「ソーラージャーナル主催 第40回PVビジネスセミナー」に登壇〜「再エネ調達が直面する構造課題と運用高度化を支える技術要件」をテーマに講演〜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 587625,
-      "title": "中国の太陽光発電設備容量が初めて石炭火力を超える 隆基緑能の李振国氏「太陽光と蓄電池の協調が不可欠な道」 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ROVpJZHMtSnI3a01NTl9ZN1JEVWRsVXJKU2RtU1JZRE9yQklTa3p0S1l1WUtBR2dfeU13YkpqVzB0SWxSbjdsNXYyeHhZay1DcFJMa3ZzWVBnR1pva3lTMVpUTkIxSG9fQVZLc043YXhvQkoy?oc=5",
-      "published": "Thu, 10 Dec 2026 02:55:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5ROVpJZHMtSnI3a01NTl9ZN1JEVWRsVXJKU2RtU1JZRE9yQklTa3p0S1l1WUtBR2dfeU13YkpqVzB0SWxSbjdsNXYyeHhZay1DcFJMa3ZzWVBnR1pva3lTMVpUTkIxSG9fQVZLc043YXhvQkoy?oc=5\" target=\"_blank\">中国の太陽光発電設備容量が初めて石炭火力を超える 隆基緑能の李振国氏「太陽光と蓄電池の協調が不可欠な道」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 269212,
-      "title": "系統用蓄電池（蓄電所）を買う人・売る人は何から読めばよいか コラムを問いごとに読む順で並べた「読む順のガイド」を公開 - valuepress",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4eTVKLUdnRDBrVUJ3MU4weUdVRjlOaU5Ba3JDTTBCY2JGWExmSGIzTGJueXM3WTVIcUttemtvQ1BuSkprVGhqVWJhVFNjbjlnbGNCV2hKVWVjSEk?oc=5",
-      "published": "Thu, 10 Dec 2026 02:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4eTVKLUdnRDBrVUJ3MU4weUdVRjlOaU5Ba3JDTTBCY2JGWExmSGIzTGJueXM3WTVIcUttemtvQ1BuSkprVGhqVWJhVFNjbjlnbGNCV2hKVWVjSEk?oc=5\" target=\"_blank\">系統用蓄電池（蓄電所）を買う人・売る人は何から読めばよいか コラムを問いごとに読む順で並べた「読む順のガイド」を公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">valuepress</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 137163,
-      "title": "パワーエックスがエナジー社と提携 ２７年にも米国へ蓄電池供給へ - 山陽新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xUUZBcTNLd1ZKcUY0TEdIUV9qUWlUcDgzQnBrMFpYRUJFbDdYc093aDc4SDJhc2hPeEVzdlN5TG5ncFhWTlVuRWJUVTVsZ1dPZkE?oc=5",
-      "published": "Thu, 10 Dec 2026 02:52:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xUUZBcTNLd1ZKcUY0TEdIUV9qUWlUcDgzQnBrMFpYRUJFbDdYc093aDc4SDJhc2hPeEVzdlN5TG5ncFhWTlVuRWJUVTVsZ1dPZkE?oc=5\" target=\"_blank\">パワーエックスがエナジー社と提携 ２７年にも米国へ蓄電池供給へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 633677,
-      "title": "【日本蓄電池株式会社】福島県南会津郡にて系統用蓄電施設「NC南会津町田島蓄電所」蓄電池設置開始 - 山口新聞 電子版",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WSnZ5S1hoNzFBZzc5ZXl5a0UyQXRIN1ZKWmlqU1dzTV9ZTENhMUkyelA0ckhyZTVfVXF4Tlc1WHp1OWc4WE1aLVhORTNQMmZ3UFdzdXlrTnpGVE1wVUlNTEdCSlpETVJoVWliQVZ4enNKUF9wd29jag?oc=5",
-      "published": "Wed, 09 Dec 2026 19:09:25 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1WSnZ5S1hoNzFBZzc5ZXl5a0UyQXRIN1ZKWmlqU1dzTV9ZTENhMUkyelA0ckhyZTVfVXF4Tlc1WHp1OWc4WE1aLVhORTNQMmZ3UFdzdXlrTnpGVE1wVUlNTEdCSlpETVJoVWliQVZ4enNKUF9wd29jag?oc=5\" target=\"_blank\">【日本蓄電池株式会社】福島県南会津郡にて系統用蓄電施設「NC南会津町田島蓄電所」蓄電池設置開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山口新聞 電子版</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 303584,
-      "title": "蓄電所（系統用蓄電池）の受電盤と変圧器の新しい連載を公開 「権利渡し」の案件を買った人が自分で手配する設備、「その道を、5トンの変圧器は通れるか」など7本 - 産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcUxGMzE3dklwNVhJNlhTWVlhX1dWeWRod1JGYnh0U2d0Q1ZuOG5zZ1ZTMUtCRGFPckFTd1J6LWlqcXg0a2lKei1RWmN1VTNFNHQ2aWYzWXB0bGptRWgxSk5FUlo4NGFudXU5dmRVTlJmQWtna0NBcHVlOA?oc=5",
-      "published": "Thu, 10 Dec 2026 05:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcUxGMzE3dklwNVhJNlhTWVlhX1dWeWRod1JGYnh0U2d0Q1ZuOG5zZ1ZTMUtCRGFPckFTd1J6LWlqcXg0a2lKei1RWmN1VTNFNHQ2aWYzWXB0bGptRWgxSk5FUlo4NGFudXU5dmRVTlJmQWtna0NBcHVlOA?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）の受電盤と変圧器の新しい連載を公開 「権利渡し」の案件を買った人が自分で手配する設備、「その道を、5トンの変圧器は通れるか」など7本</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">産経ニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 549699,
-      "title": "ハイセンスはベトナムにおけるインバーターおよび蓄電池製品のラインナップを拡充する。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLW9jVVZXWXpJRmNmMlgybFZEajEtNGpseU1HbmdneWs0b0U3RFk3ZzBjSUx4NmZ5Q2RHcDNPQVZfVWltZXhENVVRRktnbjdGLUEzd0RJYjBCVUpZQ3VLNGpqVjBFREYzV1lwU1FwXy1FaGlMXzVucDZBSGJUYTdvQzFYYTF1R3NfUjMzdXNCRmRHeXRTMWtiTHNWcHc?oc=5",
-      "published": "Thu, 10 Dec 2026 02:36:51 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOLW9jVVZXWXpJRmNmMlgybFZEajEtNGpseU1HbmdneWs0b0U3RFk3ZzBjSUx4NmZ5Q2RHcDNPQVZfVWltZXhENVVRRktnbjdGLUEzd0RJYjBCVUpZQ3VLNGpqVjBFREYzV1lwU1FwXy1FaGlMXzVucDZBSGJUYTdvQzFYYTF1R3NfUjMzdXNCRmRHeXRTMWtiTHNWcHc?oc=5\" target=\"_blank\">ハイセンスはベトナムにおけるインバーターおよび蓄電池製品のラインナップを拡充する。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 522923,
-      "title": "東邦ガステクノ、可搬蓄電池を排ガスレスに 工事現場の環境改善 - 日刊工業新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mb0J3Ym55UW9JTW5KY2M1eWpkVUNGR1F2SlFmOEVEM3lYVWQtN0VGTEV2RGpIS1Q4b01FTzlRQ2M0QmdGdFVDbnNLNHo5ZEt3YlhiYXhzWmY?oc=5",
-      "published": "Wed, 09 Dec 2026 20:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mb0J3Ym55UW9JTW5KY2M1eWpkVUNGR1F2SlFmOEVEM3lYVWQtN0VGTEV2RGpIS1Q4b01FTzlRQ2M0QmdGdFVDbnNLNHo5ZEt3YlhiYXhzWmY?oc=5\" target=\"_blank\">東邦ガステクノ、可搬蓄電池を排ガスレスに 工事現場の環境改善</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊工業新聞</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 465554,
-      "title": "SoLaNi ENERGIE、系統用蓄電池設備の販売事業を開始 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OLXdseFh1dElfeTJrU1g5NUVRYy1zWmhLVDhacUw3R2dyX3RDQlN1OG95V20tazB4Ym9PdHVGb0VvcU1GQ2hkQXh6VTZtaUxUeUtDQng5QXA5OGFaNDFpdXl2cktQVkVYQ2c?oc=5",
-      "published": "Thu, 10 Dec 2026 04:00:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1OLXdseFh1dElfeTJrU1g5NUVRYy1zWmhLVDhacUw3R2dyX3RDQlN1OG95V20tazB4Ym9PdHVGb0VvcU1GQ2hkQXh6VTZtaUxUeUtDQng5QXA5OGFaNDFpdXl2cktQVkVYQ2c?oc=5\" target=\"_blank\">SoLaNi ENERGIE、系統用蓄電池設備の販売事業を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 64962,
-      "title": "蓄電所（系統用蓄電池）を電力網につなぐまでの月数、回答書の中央値は東京8か月・九州27か月 データセンターの優先誘導エリアが話題の中、売り案件を集計｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92ajR0ZGplcHZKZzgxOU9KRi1sVUpWM3ZJU0dyTW5ZUTY0eGRnQ3pLYXdCWV9weWpLNkpfdkdGOTVHR25FMWxpVm10MFhDRGRfREczUE1KVDJDdjFDRDJNSTlraWZvM1l2LVNrMi1aTjNrQQ?oc=5",
-      "published": "Wed, 09 Dec 2026 19:10:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE92ajR0ZGplcHZKZzgxOU9KRi1sVUpWM3ZJU0dyTW5ZUTY0eGRnQ3pLYXdCWV9weWpLNkpfdkdGOTVHR25FMWxpVm10MFhDRGRfREczUE1KVDJDdjFDRDJNSTlraWZvM1l2LVNrMi1aTjNrQQ?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）を電力網につなぐまでの月数、回答書の中央値は東京8か月・九州27か月 データセンターの優先誘導エリアが話題の中、売り案件を集計｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 462055,
-      "title": "蓄電池施設の無秩序な設置防止へ「富士見町は条例制定を」 農業委が町に要望書 - 信濃毎日新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5cThwbkwtXzdRVUlFS1pabzQ2S24zR3V6THJza3hjelVoSkpyRUw3RUFjWnlIRFdyU3c4QjdNdHZMNERLczB1ZEhXVGJPQU5BMjZvazVOS1FMTkRhNklPVDNZb0ZmcE5FRWxhcXNOVVg?oc=5",
-      "published": "Wed, 09 Dec 2026 11:43:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFB5cThwbkwtXzdRVUlFS1pabzQ2S24zR3V6THJza3hjelVoSkpyRUw3RUFjWnlIRFdyU3c4QjdNdHZMNERLczB1ZEhXVGJPQU5BMjZvazVOS1FMTkRhNklPVDNZb0ZmcE5FRWxhcXNOVVg?oc=5\" target=\"_blank\">蓄電池施設の無秩序な設置防止へ「富士見町は条例制定を」 農業委が町に要望書</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">信濃毎日新聞デジタル</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 145277,
-      "title": "系統用蓄電池（蓄電所）の待機の値段を、海外の研究の11の経験則と比べた調査を公開 日本の需給調整市場の公表データで、そのまま当てはまった物はありませんでした｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XcHRhV19iZWt3RkRvdmZsQVFYYkNWY2Z1LXpCalUwdjdBa2pqUUR4MWRST1ZEakF5VkNCYUFNRGJPZFFROTF2OERNZER1Qk9nTUtlRmM2RFhRSi1NaVh5ZWVkOTh0cDVYSjJRdHg2UEVhdw?oc=5",
-      "published": "Wed, 09 Dec 2026 17:10:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9XcHRhV19iZWt3RkRvdmZsQVFYYkNWY2Z1LXpCalUwdjdBa2pqUUR4MWRST1ZEakF5VkNCYUFNRGJPZFFROTF2OERNZER1Qk9nTUtlRmM2RFhRSi1NaVh5ZWVkOTh0cDVYSjJRdHg2UEVhdw?oc=5\" target=\"_blank\">系統用蓄電池（蓄電所）の待機の値段を、海外の研究の11の経験則と比べた調査を公開 日本の需給調整市場の公表データで、そのまま当てはまった物はありませんでした｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 392198,
-      "title": "BlueBankが手がける経営者のための蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zaG9nU3g0X280ZnJvS1hFUWc5dGxQNFJFNmlKVmhoR0JaN1Z5SHctdDcxSHY0TnZtNGhLRkxaZUNNU1pjQ0RjdFZpeXdWOGRTUlE0YVFrQjQ4cDVyaHZUQnJHeTFWTERGaG12MHg0MjV6blRUMWc?oc=5",
-      "published": "Wed, 09 Dec 2026 18:45:36 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1zaG9nU3g0X280ZnJvS1hFUWc5dGxQNFJFNmlKVmhoR0JaN1Z5SHctdDcxSHY0TnZtNGhLRkxaZUNNU1pjQ0RjdFZpeXdWOGRTUlE0YVFrQjQ4cDVyaHZUQnJHeTFWTERGaG12MHg0MjV6blRUMWc?oc=5\" target=\"_blank\">BlueBankが手がける経営者のための蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 357055,
-      "title": "「蓄電所マーケット」に登録した方向けの道具を追加 全件のExcel出力・「相場」の頁・表示の切り替え - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ZUl3dUcyWGpidVJRaG1UcFFBaEpiSEFzQ1k5VzFjb3cteFFVUmhlTGIxOU1VcmpXMzdJdnlua2wwUG1URW1Ka1h0VHVpcmRrNUUzTUlYTldQT0FlVURPZmxhdTBuVTh5?oc=5",
-      "published": "Thu, 10 Dec 2026 04:45:19 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ZUl3dUcyWGpidVJRaG1UcFFBaEpiSEFzQ1k5VzFjb3cteFFVUmhlTGIxOU1VcmpXMzdJdnlua2wwUG1URW1Ka1h0VHVpcmRrNUUzTUlYTldQT0FlVURPZmxhdTBuVTh5?oc=5\" target=\"_blank\">「蓄電所マーケット」に登録した方向けの道具を追加 全件のExcel出力・「相場」の頁・表示の切り替え</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 29930,
-      "title": "SoLaNi ENERGIE、系統用蓄電池設備の販売事業を開始 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kMzd3LVA3aks5c3BjanBaLU9oV0JZRkdoNFRFT2RDZVhoZWVfX3liLU9KZGMwNC1WYm9vbWZmc3BMbVlZX2lR?oc=5",
-      "published": "Thu, 10 Dec 2026 04:00:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kMzd3LVA3aks5c3BjanBaLU9oV0JZRkdoNFRFT2RDZVhoZWVfX3liLU9KZGMwNC1WYm9vbWZmc3BMbVlZX2lR?oc=5\" target=\"_blank\">SoLaNi ENERGIE、系統用蓄電池設備の販売事業を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 679226,
-      "title": "SBBカーゴ、シュタドラーに電気・蓄電池式入換機関車35両を発注 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVFackllQktkYlNlYkM5bmVTWFJFelo3SDJUUkxEVE16R0NaZ1FTbFVGTWtsRkc1cGlxZTM1U1otNFh3MzNYZXZKQ3E4TjNsXzA0X1lpbmZjSzZ5UzNhcnRWdjhWdGlHYVJKOEozRlg0eUlJMEpfUkhoY0hlZFk1X3o5Nkg1dERkN0p0Y284dGhjQUhsa1dzRWlBZlg3bmM?oc=5",
-      "published": "Wed, 09 Dec 2026 17:41:49 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVFackllQktkYlNlYkM5bmVTWFJFelo3SDJUUkxEVE16R0NaZ1FTbFVGTWtsRkc1cGlxZTM1U1otNFh3MzNYZXZKQ3E4TjNsXzA0X1lpbmZjSzZ5UzNhcnRWdjhWdGlHYVJKOEozRlg0eUlJMEpfUkhoY0hlZFk1X3o5Nkg1dERkN0p0Y284dGhjQUhsa1dzRWlBZlg3bmM?oc=5\" target=\"_blank\">SBBカーゴ、シュタドラーに電気・蓄電池式入換機関車35両を発注</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 565219,
-      "title": "EurowindとEnevo、ルーマニアで262MWの太陽光プラス蓄電池プロジェクトに着工 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa0lTUHRDQ3pLdlFXYjMybWpGdkRSd3gyYmpTV2pBRlpoc05HLWNYbUFMaWc4RUdBeTRKSjZ6ZnB4UmZTWXYwR3RvYzM5NWFHbFpDYm9ZSS15MEljcnE3WnFtOU5BbXc0dU9qX2ZxVVR0RVRGaWlOY3BwV2hKcWRTUG5fejRkeUpsbVEya2g1WlA1T2FoUFdMNGhqMUhQbFVscGhuZDVndXV6bmtHX2dkOWJ0ZHV1Ync?oc=5",
-      "published": "Wed, 09 Dec 2026 12:51:40 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNa0lTUHRDQ3pLdlFXYjMybWpGdkRSd3gyYmpTV2pBRlpoc05HLWNYbUFMaWc4RUdBeTRKSjZ6ZnB4UmZTWXYwR3RvYzM5NWFHbFpDYm9ZSS15MEljcnE3WnFtOU5BbXc0dU9qX2ZxVVR0RVRGaWlOY3BwV2hKcWRTUG5fejRkeUpsbVEya2g1WlA1T2FoUFdMNGhqMUhQbFVscGhuZDVndXV6bmtHX2dkOWJ0ZHV1Ync?oc=5\" target=\"_blank\">EurowindとEnevo、ルーマニアで262MWの太陽光プラス蓄電池プロジェクトに着工</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 158504,
-      "title": "蓄電所マーケット、一覧のExcel出力や相場ページを追加 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Db2xfakpCUFIzOENCR0NBczNaYVBFbXJUWXlqTDdwazVvZ1ZUUE1tSmhEbUNaejR6ZkJSRDNpMExaS0ZlRGhn?oc=5",
-      "published": "Thu, 10 Dec 2026 02:09:58 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Db2xfakpCUFIzOENCR0NBczNaYVBFbXJUWXlqTDdwazVvZ1ZUUE1tSmhEbUNaejR6ZkJSRDNpMExaS0ZlRGhn?oc=5\" target=\"_blank\">蓄電所マーケット、一覧のExcel出力や相場ページを追加</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "id": 480591,
+      "title": "恒基兆業の中環旗艦工事現場、水素エネルギーと蓄電池を導入 グリーンファイナンスでディーゼル依存を低減 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DcHNQazROZDJvczBMOXJVV3NBWU4weFFtdlg4MTlwd2YzUERqTms4OW9qSXdqb1M0WHFxejdaMlF3dU5yS1d0NGYzVkhQeFA3YzRNSmhFUjUwR0ZKMi0zNVZRS0RPTXByR05LRVpweEpvRjVU?oc=5",
+      "published": "Thu, 10 Dec 2026 09:55:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9DcHNQazROZDJvczBMOXJVV3NBWU4weFFtdlg4MTlwd2YzUERqTms4OW9qSXdqb1M0WHFxejdaMlF3dU5yS1d0NGYzVkhQeFA3YzRNSmhFUjUwR0ZKMi0zNVZRS0RPTXByR05LRVpweEpvRjVU?oc=5\" target=\"_blank\">恒基兆業の中環旗艦工事現場、水素エネルギーと蓄電池を導入 グリーンファイナンスでディーゼル依存を低減</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
@@ -669,6 +75,132 @@
       "source_type": "rss"
     },
     {
+      "id": 788889,
+      "title": "蓄電所（系統用蓄電池）が待機を売る市場の値段の見通しを、北海道から九州まで9つの管区ごとに理由つきで毎朝公開 管区を横に並べて比べられます｜Infoseekニュース - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNMlpWSzlEbGdBSVY2OUhXZWZPVnZwbVlLTHV0WUpseDE2MHU0aEkzM2FUTFRGalZ5MmNVdEFTVjdmbDZPU01nSzFacFNoeHoxdUgwd19ZcXltdDl1QWE4UlRTaFJMdmNqZkJUUzVCU0RjUQ?oc=5",
+      "published": "Thu, 10 Dec 2026 14:40:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBNMlpWSzlEbGdBSVY2OUhXZWZPVnZwbVlLTHV0WUpseDE2MHU0aEkzM2FUTFRGalZ5MmNVdEFTVjdmbDZPU01nSzFacFNoeHoxdUgwd19ZcXltdDl1QWE4UlRTaFJMdmNqZkJUUzVCU0RjUQ?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）が待機を売る市場の値段の見通しを、北海道から九州まで9つの管区ごとに理由つきで毎朝公開 管区を横に並べて比べられます｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 729401,
+      "title": "系統用蓄電池事業推進へ共同検討 ＪＲ西と中国電力 基本合意書に調印 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJsOE0zSDdkVWZaZmFWMktPQWdWZXdnNlVlS3VTTVhVTUhlZmNrNHlNRXg0WHZIdVNjSlRGdVBQNU1tcUJmWVJUWmxCM3pjR1BBanR1QTRwcGxnX3c1V0xnWG5mZl9vMmhYd2t0dndkeTlaZThvMDZOeXl3UWFhcDN0RGNKQQ?oc=5",
+      "published": "Thu, 10 Dec 2026 04:20:23 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJsOE0zSDdkVWZaZmFWMktPQWdWZXdnNlVlS3VTTVhVTUhlZmNrNHlNRXg0WHZIdVNjSlRGdVBQNU1tcUJmWVJUWmxCM3pjR1BBanR1QTRwcGxnX3c1V0xnWG5mZl9vMmhYd2t0dndkeTlaZThvMDZOeXl3UWFhcDN0RGNKQQ?oc=5\" target=\"_blank\">系統用蓄電池事業推進へ共同検討 ＪＲ西と中国電力 基本合意書に調印</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 469602,
+      "title": "東京都環境局／都有施設ゼロエミ×レジリエンス強化指針を公表／３０年までに重点推進 - 日刊建設工業新聞",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hR01YQWJsa3ZoTkREUlpsaTl2eERLOE9CVkgzTXFidUpmbkxZak0zZmQwSVFYUzBGa2FzNElBTU9LYmRKd0FF?oc=5",
+      "published": "Thu, 10 Dec 2026 15:10:20 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hR01YQWJsa3ZoTkREUlpsaTl2eERLOE9CVkgzTXFidUpmbkxZak0zZmQwSVFYUzBGa2FzNElBTU9LYmRKd0FF?oc=5\" target=\"_blank\">東京都環境局／都有施設ゼロエミ×レジリエンス強化指針を公表／３０年までに重点推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊建設工業新聞</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 783775,
+      "title": "Rystad Energyの2027年見通し：太陽光、蓄電池、データセンターとアイシクルカーブ - ニュースと統計 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRmFJYTJubDZwcjNPeFpTWFpDbjZsUUdLQmRjejAzWkh2UUMtcU9GckRkeVFMa1Bfa2FIM0lMekR2MUh0bFhFbDhXVldIeThsd1lYa05iWUNyQ2pROTdlS0pQbnRkOS14dUk3ZkM4SjRaVEM3OE02U0FSN0lhSDFPUlJ5dElEbmVCdUhaWEhLMUNqQWJJRUpWSGdUUnZwRGlVWG5DcTJReEgxTnlzem44blBzS2dlQQ?oc=5",
+      "published": "Thu, 10 Dec 2026 17:24:14 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPRmFJYTJubDZwcjNPeFpTWFpDbjZsUUdLQmRjejAzWkh2UUMtcU9GckRkeVFMa1Bfa2FIM0lMekR2MUh0bFhFbDhXVldIeThsd1lYa05iWUNyQ2pROTdlS0pQbnRkOS14dUk3ZkM4SjRaVEM3OE02U0FSN0lhSDFPUlJ5dElEbmVCdUhaWEhLMUNqQWJJRUpWSGdUUnZwRGlVWG5DcTJReEgxTnlzem44blBzS2dlQQ?oc=5\" target=\"_blank\">Rystad Energyの2027年見通し：太陽光、蓄電池、データセンターとアイシクルカーブ - ニュースと統計</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 411565,
+      "title": "中国：鵬程無限の蓄電池セル工場稼働、四川省宜賓に2170億円投資 - ashu-chinastatistics.com",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DcDBVSUJuOFJyclNEYlpYTVRkaFA2YUhxVHF3WUFKc1BtTl9Bckx5bEpzTUZwRVJBSlRNVFFIUFp6Q0VFRGkya3hnNXlmRkJVRnlsdDNSaHVyRVh1cEhTR19fMC12RlN6?oc=5",
+      "published": "Thu, 10 Dec 2026 04:31:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DcDBVSUJuOFJyclNEYlpYTVRkaFA2YUhxVHF3WUFKc1BtTl9Bckx5bEpzTUZwRVJBSlRNVFFIUFp6Q0VFRGkya3hnNXlmRkJVRnlsdDNSaHVyRVh1cEhTR19fMC12RlN6?oc=5\" target=\"_blank\">中国：鵬程無限の蓄電池セル工場稼働、四川省宜賓に2170億円投資</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ashu-chinastatistics.com</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 587625,
+      "title": "中国の太陽光発電設備容量が初めて石炭火力を超える 隆基緑能の李振国氏「太陽光と蓄電池の協調が不可欠な道」 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ROVpJZHMtSnI3a01NTl9ZN1JEVWRsVXJKU2RtU1JZRE9yQklTa3p0S1l1WUtBR2dfeU13YkpqVzB0SWxSbjdsNXYyeHhZay1DcFJMa3ZzWVBnR1pva3lTMVpUTkIxSG9fQVZLc043YXhvQkoy?oc=5",
+      "published": "Thu, 10 Dec 2026 02:55:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5ROVpJZHMtSnI3a01NTl9ZN1JEVWRsVXJKU2RtU1JZRE9yQklTa3p0S1l1WUtBR2dfeU13YkpqVzB0SWxSbjdsNXYyeHhZay1DcFJMa3ZzWVBnR1pva3lTMVpUTkIxSG9fQVZLc043YXhvQkoy?oc=5\" target=\"_blank\">中国の太陽光発電設備容量が初めて石炭火力を超える 隆基緑能の李振国氏「太陽光と蓄電池の協調が不可欠な道」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 137163,
+      "title": "パワーエックスがエナジー社と提携 ２７年にも米国へ蓄電池供給へ - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xUUZBcTNLd1ZKcUY0TEdIUV9qUWlUcDgzQnBrMFpYRUJFbDdYc093aDc4SDJhc2hPeEVzdlN5TG5ncFhWTlVuRWJUVTVsZ1dPZkE?oc=5",
+      "published": "Thu, 10 Dec 2026 06:25:04 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xUUZBcTNLd1ZKcUY0TEdIUV9qUWlUcDgzQnBrMFpYRUJFbDdYc093aDc4SDJhc2hPeEVzdlN5TG5ncFhWTlVuRWJUVTVsZ1dPZkE?oc=5\" target=\"_blank\">パワーエックスがエナジー社と提携 ２７年にも米国へ蓄電池供給へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 134162,
+      "title": "福島県内に低圧蓄電所100カ所を開発、Tensor Energyなど4社 - ニュース - メガソーラービジネス plus - 日経BP",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQT0w2R3V0SmhQNHU3QXZfWDhBM3l5QzlfZ2pUTThKdV9sVjF0bmJOY1RzeW5QZEV0MExSRkk0SnN3b2YzSW1DOHZpMWowUzM0alM4RkRfR2pfNDRoNXZjOE01Qk1EMXhpaGNZUEg2czY4Z2c5?oc=5",
+      "published": "Thu, 10 Dec 2026 02:20:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBQT0w2R3V0SmhQNHU3QXZfWDhBM3l5QzlfZ2pUTThKdV9sVjF0bmJOY1RzeW5QZEV0MExSRkk0SnN3b2YzSW1DOHZpMWowUzM0alM4RkRfR2pfNDRoNXZjOE01Qk1EMXhpaGNZUEg2czY4Z2c5?oc=5\" target=\"_blank\">福島県内に低圧蓄電所100カ所を開発、Tensor Energyなど4社 - ニュース - メガソーラービジネス plus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BP</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 87940,
+      "title": "【ベースロード市場】原子力･地熱 固定価格で1年分取引 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkFQcnhiaEVsWV9WaUxXV1pKd3dURlJ0YTBoSWZsQmNRZFN4eVY4bk9lZExMTWl1bHpXdC11YldGSThOUGlBQXo0LUZISURVNlpLbTZnX3lGVzZReEZNcDFpSzFaQVRya3VxZ2Yxb0YxQUlZQzJFRkdBbGxic25CZU1zdV92SUxnNWpPLXJtbGxIZEJxMHdDRmhjRmE?oc=5",
+      "published": "Thu, 10 Dec 2026 20:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkFQcnhiaEVsWV9WaUxXV1pKd3dURlJ0YTBoSWZsQmNRZFN4eVY4bk9lZExMTWl1bHpXdC11YldGSThOUGlBQXo0LUZISURVNlpLbTZnX3lGVzZReEZNcDFpSzFaQVRya3VxZ2Yxb0YxQUlZQzJFRkdBbGxic25CZU1zdV92SUxnNWpPLXJtbGxIZEJxMHdDRmhjRmE?oc=5\" target=\"_blank\">【ベースロード市場】原子力･地熱 固定価格で1年分取引</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 442154,
+      "title": "パワーエックスがエナジー社と提携 ２７年にも米国へ蓄電池供給へ - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40U3dYOTFXamh6cnhLZTZlbmVJT3M2ZHg2el9BODkxaFBPbXJWX2NxUlZfclZtOGxDV3BzSDJsTUV5ZndWWUx2Q0huNFZmNWRoTGFudGtzOW9ZMVVBa1lxYm0xaGZ0cU1SQ2h3TFBsRHNQLXVoVTZF?oc=5",
+      "published": "Thu, 10 Dec 2026 09:55:45 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE40U3dYOTFXamh6cnhLZTZlbmVJT3M2ZHg2el9BODkxaFBPbXJWX2NxUlZfclZtOGxDV3BzSDJsTUV5ZndWWUx2Q0huNFZmNWRoTGFudGtzOW9ZMVVBa1lxYm0xaGZ0cU1SQ2h3TFBsRHNQLXVoVTZF?oc=5\" target=\"_blank\">パワーエックスがエナジー社と提携 ２７年にも米国へ蓄電池供給へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 623252,
+      "title": "長期脱炭素電源オークションの蓄電池ルールはどう変わったのか――第3回入札の変更点を読み解くウェビナーを開催 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTEdseEpiREtzVUhBak9ORFkzZGotTGpGUlhCbVNEbV9jbjZRYnVmaW1XVktzeU4xZEZWUkVmaHFjNk9ZWlhUbk00UDZkREJIRzVBNThTTEpudk5SLWdhRXlPZmlvZkpid2c?oc=5",
+      "published": "Thu, 10 Dec 2026 09:00:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTEdseEpiREtzVUhBak9ORFkzZGotTGpGUlhCbVNEbV9jbjZRYnVmaW1XVktzeU4xZEZWUkVmaHFjNk9ZWlhUbk00UDZkREJIRzVBNThTTEpudk5SLWdhRXlPZmlvZkpid2c?oc=5\" target=\"_blank\">長期脱炭素電源オークションの蓄電池ルールはどう変わったのか――第3回入札の変更点を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 809809,
+      "title": "蓄電所（系統用蓄電池）の受電盤と変圧器の新しい連載を公開 「権利渡し」の案件を買った人が自分で手配する設備、「その道を、5トンの変圧器は通れるか」など7本 - イザ！",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mbFlEcWhDemc2MVBQb2R3Ql90ZFY5cEJBZzg4OFJPSEF6cU1YTXlfZmJqWG84amVWeDlqUkVkQm94VEVwUGdCajU3Z1l6Y0U1Q2ZEZktYOVdlbzFzWEJRT2dFbVc3TzNMajFwXzZhbWRGQW5Gc2pLb2x3?oc=5",
+      "published": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1mbFlEcWhDemc2MVBQb2R3Ql90ZFY5cEJBZzg4OFJPSEF6cU1YTXlfZmJqWG84amVWeDlqUkVkQm94VEVwUGdCajU3Z1l6Y0U1Q2ZEZktYOVdlbzFzWEJRT2dFbVc3TzNMajFwXzZhbWRGQW5Gc2pLb2x3?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）の受電盤と変圧器の新しい連載を公開 「権利渡し」の案件を買った人が自分で手配する設備、「その道を、5トンの変圧器は通れるか」など7本</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">イザ！</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 672848,
+      "title": "ニカラグア、2027年6月までに100MWの蓄電池導入を目標 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmQyTHZQUXNyZDRzUWFjb2ZTbHRTaVh6TW5PX0M1Sm1MTDY2elktakRSTWN2QXZ1OXhNUnVQODZHempTOE9lTmpMR3owNFN1SW9YNC1UX0xvU0ZIUHdsWm92NWlwdHJkV1c2X3ZvREtPZng1X3ZMV0VaMDRnX2xMSUtub0hlX2dhd1REcDMxQWRCTFk?oc=5",
+      "published": "Thu, 10 Dec 2026 11:41:52 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmQyTHZQUXNyZDRzUWFjb2ZTbHRTaVh6TW5PX0M1Sm1MTDY2elktakRSTWN2QXZ1OXhNUnVQODZHempTOE9lTmpMR3owNFN1SW9YNC1UX0xvU0ZIUHdsWm92NWlwdHJkV1c2X3ZvREtPZng1X3ZMV0VaMDRnX2xMSUtub0hlX2dhd1REcDMxQWRCTFk?oc=5\" target=\"_blank\">ニカラグア、2027年6月までに100MWの蓄電池導入を目標</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 672874,
+      "title": "12月18日上場 IGホールディングス（686A）の実力診断 - 四季報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FVVRPRncwWno3R2hjMFVkNDR4WEhLYkREMFNxN1dIUHdOelpzbjA0cHY3dXJJbTFFTlJpTFdHbzY5UVJEaGIwanpXN29Xbno0NmQ2X2RBaw?oc=5",
+      "published": "Thu, 10 Dec 2026 20:50:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FVVRPRncwWno3R2hjMFVkNDR4WEhLYkREMFNxN1dIUHdOelpzbjA0cHY3dXJJbTFFTlJpTFdHbzY5UVJEaGIwanpXN29Xbno0NmQ2X2RBaw?oc=5\" target=\"_blank\">12月18日上場 IGホールディングス（686A）の実力診断</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">四季報オンライン</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
       "id": 456023,
       "title": "CATL主導の中国・インドネシア連合、西ジャワに6.7億ドル（約1,100億円）の電池工場を開所 - BigGo ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MLTlaY1pUc1BZLXRQMzNKX2lFRXdVeWx4dzc5U3R1dGxVMkxsSkRCUGYyTG1mMkg5TGxwemVOXzE1UGpqSVBGMXRVZU1hV1dPQUFKV2xydDhSQWpBLWQ5bWdwbHR0M3BDWldzcHdfT2tfeUxS?oc=5",
@@ -678,56 +210,119 @@
       "source_type": "rss"
     },
     {
-      "id": 694467,
-      "title": "昼間のEV充電･湯沸かしにポイント 九州電力､需給調整策 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UcmNmQURiT21wMFZ1T1BQd0hZeHhoUU5WX0FaN2Uwa3dxcy1EM2VjLTV6ZTZhRjlUNWgtTHdHVXRWZEd1LXQ3bHpkWUxVMTd2ZVVlaEhMNm5tTF8tZTZkNGp4aWVXNHRwTXZ0MEs5MXdlYjVXOFNz?oc=5",
-      "published": "Wed, 09 Dec 2026 20:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5UcmNmQURiT21wMFZ1T1BQd0hZeHhoUU5WX0FaN2Uwa3dxcy1EM2VjLTV6ZTZhRjlUNWgtTHdHVXRWZEd1LXQ3bHpkWUxVMTd2ZVVlaEhMNm5tTF8tZTZkNGp4aWVXNHRwTXZ0MEs5MXdlYjVXOFNz?oc=5\" target=\"_blank\">昼間のEV充電･湯沸かしにポイント 九州電力､需給調整策</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "id": 288489,
+      "title": "発電・蓄電を組み合わせた電力商材 バンコクのデータセンター展示会に出展 第一実業 - 環境新聞オンライン",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uUE5uMWJmMElYdHB0Q2gtRzhsSWw0TFZIZlFTX1N0OExua2FsVzJWY0pFa2VJTFc3Q2p4eERGSzhUN3R1NU5ZZm1TTS1MdUlhaWtOaF9maTJlcEVzbmtuN2NpZkxmTkJuVjk4R0FJLTNwNGlaSTNKY1cwWQ?oc=5",
+      "published": "Thu, 10 Dec 2026 22:44:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5uUE5uMWJmMElYdHB0Q2gtRzhsSWw0TFZIZlFTX1N0OExua2FsVzJWY0pFa2VJTFc3Q2p4eERGSzhUN3R1NU5ZZm1TTS1MdUlhaWtOaF9maTJlcEVzbmtuN2NpZkxmTkJuVjk4R0FJLTNwNGlaSTNKY1cwWQ?oc=5\" target=\"_blank\">発電・蓄電を組み合わせた電力商材 バンコクのデータセンター展示会に出展 第一実業</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">環境新聞オンライン</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 778658,
-      "title": "低圧系統用蓄電所、さらに100カ所開発 TensorEnergyなど4社 - 環境ビジネスオンライン",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85dTN2aE5aREx3ZnpCS0x6c3ZLdUhxRzFEbjVwazhLV19CczhaQ3ZzdG5CenNVaU5TWU5PZWc0by02enpXejNmSGxtOG5ObjM5ZzdobzA0cFFhS2dWeVFTVjVWQ3VKd3FycE02Y3J5X2RrVW0zMDVWY29pLUs?oc=5",
-      "published": "Thu, 10 Dec 2026 00:48:09 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE85dTN2aE5aREx3ZnpCS0x6c3ZLdUhxRzFEbjVwazhLV19CczhaQ3ZzdG5CenNVaU5TWU5PZWc0by02enpXejNmSGxtOG5ObjM5ZzdobzA0cFFhS2dWeVFTVjVWQ3VKd3FycE02Y3J5X2RrVW0zMDVWY29pLUs?oc=5\" target=\"_blank\">低圧系統用蓄電所、さらに100カ所開発 TensorEnergyなど4社</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">環境ビジネスオンライン</font>",
+      "id": 465554,
+      "title": "SoLaNi ENERGIE、系統用蓄電池設備の販売事業を開始 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OLXdseFh1dElfeTJrU1g5NUVRYy1zWmhLVDhacUw3R2dyX3RDQlN1OG95V20tazB4Ym9PdHVGb0VvcU1GQ2hkQXh6VTZtaUxUeUtDQng5QXA5OGFaNDFpdXl2cktQVkVYQ2c?oc=5",
+      "published": "Thu, 10 Dec 2026 04:00:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1OLXdseFh1dElfeTJrU1g5NUVRYy1zWmhLVDhacUw3R2dyX3RDQlN1OG95V20tazB4Ym9PdHVGb0VvcU1GQ2hkQXh6VTZtaUxUeUtDQng5QXA5OGFaNDFpdXl2cktQVkVYQ2c?oc=5\" target=\"_blank\">SoLaNi ENERGIE、系統用蓄電池設備の販売事業を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 902208,
-      "title": "家庭向けに屋上太陽光発電システムを設置するためのガイド。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSElqTm5PZFdvRlBFc253c2g3Vy1OMlpTaDlMRjJKdnVRdTdVRHZUVzZxYXBxN1I0cXhEUndVOTJMWlptYncwWm13RnVkRjF1RUlrbmpqWDE1MkI1MWRidDRlWFZJZnVuX2JJdzcyRGVELUpSVlRoOURaSW51dW43M1dqOA?oc=5",
-      "published": "Thu, 10 Dec 2026 07:11:29 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQSElqTm5PZFdvRlBFc253c2g3Vy1OMlpTaDlMRjJKdnVRdTdVRHZUVzZxYXBxN1I0cXhEUndVOTJMWlptYncwWm13RnVkRjF1RUlrbmpqWDE1MkI1MWRidDRlWFZJZnVuX2JJdzcyRGVELUpSVlRoOURaSW51dW43M1dqOA?oc=5\" target=\"_blank\">家庭向けに屋上太陽光発電システムを設置するためのガイド。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "id": 417419,
+      "title": "「レーベン見沼代親水公園レフィア」販売開始のお知らせ - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTms4N2NndVF6REswYVZ3dHMwcjlpLU81VzdQUkdFRjExa1laY0pvSjRza2hTNy1iVHJUTDdVYjJVdXpBdl90RV85WmVabENwLWdoNk9jN1AteXlHckNhX09OdGhPSk41?oc=5",
+      "published": "Thu, 10 Dec 2026 16:30:34 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTms4N2NndVF6REswYVZ3dHMwcjlpLU81VzdQUkdFRjExa1laY0pvSjRza2hTNy1iVHJUTDdVYjJVdXpBdl90RV85WmVabENwLWdoNk9jN1AteXlHckNhX09OdGhPSk41?oc=5\" target=\"_blank\">「レーベン見沼代親水公園レフィア」販売開始のお知らせ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 241308,
-      "title": "IGP-M、12月初回速報で0.90％上昇／卸売価格が押し上げ - ブラジル日報",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1U0ZtZTFoUV9RbmZ2eHZCU2ZLaVI4d294dzBFaGRQdjBLVEdIYklXbkQyVVBqaUFKcUVVeG5zZmpSaWNGR01JbmdRczVjTDFqWHVvWGNnRGlwdlpiV09FSEdR?oc=5",
-      "published": "Wed, 09 Dec 2026 23:37:05 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1U0ZtZTFoUV9RbmZ2eHZCU2ZLaVI4d294dzBFaGRQdjBLVEdIYklXbkQyVVBqaUFKcUVVeG5zZmpSaWNGR01JbmdRczVjTDFqWHVvWGNnRGlwdlpiV09FSEdR?oc=5\" target=\"_blank\">IGP-M、12月初回速報で0.90％上昇／卸売価格が押し上げ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ブラジル日報</font>",
+      "id": 622806,
+      "title": "グリーングロース、インパクトスタートアップ協会の2027年度正会員に加盟 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hNU5DMkdkSVRWaFBQdXl0b0lFUkpyZ2VfZXYyRmhxNERyRllaNHo5X1pZam5UMUJyTmRVY3l5SXdqSXJMV0JjS21fWkJyMmFueGxYTFlvRDdpcHlFOGJMR0JyR29jTkdOV3c?oc=5",
+      "published": "Thu, 10 Dec 2026 04:00:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5hNU5DMkdkSVRWaFBQdXl0b0lFUkpyZ2VfZXYyRmhxNERyRllaNHo5X1pZam5UMUJyTmRVY3l5SXdqSXJMV0JjS21fWkJyMmFueGxYTFlvRDdpcHlFOGJMR0JyR29jTkdOV3c?oc=5\" target=\"_blank\">グリーングロース、インパクトスタートアップ協会の2027年度正会員に加盟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 367479,
-      "title": "【叡啓大学】受講者募集！2月24日(水)開催 生成AIで実践するエネルギーマネジメント - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWUxya2hOVVJCSXZ2UkpHOE4yblpmcXRUajVUeXZqTE1qdFVyaTN4VjBKeTNUcEZ5QlF1MVg0WlVwZzdWRjBwSTVVMzM4REVrbERyaWxuQ0NuRkpvOEl2OVZrZHJZczJrZnc?oc=5",
-      "published": "Thu, 10 Dec 2026 01:23:13 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWUxya2hOVVJCSXZ2UkpHOE4yblpmcXRUajVUeXZqTE1qdFVyaTN4VjBKeTNUcEZ5QlF1MVg0WlVwZzdWRjBwSTVVMzM4REVrbERyaWxuQ0NuRkpvOEl2OVZrZHJZczJrZnc?oc=5\" target=\"_blank\">【叡啓大学】受講者募集！2月24日(水)開催 生成AIで実践するエネルギーマネジメント</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+      "id": 262730,
+      "title": "Tesla、オランダ大型蓄電池案件にMegapack 372台 欧州で中国勢に対抗 - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZlQ4SVdJcW1fdnRvbWh1dkZxLUZNd3Uya0dJa3NWQmNRYVNld2VQMWtjUS1NUU1iNHdfZFNiQkkzNjFjY0dEN2RGRWxoX3BlVGxqUDFBNzRWZHNfUW1kMFJhV1l5N3Q4MjRPZ1gwU3NBSTN2ZVpfRFFjS0RNNUZpWWxQWWJiaEFYQXZteUJOUENsSW9fQnlFVDJGRjJxVk9ESnQwajc4SFVQWTJY?oc=5",
+      "published": "Thu, 10 Dec 2026 04:20:23 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZlQ4SVdJcW1fdnRvbWh1dkZxLUZNd3Uya0dJa3NWQmNRYVNld2VQMWtjUS1NUU1iNHdfZFNiQkkzNjFjY0dEN2RGRWxoX3BlVGxqUDFBNzRWZHNfUW1kMFJhV1l5N3Q4MjRPZ1gwU3NBSTN2ZVpfRFFjS0RNNUZpWWxQWWJiaEFYQXZteUJOUENsSW9fQnlFVDJGRjJxVk9ESnQwajc4SFVQWTJY?oc=5\" target=\"_blank\">Tesla、オランダ大型蓄電池案件にMegapack 372台 欧州で中国勢に対抗</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디지털투데이</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 39311,
-      "title": "エナリス専務執行役員・小林輝夫が「ソーラージャーナル主催 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IdkNmYno0REFTcTNGTjlfcjRDLVdaSXlNSndzOUFCdGt0TzlWMkJZU3JQVUhWdkpncHZDNXpQZ012Q1RPRXV1NWs2UGNjT1l0NUJZamNvbzk1SWhZRWVXNG9LZ1NHay1k?oc=5",
-      "published": "Wed, 09 Dec 2026 16:30:27 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IdkNmYno0REFTcTNGTjlfcjRDLVdaSXlNSndzOUFCdGt0TzlWMkJZU3JQVUhWdkpncHZDNXpQZ012Q1RPRXV1NWs2UGNjT1l0NUJZamNvbzk1SWhZRWVXNG9LZ1NHay1k?oc=5\" target=\"_blank\">エナリス専務執行役員・小林輝夫が「ソーラージャーナル主催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "id": 357055,
+      "title": "「蓄電所マーケット」に登録した方向けの道具を追加 全件のExcel出力・「相場」の頁・表示の切り替え - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ZUl3dUcyWGpidVJRaG1UcFFBaEpiSEFzQ1k5VzFjb3cteFFVUmhlTGIxOU1VcmpXMzdJdnlua2wwUG1URW1Ka1h0VHVpcmRrNUUzTUlYTldQT0FlVURPZmxhdTBuVTh5?oc=5",
+      "published": "Thu, 10 Dec 2026 04:45:19 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ZUl3dUcyWGpidVJRaG1UcFFBaEpiSEFzQ1k5VzFjb3cteFFVUmhlTGIxOU1VcmpXMzdJdnlua2wwUG1URW1Ka1h0VHVpcmRrNUUzTUlYTldQT0FlVURPZmxhdTBuVTh5?oc=5\" target=\"_blank\">「蓄電所マーケット」に登録した方向けの道具を追加 全件のExcel出力・「相場」の頁・表示の切り替え</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 900653,
+      "title": "NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wMHE0emNFZ0R0QkxiWnVWRTkyR1dGWXZNeWxoR1NTclNOYmswWXVxNDdMNTNRNnVlRVRBR0NhQmdydTNfZkVfVlBrY2VMdlhXaW4yb1lWcmZMc3NjZlZmZ1E1ZF9MYXltWGZYRzZMSzBrcVVvQ1F5WWk0dw?oc=5",
+      "published": "Thu, 10 Dec 2026 12:51:26 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE4wMHE0emNFZ0R0QkxiWnVWRTkyR1dGWXZNeWxoR1NTclNOYmswWXVxNDdMNTNRNnVlRVRBR0NhQmdydTNfZkVfVlBrY2VMdlhXaW4yb1lWcmZMc3NjZlZmZ1E1ZF9MYXltWGZYRzZMSzBrcVVvQ1F5WWk0dw?oc=5\" target=\"_blank\">NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 476812,
+      "title": "系統用蓄電池のウェビナー、2027年1月下旬に開催 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2UHhLbGpQcmVwc0t5cFNnTjkyX2ZyVHlqckFlVGhoYjRsSzhMNDRmTzJzRi12WFNhUGEwejZPUHpnVE9rQ1Nn?oc=5",
+      "published": "Thu, 10 Dec 2026 09:00:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2UHhLbGpQcmVwc0t5cFNnTjkyX2ZyVHlqckFlVGhoYjRsSzhMNDRmTzJzRi12WFNhUGEwejZPUHpnVE9rQ1Nn?oc=5\" target=\"_blank\">系統用蓄電池のウェビナー、2027年1月下旬に開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 672680,
+      "title": "系統用蓄電池の設備を解説する連載コラム7本を公開 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIUm9PdjVFdlduS3Z0UTFxMmtDSDJnbndlekhwVXlWZURIekd5aE5hUjRrQ25lT3ZSMXczT3BJN3paOVN5dlF3?oc=5",
+      "published": "Thu, 10 Dec 2026 05:00:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIUm9PdjVFdlduS3Z0UTFxMmtDSDJnbndlekhwVXlWZURIekd5aE5hUjRrQ25lT3ZSMXczT3BJN3paOVN5dlF3?oc=5\" target=\"_blank\">系統用蓄電池の設備を解説する連載コラム7本を公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 120050,
+      "title": "BLUETTI Apex 300 V2徹底解説｜進化した4つの新機能とEcoFlow・Jackery比較でわかる選ぶべき理由 - note",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qR21vY1Q1S182ZTdKQlB1cmVjWW5xY2ZxLXJ2Y255S1l5QUxYMEdJckRvQldhMm5ydmpPSlJCcVV1UjVBYTh4MkI5RUJ3ZndxYXNZUWRGRzNoc0U?oc=5",
+      "published": "Thu, 10 Dec 2026 21:30:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qR21vY1Q1S182ZTdKQlB1cmVjWW5xY2ZxLXJ2Y255S1l5QUxYMEdJckRvQldhMm5ydmpPSlJCcVV1UjVBYTh4MkI5RUJ3ZndxYXNZUWRGRzNoc0U?oc=5\" target=\"_blank\">BLUETTI Apex 300 V2徹底解説｜進化した4つの新機能とEcoFlow・Jackery比較でわかる選ぶべき理由</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">note</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 29930,
+      "title": "SoLaNi ENERGIE、系統用蓄電池設備の販売事業を開始 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kMzd3LVA3aks5c3BjanBaLU9oV0JZRkdoNFRFT2RDZVhoZWVfX3liLU9KZGMwNC1WYm9vbWZmc3BMbVlZX2lR?oc=5",
+      "published": "Thu, 10 Dec 2026 04:00:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kMzd3LVA3aks5c3BjanBaLU9oV0JZRkdoNFRFT2RDZVhoZWVfX3liLU9KZGMwNC1WYm9vbWZmc3BMbVlZX2lR?oc=5\" target=\"_blank\">SoLaNi ENERGIE、系統用蓄電池設備の販売事業を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 96366,
+      "title": "プライム・スター、「Enflow」EMS制御装置がJC-STARレベル1を取得 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vaWF2Sm5BcGFwZTB6dVZpcTBqR010Y2oyUXc4RklUVXhYMnFvVE1iOTZHdS12d09odXRBSHpSMmlsYWljVm1B?oc=5",
+      "published": "Thu, 10 Dec 2026 19:16:19 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vaWF2Sm5BcGFwZTB6dVZpcTBqR010Y2oyUXc4RklUVXhYMnFvVE1iOTZHdS12d09odXRBSHpSMmlsYWljVm1B?oc=5\" target=\"_blank\">プライム・スター、「Enflow」EMS制御装置がJC-STARレベル1を取得</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 112480,
+      "title": "HiKOKI、最大締付トルク170N・mのWH12DNを発売へ - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MNjR3MVo4VzY4MnZxZzVyMG82bXowd3hhOFJ6SXZFRGxJUjVmcU5sMGJmVllNR3UxQW5ocGdHcndwZmhtSzlv?oc=5",
+      "published": "Thu, 10 Dec 2026 23:50:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MNjR3MVo4VzY4MnZxZzVyMG82bXowd3hhOFJ6SXZFRGxJUjVmcU5sMGJmVllNR3UxQW5ocGdHcndwZmhtSzlv?oc=5\" target=\"_blank\">HiKOKI、最大締付トルク170N・mのWH12DNを発売へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
@@ -750,47 +345,65 @@
       "source_type": "rss"
     },
     {
-      "id": 556118,
-      "title": "IIJエンジニアリング、可搬型Wi-Fi基地EG アクセスポッドを12月1日より提供へ - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MUtaVFRtU3ZfVV9zaGxSeUliZWF1TUozdkxjUVBvTnhOZmlGa1ozdjhuM0ROS0hxSHVJc0hLRlk0ckp4Z0wtYnRlTXRCc2oycFNIZzA0aUhJRy0zQjVqeQ?oc=5",
-      "published": "Wed, 09 Dec 2026 09:50:45 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MUtaVFRtU3ZfVV9zaGxSeUliZWF1TUozdkxjUVBvTnhOZmlGa1ozdjhuM0ROS0hxSHVJc0hLRlk0ckp4Z0wtYnRlTXRCc2oycFNIZzA0aUhJRy0zQjVqeQ?oc=5\" target=\"_blank\">IIJエンジニアリング、可搬型Wi-Fi基地EG アクセスポッドを12月1日より提供へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "id": 894494,
+      "title": "長期脱炭素電源オークションの蓄電池ルールはどう変わったのか――第3回入札の変更点を読み解くウェビナーを開催 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EblhKZXV2VWwtM09Ec2ljakwtUU45cG81QV9GWGNzQmExVVVXdzlOVS1XcTIwWmJSdWFDOHI1OHZ3dzlVMTdPeGVwRDROajVqdDZ1OHJhOVFUdGI5enlWS0RRYmdVT3ZPV1BSelBwZC1CamtscUZYak55cw?oc=5",
+      "published": "Thu, 10 Dec 2026 20:51:34 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5EblhKZXV2VWwtM09Ec2ljakwtUU45cG81QV9GWGNzQmExVVVXdzlOVS1XcTIwWmJSdWFDOHI1OHZ3dzlVMTdPeGVwRDROajVqdDZ1OHJhOVFUdGI5enlWS0RRYmdVT3ZPV1BSelBwZC1CamtscUZYak55cw?oc=5\" target=\"_blank\">長期脱炭素電源オークションの蓄電池ルールはどう変わったのか――第3回入札の変更点を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 367675,
-      "title": "NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRQ2dMNzFVblV3TUJ6cEtwNTNqRG0wNXF5ZVlURWhaaDRBY3VpVUQ2VXA5WDVmb0dyMTBULVp2bjRCWkk1bFRKc1gtOGZ3cksyX2swM1c0M3Q3cTBieXFLa0x4QmdhRHRZSms3dFFDMTNTdw?oc=5",
+      "id": 227682,
+      "title": "バンプージャパンの特別高圧蓄電所に系統用蓄電システムを納入｜Infoseekニュース - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITlFpLXVOQnl1NjR5Y29MWVZXVXdzM2w0eEhPTXZpZlJtU2RMVHhZX0lBQ2RoVWx5Z0FVengxTGlaN3F2MHNWNm1LX1BHLUM0TTNaVGtaTFJzNEE3ZzJURUExZUdaVURKRlFwMjRZbDltdw?oc=5",
+      "published": "Thu, 10 Dec 2026 07:45:42 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9ITlFpLXVOQnl1NjR5Y29MWVZXVXdzM2w0eEhPTXZpZlJtU2RMVHhZX0lBQ2RoVWx5Z0FVengxTGlaN3F2MHNWNm1LX1BHLUM0TTNaVGtaTFJzNEE3ZzJURUExZUdaVURKRlFwMjRZbDltdw?oc=5\" target=\"_blank\">バンプージャパンの特別高圧蓄電所に系統用蓄電システムを納入｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 983763,
+      "title": "NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNjA5TWRWMVVpLWhaUW96ckhab0E5b0doX2ZtZG4yd3h2ZzRUdGVSWEllZmhNdFhkVUlLUzVnRU5wZllaZ1hidF9ycFBPUkZPWkVab1l1b3lNbWpEdHBpbktWTmF0NW1UMkE?oc=5",
       "published": "Thu, 10 Dec 2026 03:30:12 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBRQ2dMNzFVblV3TUJ6cEtwNTNqRG0wNXF5ZVlURWhaaDRBY3VpVUQ2VXA5WDVmb0dyMTBULVp2bjRCWkk1bFRKc1gtOGZ3cksyX2swM1c0M3Q3cTBieXFLa0x4QmdhRHRZSms3dFFDMTNTdw?oc=5\" target=\"_blank\">NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNjA5TWRWMVVpLWhaUW96ckhab0E5b0doX2ZtZG4yd3h2ZzRUdGVSWEllZmhNdFhkVUlLUzVnRU5wZllaZ1hidF9ycFBPUkZPWkVab1l1b3lNbWpEdHBpbktWTmF0NW1UMkE?oc=5\" target=\"_blank\">NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 547638,
-      "title": "系統用蓄電池（蓄電所）の待機の値段を、海外の研究の11の経験則と比べた調査を公開 日本の需給調整市場の公表データで、そのまま当てはまった物はありませんでした - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Gd0xwS0tNVU91Z1piX1J0QUtkejlGWlA1dk0tV2FVM2RHUWszcGxaZ09PcDBxNzRUaFhJZHgxRkxKZUxLZWM5YVlVZFhzeVUtZFl1WVNDeDRBV3BCOXc1cFJTUmxmSHhpWUlpVGxxM0ttcVJuX1E?oc=5",
-      "published": "Wed, 09 Dec 2026 14:00:26 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5Gd0xwS0tNVU91Z1piX1J0QUtkejlGWlA1dk0tV2FVM2RHUWszcGxaZ09PcDBxNzRUaFhJZHgxRkxKZUxLZWM5YVlVZFhzeVUtZFl1WVNDeDRBV3BCOXc1cFJTUmxmSHhpWUlpVGxxM0ttcVJuX1E?oc=5\" target=\"_blank\">系統用蓄電池（蓄電所）の待機の値段を、海外の研究の11の経験則と比べた調査を公開 日本の需給調整市場の公表データで、そのまま当てはまった物はありませんでした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "id": 973884,
+      "title": "エナジー・ボールト、豪州での建設・所有・運営型事業の主力資産である1GWhのStoney Creek BESSの系統連系承認を取得、建設に向け前進 - Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55WnJRNWJQdFFVRXRqVWFpS3FaU2hldlRzb2Yza0R0bF9MdVNSXzE4Qm56dzlOa3huRUR5Y3hGVXlkNTdSY3JkMlJPeWRIRGJFUW9vOUtjTmkzbEE3M0IxMXVZelZJeG8?oc=5",
+      "published": "Thu, 10 Dec 2026 11:56:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55WnJRNWJQdFFVRXRqVWFpS3FaU2hldlRzb2Yza0R0bF9MdVNSXzE4Qm56dzlOa3huRUR5Y3hGVXlkNTdSY3JkMlJPeWRIRGJFUW9vOUtjTmkzbEE3M0IxMXVZelZJeG8?oc=5\" target=\"_blank\">エナジー・ボールト、豪州での建設・所有・運営型事業の主力資産である1GWhのStoney Creek BESSの系統連系承認を取得、建設に向け前進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Wire</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 378852,
-      "title": "蓄電所（系統用蓄電池）を電力網につなぐまでの月数、回答書の中央値は東京8か月・九州27か月 データセンターの優先誘導エリアが話題の中、売り案件を集計 - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wd3YtQmFjLXRKbWxHcTV3QWYxYU11UzZZMzVqWi1JUkVQZ1FtZFo5MFRDbUpvUHZ1OUVjY2RYR1V1cEhPcE1BTmYzOFZFckF0THV2NXZJeGpES21yQmNsU1Y4NWV5ZDJEQnVuTUlyUzgxaF9m?oc=5",
-      "published": "Wed, 09 Dec 2026 13:10:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9wd3YtQmFjLXRKbWxHcTV3QWYxYU11UzZZMzVqWi1JUkVQZ1FtZFo5MFRDbUpvUHZ1OUVjY2RYR1V1cEhPcE1BTmYzOFZFckF0THV2NXZJeGpES21yQmNsU1Y4NWV5ZDJEQnVuTUlyUzgxaF9m?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）を電力網につなぐまでの月数、回答書の中央値は東京8か月・九州27か月 データセンターの優先誘導エリアが話題の中、売り案件を集計</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
+      "id": 812034,
+      "title": "多くの障害が取り除かれ、エネルギープロジェクトは急速に完成に向けて進んでいる。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnRQcGtWX3p1UVFlZDMwOUNZRk9nM3EtQl9uUHlDZFdmdWV0d3djTThvYnpZdTFhOWtqOWVOdFQyY2ktXzJUQktUUl8wZ0l0SFhxNmhSMkJzUDl6cG9JdWxkTW1zTXZhdGlfeUxtdHRnbFZ5SVRPMThxZTFadG16ZFFmb1NQRjJZbm5TaTVYLUpPRXR4VWc?oc=5",
+      "published": "Thu, 10 Dec 2026 11:06:35 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnRQcGtWX3p1UVFlZDMwOUNZRk9nM3EtQl9uUHlDZFdmdWV0d3djTThvYnpZdTFhOWtqOWVOdFQyY2ktXzJUQktUUl8wZ0l0SFhxNmhSMkJzUDl6cG9JdWxkTW1zTXZhdGlfeUxtdHRnbFZ5SVRPMThxZTFadG16ZFFmb1NQRjJZbm5TaTVYLUpPRXR4VWc?oc=5\" target=\"_blank\">多くの障害が取り除かれ、エネルギープロジェクトは急速に完成に向けて進んでいる。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 895591,
-      "title": "再生可能エネルギープロジェクトの開発余地をさらに広げる。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPemFPRVphSkdqUEN2X2IwdnpwX2NVR29fRFJWQmJwWENURll4TnJGcmRONGtISk4yNDRrTk1ILU1YY1ZBS0c1cmcxWmg0RkJqLWJhRnJyUzRWT2FQVHQyNGs2cVRJSnJ4eXJDMVVrMEFtYUktLURuV3hOdFBvRzhTWERYQTUwVkE?oc=5",
-      "published": "Wed, 09 Dec 2026 10:03:09 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPemFPRVphSkdqUEN2X2IwdnpwX2NVR29fRFJWQmJwWENURll4TnJGcmRONGtISk4yNDRrTk1ILU1YY1ZBS0c1cmcxWmg0RkJqLWJhRnJyUzRWT2FQVHQyNGs2cVRJSnJ4eXJDMVVrMEFtYUktLURuV3hOdFBvRzhTWERYQTUwVkE?oc=5\" target=\"_blank\">再生可能エネルギープロジェクトの開発余地をさらに広げる。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "id": 917871,
+      "title": "チュンナム社は、ヴィンロン省における2つの再生可能エネルギープロジェクトへの正式な投資家となった。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeEhWTE1kVnctR3VVeVMzdFdyWVZzdDZsaVhaYkpHanI2dXBHUWFxbnViV09fR2VwM3c4azF3cWZHbVNBNnBTRmtqMlRJSTg4UWtJbE5UbDVzNTcwaFpwUWRpZGNtOGZNM3ozZkdnaG1QVjNVcDcwWkMtUkQwSG5wNzl2S01GZUVWZG5LMktYY1dUb1h0UXRXU2VkaXBsWlllSVVob0NIbDk0V01FZVZB?oc=5",
+      "published": "Thu, 10 Dec 2026 11:36:55 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPeEhWTE1kVnctR3VVeVMzdFdyWVZzdDZsaVhaYkpHanI2dXBHUWFxbnViV09fR2VwM3c4azF3cWZHbVNBNnBTRmtqMlRJSTg4UWtJbE5UbDVzNTcwaFpwUWRpZGNtOGZNM3ozZkdnaG1QVjNVcDcwWkMtUkQwSG5wNzl2S01GZUVWZG5LMktYY1dUb1h0UXRXU2VkaXBsWlllSVVob0NIbDk0V01FZVZB?oc=5\" target=\"_blank\">チュンナム社は、ヴィンロン省における2つの再生可能エネルギープロジェクトへの正式な投資家となった。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 650080,
+      "title": "チリCNEの2026/01入札、長期電力供給に11件の応札 - ニュースと統計 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMnhMR05fTC1EdUp2VlZFRDdZQndlX3hhNnlhSEE2NEl6a3dYZDVPRmV0ODdvZlNkSEp5VTJzMlpVblhKampxTExoejBzNG9WTDU2bXR4TWM5RExxRWtjaEZheXd3Tm5FMHlQcVVfdGJWMTVMYjUzRXBidFpwMWh4SzNhMl9CeElmQ19KczlGYW0xYVJScUljUWxrRDI?oc=5",
+      "published": "Thu, 10 Dec 2026 13:03:21 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMnhMR05fTC1EdUp2VlZFRDdZQndlX3hhNnlhSEE2NEl6a3dYZDVPRmV0ODdvZlNkSEp5VTJzMlpVblhKampxTExoejBzNG9WTDU2bXR4TWM5RExxRWtjaEZheXd3Tm5FMHlQcVVfdGJWMTVMYjUzRXBidFpwMWh4SzNhMl9CeElmQ19KczlGYW0xYVJScUljUWxrRDI?oc=5\" target=\"_blank\">チリCNEの2026/01入札、長期電力供給に11件の応札 - ニュースと統計</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
@@ -804,38 +417,11 @@
       "source_type": "rss"
     },
     {
-      "id": 357130,
-      "title": "サイエンスエックス、需給調整市場の価格見通しを毎朝公開 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XSjVwTWtUV3JpMnpRSTJiaDIyaWNkRnY3d3hKSG1YQ2lwM3BBazVvX0hRTnhZV0dzczR4bTl5ckZ0R3hFOTZF?oc=5",
-      "published": "Thu, 10 Dec 2026 07:03:51 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XSjVwTWtUV3JpMnpRSTJiaDIyaWNkRnY3d3hKSG1YQ2lwM3BBazVvX0hRTnhZV0dzczR4bTl5ckZ0R3hFOTZF?oc=5\" target=\"_blank\">サイエンスエックス、需給調整市場の価格見通しを毎朝公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 637536,
-      "title": "NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始 - 産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyZHpmc2ZjRkh5Z0xrQ3RJeUVybVN5cS1MMVVHdV9EcHhuQjRLYjlRU3hXNzRMeDdGWEtKdThtUklTM200V1A1RkNaV25GMzV0aGZiZFJvTm9mN0hpZkEwODFLb1QtNTZULWdnSWo4WkRhQ21td2tlUzlhcw?oc=5",
-      "published": "Thu, 10 Dec 2026 03:30:12 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFAyZHpmc2ZjRkh5Z0xrQ3RJeUVybVN5cS1MMVVHdV9EcHhuQjRLYjlRU3hXNzRMeDdGWEtKdThtUklTM200V1A1RkNaV25GMzV0aGZiZFJvTm9mN0hpZkEwODFLb1QtNTZULWdnSWo4WkRhQ21td2tlUzlhcw?oc=5\" target=\"_blank\">NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">産経ニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
       "id": 210321,
       "title": "インフォメティスの成長戦略動画、東証IRムービー・スクエアに掲載 - Dellows News",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PZlR3X1JCaUc1NEh5TnJpVFZGMmNZUVRpLXRrd3VRaHV4b3pIZGFPMG9TcUh6UWVleEducVVqTDVEM2F1bGxj?oc=5",
       "published": "Thu, 10 Dec 2026 03:30:01 GMT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PZlR3X1JCaUc1NEh5TnJpVFZGMmNZUVRpLXRrd3VRaHV4b3pIZGFPMG9TcUh6UWVleEducVVqTDVEM2F1bGxj?oc=5\" target=\"_blank\">インフォメティスの成長戦略動画、東証IRムービー・スクエアに掲載</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 120652,
-      "title": "【グリーンエナジー 2027年4月期 第2四半期決算】売上高52.3%増の109億円、営業利益2.7倍の8.2億円で通期予想を上方修正 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xaEhiUVM5WFRGVTI5Rk9YT0N0UFRYVThKa0F1MW5GdW1aNU1OSnA3SXR0YlBCc2FSNFJKRlR3LTUzZmhzcWZyOTVCWWRiQmU2UEhPOU9WV2tjRWVkOXBpb29hZXpoR2tiMlBpeUs1UGZPcE4yenc?oc=5",
-      "published": "Wed, 09 Dec 2026 17:45:18 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE8xaEhiUVM5WFRGVTI5Rk9YT0N0UFRYVThKa0F1MW5GdW1aNU1OSnA3SXR0YlBCc2FSNFJKRlR3LTUzZmhzcWZyOTVCWWRiQmU2UEhPOU9WV2tjRWVkOXBpb29hZXpoR2tiMlBpeUs1UGZPcE4yenc?oc=5\" target=\"_blank\">【グリーンエナジー 2027年4月期 第2四半期決算】売上高52.3%増の109億円、営業利益2.7倍の8.2億円で通期予想を上方修正</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
@@ -849,6 +435,24 @@
       "source_type": "rss"
     },
     {
+      "id": 267719,
+      "title": "【グリーンエナジー 2027年4月期 第2四半期決算】売上高52.3%増の109億円、営業利益2.7倍の8.2億円で通期予想を上方修正 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJbW1pdF9HQzZ6NVQ1RGxaV2xDZHZxY3ZkdDZaSjBpMDVXcTdGNHlYOFRzamdCbEs0VDdqWE5jUXpXYldMWjEzSjRoTHpfT21zZVE?oc=5",
+      "published": "Thu, 10 Dec 2026 18:18:16 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJbW1pdF9HQzZ6NVQ1RGxaV2xDZHZxY3ZkdDZaSjBpMDVXcTdGNHlYOFRzamdCbEs0VDdqWE5jUXpXYldMWjEzSjRoTHpfT21zZVE?oc=5\" target=\"_blank\">【グリーンエナジー 2027年4月期 第2四半期決算】売上高52.3%増の109億円、営業利益2.7倍の8.2億円で通期予想を上方修正</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 826677,
+      "title": "土屋剛俊氏 エグゼクティブアドバイザー就任のお知らせ - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPOFBsSk1Tbi1VaUdKcDA4bXdDR04tbktkdGFBeUI4eS02ejVYaC14Yl83WlRfTmJXVjdTa2s2Yzk0MUZMTV92TG9iX2xCOWhWUld2TFVFcWxoZVh0d1V5ZmRia191ZVpJ?oc=5",
+      "published": "Thu, 10 Dec 2026 15:51:17 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPOFBsSk1Tbi1VaUdKcDA4bXdDR04tbktkdGFBeUI4eS02ejVYaC14Yl83WlRfTmJXVjdTa2s2Yzk0MUZMTV92TG9iX2xCOWhWUld2TFVFcWxoZVh0d1V5ZmRia191ZVpJ?oc=5\" target=\"_blank\">土屋剛俊氏 エグゼクティブアドバイザー就任のお知らせ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
       "id": 155304,
       "title": "蓄電所（系統用蓄電池）の受電盤と変圧器の新しい連載を公開 「権利渡し」の案件を買った人が自分で手配する設備、「その道を、5トンの変圧器は通れるか」など7本｜Infoseekニュース - Infoseek",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZSHBvbU5fSTFVYTY0ZEpleWxYZm5GdTAwR3pvbEpnYVB3a1ZQSGxCZUFmRVpURDBGb05wRUpTNWR0U18ybzRRWWhuNWFxcXhRQU50RzVhLTd4Xy1MT2xmZVpJRXN6UFE3aFNUb1lUbl9NUQ?oc=5",
@@ -858,29 +462,11 @@
       "source_type": "rss"
     },
     {
-      "id": 49976,
-      "title": "日立、NVIDIA最新世代対応のモジュール型AIデータセンターを標準化 - ニュースメディアVOIX",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Yci1EeWhfbTh1YUloV0JPZ2N2SEFGVWs5eWt2OFlSOXB0M0ZtS3lCN2lwS3NRWVlzXzdLSmVCNWF5NUtjd0NJRTY2S1NHNkItdlhZ?oc=5",
-      "published": "Thu, 10 Dec 2026 02:03:29 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Yci1EeWhfbTh1YUloV0JPZ2N2SEFGVWs5eWt2OFlSOXB0M0ZtS3lCN2lwS3NRWVlzXzdLSmVCNWF5NUtjd0NJRTY2S1NHNkItdlhZ?oc=5\" target=\"_blank\">日立、NVIDIA最新世代対応のモジュール型AIデータセンターを標準化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースメディアVOIX</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 757879,
-      "title": "GRAND調査、海外出張が年1回程度以上の接触者は38.8% - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94OWt0SVNfQmZIS3pGcFZQVVhUeGVTVkdENkU3RnlROEp6M2dmRTZKS3h4T0IxS0QtNjZKN0tXUm9wS1pJTHcw?oc=5",
-      "published": "Wed, 09 Dec 2026 22:40:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE94OWt0SVNfQmZIS3pGcFZQVVhUeGVTVkdENkU3RnlROEp6M2dmRTZKS3h4T0IxS0QtNjZKN0tXUm9wS1pJTHcw?oc=5\" target=\"_blank\">GRAND調査、海外出張が年1回程度以上の接触者は38.8%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 398160,
-      "title": "マーチャント・バンカーズ株式会社、株式会社ＴＮソリューションを割当先とする第19 回新株予約権の発行を決議 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RbGFtWktJSFl0UjZFRGNfX2lYZVVJYk1zcE03dy13b3ZDbnR0eHhlTzE0SnBXOV9VcUNaYnRaYXlQaWRPYWdn?oc=5",
-      "published": "Wed, 09 Dec 2026 10:15:48 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RbGFtWktJSFl0UjZFRGNfX2lYZVVJYk1zcE03dy13b3ZDbnR0eHhlTzE0SnBXOV9VcUNaYnRaYXlQaWRPYWdn?oc=5\" target=\"_blank\">マーチャント・バンカーズ株式会社、株式会社ＴＮソリューションを割当先とする第19 回新株予約権の発行を決議</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "id": 200674,
+      "title": "MWCC、重量87%減のマイクロ波装置を開発しドローン搭載を実現 - ニュースメディアVOIX",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lLTBNSGVLSG91Uko4NFBiUnQyUlB4VGpaMXEzaDl3bl9ERWJGMW9aMnZacWs2emxwSllEay1BOGdZNHQ4Vi01UWtSQ3l2OEQwWkE4?oc=5",
+      "published": "Thu, 10 Dec 2026 06:33:04 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lLTBNSGVLSG91Uko4NFBiUnQyUlB4VGpaMXEzaDl3bl9ERWJGMW9aMnZacWs2emxwSllEay1BOGdZNHQ4Vi01UWtSQ3l2OEQwWkE4?oc=5\" target=\"_blank\">MWCC、重量87%減のマイクロ波装置を開発しドローン搭載を実現</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースメディアVOIX</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
