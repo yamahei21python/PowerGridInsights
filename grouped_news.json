@@ -1,0 +1,53 @@
+[
+  {
+    "topic_name": "パシフィコ・エナジーによる系統用蓄電所の開発・運用",
+    "article_ids": [
+      636470,
+      913611
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "ジャパンブランディング社による系統用蓄電池関連ウェビナーの開催",
+    "article_ids": [
+      655307,
+      947525
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "一次調整力",
+    "article_ids": [
+      767189
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "日立製作所のモジュール型AIデータセンター",
+    "article_ids": [
+      761825
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "DEWAの太陽光発電所第7期事業",
+    "article_ids": [
+      39850
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "中国・中央経済工作会議の技術イノベーション方針",
+    "article_ids": [
+      812594
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "米商務省による電池・蓄電システムの安全保障調査",
+    "article_ids": [
+      558300
+    ],
+    "is_grouped": false
+  }
+]
