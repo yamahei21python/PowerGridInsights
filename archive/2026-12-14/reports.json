@@ -1,0 +1,90 @@
+[
+  {
+    "topic_name": "蓄電池の需給調整枠利用率",
+    "article_ids": [
+      45210,
+      475426
+    ],
+    "articles": [
+      {
+        "id": 45210,
+        "title": "蓄電所の蓄電池向け「待機」枠が埋まっていた時間、東京81%・関西0%｜Japan BESS: Tokyo full 81% of time, Kansai 0% - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aTmxwSExfUXdzSmdKMlBYQzRic25qVGFxZHRWMFRraXBqbFk2bTNMTWhwVy1oMXk5blhBUWdEMVdOVHNYaktwRGY3T3hSeWc0ZE00eDRzUE56Si0wczhBaXE0WWhUeXhXa2c?oc=5",
+        "published": "Mon, 14 Dec 2026 05:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5aTmxwSExfUXdzSmdKMlBYQzRic25qVGFxZHRWMFRraXBqbFk2bTNMTWhwVy1oMXk5blhBUWdEMVdOVHNYaktwRGY3T3hSeWc0ZE00eDRzUE56Si0wczhBaXE0WWhUeXhXa2c?oc=5\" target=\"_blank\">蓄電所の蓄電池向け「待機」枠が埋まっていた時間、東京81%・関西0%｜Japan BESS: Tokyo full 81% of time, Kansai 0%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "市場データ",
+        "reason": "系統枠の逼迫状況を示す有益なデータのため。",
+        "score": 70,
+        "is_highly_important": true
+      },
+      {
+        "id": 475426,
+        "title": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5",
+        "published": "Mon, 14 Dec 2026 05:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5\" target=\"_blank\">蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "市場データ",
+        "reason": "系統枠の利用状況データのため重要。",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "需給調整市場の一次調整力（オフライン枠）において、東京・中部・九州で逼迫が常態化し、中部では96%という極めて高い占有率を記録。",
+        "供給力（申し込み）は2月の101MWから11月には487MWへと急拡大したが、管区ごとの「枠」の容量は据え置かれている。",
+        "関西・中国・北陸・北海道など、一部エリアでは需要と供給のバランスが崩れており、全国一律の市場環境とは言い難い状況。"
+      ],
+      "insight": "蓄電池の急増に対し、需給調整市場の「枠」の設定が追いついていないことが浮き彫りになった。特に高負荷エリアでの枠の飽和は、新規参入者にとって価格競争の激化を示唆する。今後は、運用の実態に即した枠の弾力的な拡大が必須であり、これに応じられないエリアでは、投資回収期間の長期化リスクを直視せねばならない。"
+    }
+  },
+  {
+    "topic_name": "系統用蓄電池の規制と接続ルール",
+    "article_ids": [
+      776111,
+      570608
+    ],
+    "articles": [
+      {
+        "id": 776111,
+        "title": "欧州電池規則に系統用蓄電池はどう向き合うか――電池の一生涯を規定するバッテリー規則を読み解くウェビナーを開催 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbW1BcnQ2cE1KUDlxOEY3R2VQNnJDM2JIZkNSTzdyV0dvUlNSaFlBenFNV3ZnMzVRXzBSUXNocVprbUlmU0tkWDJ1VzNxSGlkMWhaWEs1OVhZSGZzckc0YkpqaUtCYzE0WVE?oc=5",
+        "published": "Sun, 13 Dec 2026 09:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbW1BcnQ2cE1KUDlxOEY3R2VQNnJDM2JIZkNSTzdyV0dvUlNSaFlBenFNV3ZnMzVRXzBSUXNocVprbUlmU0tkWDJ1VzNxSGlkMWhaWEs1OVhZSGZzckc0YkpqaUtCYzE0WVE?oc=5\" target=\"_blank\">欧州電池規則に系統用蓄電池はどう向き合うか――電池の一生涯を規定するバッテリー規則を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "制度・規制",
+        "reason": "欧州の重要規制に対する対応は市場の重要事項。",
+        "score": 75,
+        "is_highly_important": true
+      },
+      {
+        "id": 570608,
+        "title": "充電を我慢すれば早く繋がる新しい接続ルール――系統用蓄電池の早期連系追加対策を読み解くウェビナーを開催 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wYUFLUEZua3F2NWNhYW9iNmxqazc5WVhnZ1kwajdpQXA0SjBwdVhwSm5FUXBETks3NG9nb0w5Y3NYUnJnTXBlMzVYLUN5WGJIaDJqUk5aRWhpbWxGbTIzNmVqa1M4X3p1QWc?oc=5",
+        "published": "Mon, 14 Dec 2026 09:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5wYUFLUEZua3F2NWNhYW9iNmxqazc5WVhnZ1kwajdpQXA0SjBwdVhwSm5FUXBETks3NG9nb0w5Y3NYUnJnTXBlMzVYLUN5WGJIaDJqUk5aRWhpbWxGbTIzNmVqa1M4X3p1QWc?oc=5\" target=\"_blank\">充電を我慢すれば早く繋がる新しい接続ルール――系統用蓄電池の早期連系追加対策を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "制度・規制",
+        "reason": "接続ルール変更は業界にとって極めて重要。",
+        "score": 80,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "系統用蓄電池の接続ボトルネックを解消する「充電制限付き早期連系」の国内運用実態",
+        "EUバッテリー規則によるサプライチェーン全体のカーボンフットプリントとリサイクル材使用の義務化",
+        "「バッテリーパスポート」導入に伴う、製造から廃棄までのトレーサビリティ管理の重要性"
+      ],
+      "insight": "系統用蓄電池ビジネスは、国内の「順潮流側の連系容量制約」という物理的ハードルと、EU発の「グローバルな環境・人権規制」という制度的ハードルの二面作戦を迫られています。特に2027年以降、電池のトレーサビリティが市場アクセスの要件となるため、単なる投資回収モデルから、ライフサイクル全体のデータ管理を組み込んだサプライチェーン設計への転換が、収益性と継続性の分水嶺となるでしょう。"
+    }
+  }
+]

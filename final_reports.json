@@ -1,34 +1,78 @@
 [
   {
-    "topic_name": "日本蓄電池株式会社による系統用蓄電池事業の展開",
+    "topic_name": "蓄電池の需給調整枠利用率",
     "article_ids": [
-      36867,
-      620158
+      45210,
+      475426
     ],
     "articles": [
       {
-        "id": 36867,
-        "title": "【日本蓄電池株式会社】真庭市と災害時等における系統用蓄電池による電力供給に関する協定を締結｜Infoseekニュース - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGb2d2WkJjbElSakxNbjhYcWFxMTB2R21aRUhXdmZ6WUJtTGZWeDQ0R3A1WUZVNDVlMExpVkJWd29BUE1HNHZRdG5lV0Frb1NrUDdtMlptd3p6dVpPM3NackRKY3NXRF9fTTFZSUNoanEwUQ?oc=5",
-        "published": "Sun, 13 Dec 2026 03:15:21 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBGb2d2WkJjbElSakxNbjhYcWFxMTB2R21aRUhXdmZ6WUJtTGZWeDQ0R3A1WUZVNDVlMExpVkJWd29BUE1HNHZRdG5lV0Frb1NrUDdtMlptd3p6dVpPM3NackRKY3NXRF9fTTFZSUNoanEwUQ?oc=5\" target=\"_blank\">【日本蓄電池株式会社】真庭市と災害時等における系統用蓄電池による電力供給に関する協定を締結｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "id": 45210,
+        "title": "蓄電所の蓄電池向け「待機」枠が埋まっていた時間、東京81%・関西0%｜Japan BESS: Tokyo full 81% of time, Kansai 0% - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aTmxwSExfUXdzSmdKMlBYQzRic25qVGFxZHRWMFRraXBqbFk2bTNMTWhwVy1oMXk5blhBUWdEMVdOVHNYaktwRGY3T3hSeWc0ZE00eDRzUE56Si0wczhBaXE0WWhUeXhXa2c?oc=5",
+        "published": "Mon, 14 Dec 2026 05:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5aTmxwSExfUXdzSmdKMlBYQzRic25qVGFxZHRWMFRraXBqbFk2bTNMTWhwVy1oMXk5blhBUWdEMVdOVHNYaktwRGY3T3hSeWc0ZE00eDRzUE56Si0wczhBaXE0WWhUeXhXa2c?oc=5\" target=\"_blank\">蓄電所の蓄電池向け「待機」枠が埋まっていた時間、東京81%・関西0%｜Japan BESS: Tokyo full 81% of time, Kansai 0%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Regional Info",
-        "reason": "自治体との防災協定締結は地域固有の重要情報。",
+        "primary_category": "市場データ",
+        "reason": "系統枠の逼迫状況を示す有益なデータのため。",
+        "score": 70,
+        "is_highly_important": true
+      },
+      {
+        "id": 475426,
+        "title": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5",
+        "published": "Mon, 14 Dec 2026 05:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5\" target=\"_blank\">蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "市場データ",
+        "reason": "系統枠の利用状況データのため重要。",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "需給調整市場の一次調整力（オフライン枠）において、東京・中部・九州で逼迫が常態化し、中部では96%という極めて高い占有率を記録。",
+        "供給力（申し込み）は2月の101MWから11月には487MWへと急拡大したが、管区ごとの「枠」の容量は据え置かれている。",
+        "関西・中国・北陸・北海道など、一部エリアでは需要と供給のバランスが崩れており、全国一律の市場環境とは言い難い状況。"
+      ],
+      "insight": "蓄電池の急増に対し、需給調整市場の「枠」の設定が追いついていないことが浮き彫りになった。特に高負荷エリアでの枠の飽和は、新規参入者にとって価格競争の激化を示唆する。今後は、運用の実態に即した枠の弾力的な拡大が必須であり、これに応じられないエリアでは、投資回収期間の長期化リスクを直視せねばならない。"
+    }
+  },
+  {
+    "topic_name": "系統用蓄電池の規制と接続ルール",
+    "article_ids": [
+      776111,
+      570608
+    ],
+    "articles": [
+      {
+        "id": 776111,
+        "title": "欧州電池規則に系統用蓄電池はどう向き合うか――電池の一生涯を規定するバッテリー規則を読み解くウェビナーを開催 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbW1BcnQ2cE1KUDlxOEY3R2VQNnJDM2JIZkNSTzdyV0dvUlNSaFlBenFNV3ZnMzVRXzBSUXNocVprbUlmU0tkWDJ1VzNxSGlkMWhaWEs1OVhZSGZzckc0YkpqaUtCYzE0WVE?oc=5",
+        "published": "Sun, 13 Dec 2026 09:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbW1BcnQ2cE1KUDlxOEY3R2VQNnJDM2JIZkNSTzdyV0dvUlNSaFlBenFNV3ZnMzVRXzBSUXNocVprbUlmU0tkWDJ1VzNxSGlkMWhaWEs1OVhZSGZzckc0YkpqaUtCYzE0WVE?oc=5\" target=\"_blank\">欧州電池規則に系統用蓄電池はどう向き合うか――電池の一生涯を規定するバッテリー規則を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "制度・規制",
+        "reason": "欧州の重要規制に対する対応は市場の重要事項。",
         "score": 75,
         "is_highly_important": true
       },
       {
-        "id": 620158,
-        "title": "日本蓄電池、長崎県大村市の蓄電所に系統用蓄電池を設置 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03cXJSZnV5V1lCVThmMXBHSU00ZzNPVk1ab2lQcS1aUE80VGpRQTlDZk1kVVFvaUh4ZzN3VV9RQ1pERDAtaWtB?oc=5",
-        "published": "Sun, 13 Dec 2026 01:00:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE03cXJSZnV5V1lCVThmMXBHSU00ZzNPVk1ab2lQcS1aUE80VGpRQTlDZk1kVVFvaUh4ZzN3VV9RQ1pERDAtaWtB?oc=5\" target=\"_blank\">日本蓄電池、長崎県大村市の蓄電所に系統用蓄電池を設置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "id": 570608,
+        "title": "充電を我慢すれば早く繋がる新しい接続ルール――系統用蓄電池の早期連系追加対策を読み解くウェビナーを開催 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wYUFLUEZua3F2NWNhYW9iNmxqazc5WVhnZ1kwajdpQXA0SjBwdVhwSm5FUXBETks3NG9nb0w5Y3NYUnJnTXBlMzVYLUN5WGJIaDJqUk5aRWhpbWxGbTIzNmVqa1M4X3p1QWc?oc=5",
+        "published": "Mon, 14 Dec 2026 09:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5wYUFLUEZua3F2NWNhYW9iNmxqazc5WVhnZ1kwajdpQXA0SjBwdVhwSm5FUXBETks3NG9nb0w5Y3NYUnJnTXBlMzVYLUN5WGJIaDJqUk5aRWhpbWxGbTIzNmVqa1M4X3p1QWc?oc=5\" target=\"_blank\">充電を我慢すれば早く繋がる新しい接続ルール――系統用蓄電池の早期連系追加対策を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Business",
-        "reason": "系統用蓄電池の設置プロジェクト発表。",
+        "primary_category": "制度・規制",
+        "reason": "接続ルール変更は業界にとって極めて重要。",
         "score": 80,
         "is_highly_important": true
       }
@@ -36,11 +80,11 @@
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "自治体と連携し系統用蓄電池の防災機能を担保することで、地域社会への浸透と開発合意形成を加速",
-        "2028年までに70箇所の蓄電所稼働を目指し、需給調整市場だけでなく容量市場を見据えた広域展開を推進",
-        "施工パートナーの活用と用地選定から運用までの一貫体制により、高頻度かつ効率的な拠点構築を実現"
+        "系統用蓄電池の接続ボトルネックを解消する「充電制限付き早期連系」の国内運用実態",
+        "EUバッテリー規則によるサプライチェーン全体のカーボンフットプリントとリサイクル材使用の義務化",
+        "「バッテリーパスポート」導入に伴う、製造から廃棄までのトレーサビリティ管理の重要性"
       ],
-      "insight": "同社の戦略は、単なる卸電力市場でのアービトラージ（裁定取引）に留まらず、地方自治体との災害協定を通じた「地域インフラとしての社会的正当性」の確保にあります。この合意形成コストの低減手法は、用地選定が難航しがちな系統用蓄電池事業において極めて有効な先行者利益戦略であり、開発スピードの差別化要因となるでしょう。"
+      "insight": "系統用蓄電池ビジネスは、国内の「順潮流側の連系容量制約」という物理的ハードルと、EU発の「グローバルな環境・人権規制」という制度的ハードルの二面作戦を迫られています。特に2027年以降、電池のトレーサビリティが市場アクセスの要件となるため、単なる投資回収モデルから、ライフサイクル全体のデータ管理を組み込んだサプライチェーン設計への転換が、収益性と継続性の分水嶺となるでしょう。"
     }
   }
 ]
