@@ -1,0 +1,224 @@
+[
+  {
+    "topic_name": "系統用蓄電池の需給調整市場における「待機」費用と稼働状況の可視化",
+    "article_ids": [
+      159243,
+      271003,
+      880293
+    ],
+    "articles": [
+      {
+        "id": 159243,
+        "title": "蓄電所（系統用蓄電池）や発電所の「待機」を送配電会社が買った費用は、2026年4～8月に約914億円で、前の年の同じ時期の約697億円から約3割増えていました - 産経ニュース",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83QlFZdzVkam1hUDc2UHJFVnJ6TllONUV0X25PUEx4eHpWWkgyazFCajZFU2Fyd2xhUW5WbW8xX2doTnhfYlRhVVN4YklBR3VET1pNNHhaLW8zMWpvNXo5bnJ4YUNMMTRtN0sxNkxobEFDTzM2bmp5anNGQQ?oc=5",
+        "published": "Tue, 15 Dec 2026 05:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE83QlFZdzVkam1hUDc2UHJFVnJ6TllONUV0X25PUEx4eHpWWkgyazFCajZFU2Fyd2xhUW5WbW8xX2doTnhfYlRhVVN4YklBR3VET1pNNHhaLW8zMWpvNXo5bnJ4YUNMMTRtN0sxNkxobEFDTzM2bmp5anNGQQ?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）や発電所の「待機」を送配電会社が買った費用は、2026年4～8月に約914億円で、前の年の同じ時期の約697億円から約3割増えていました</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">産経ニュース</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "送配電の待機費用増大は電力制度・市場の重要指標",
+        "score": 90,
+        "is_highly_important": true
+      },
+      {
+        "id": 271003,
+        "title": "蓄電所の蓄電池向け「待機」枠が埋まっていた時間、東京81%・関西0%｜Japan BESS: Tokyo full 81% of time, Kansai 0% - 時事ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwcEJVR01SQm51bFZJWXlQZm1YWnFXSl9DUHMwdmhrbTVTWi12clVBMDg5bVI1VVViRjVlOHlibzdsRzdpRjFjSER3TlNLVFl2aWhZUktTVXhaOGl3aHRMNHJ6TTBGWTYtd1lz?oc=5",
+        "published": "Mon, 14 Dec 2026 17:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFAwcEJVR01SQm51bFZJWXlQZm1YWnFXSl9DUHMwdmhrbTVTWi12clVBMDg5bVI1VVViRjVlOHlibzdsRzdpRjFjSER3TlNLVFl2aWhZUktTVXhaOGl3aHRMNHJ6TTBGWTYtd1lz?oc=5\" target=\"_blank\">蓄電所の蓄電池向け「待機」枠が埋まっていた時間、東京81%・関西0%｜Japan BESS: Tokyo full 81% of time, Kansai 0%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "地域別接続枠の需給状況を示す貴重な統計データ",
+        "score": 85,
+        "is_highly_important": true
+      },
+      {
+        "id": 880293,
+        "title": "待機費用約914億円、監視案を公表資料から整理 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WNkIwM2hiVVdaT1pjX09MNGJ3Y21BVmlrNF9EVUdSbk55dHVRcTZGVzZWdUN0a2JyTGF4Qkd2TTAxaVh0SWZV?oc=5",
+        "published": "Tue, 15 Dec 2026 05:00:01 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WNkIwM2hiVVdaT1pjX09MNGJ3Y21BVmlrNF9EVUdSbk55dHVRcTZGVzZWdUN0a2JyTGF4Qkd2TTAxaVh0SWZV?oc=5\" target=\"_blank\">待機費用約914億円、監視案を公表資料から整理</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "待機費用の分析は重要",
+        "score": 70,
+        "is_highly_important": false
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "需給調整市場のΔkW調達費用が前年同期比約3割増の約914億円に急拡大、市場の調達効率化と応札価格の相関が焦点化",
+        "蓄電池向け枠（一次調整力オフライン）のエリア間需給ギャップが顕著（東京81%・中部96%対し関西・中国0%）で、地域間の投資偏重リスクが浮上",
+        "当局による監視体制が強化され、第1四半期での年間固定費回収など不適切な応札行動に対するガイドライン改定と監視対象の拡大が進行"
+      ],
+      "insight": "系統用蓄電池の収益源が「待機料（ΔkW）」へ過度に依存し、短期間での投資回収が常態化しつつある。これは市場の成熟というより、特定のエリアにおける供給力不足の反映だ。今後、エリア間格差の是正と、市場独占的行動に対する監視強化が進むことで、事業者はインバランス収益や高度なエネルギーマネジメントによる収益多様化が求められる正念場を迎える。"
+    }
+  },
+  {
+    "topic_name": "太陽光発電所のFIP制度転換と蓄電池導入の推進",
+    "article_ids": [
+      427129,
+      242083
+    ],
+    "articles": [
+      {
+        "id": 427129,
+        "title": "九電グループ、FIP転換・市場運用・蓄電池活用を一体支援 - ニュース - メガソーラービジネス plus - 日経BP",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ed3k3ZDlsLUZnMHY2RDFib0RXR3kwWEFTSEZOOXBSS0RIa1hiMVN2LTdnQXV4aFE5dHB0b3lhajZTN0lPcUV6MEt3ak1pcXhIdl9GUXVRMFc5Rmh5dk1vcHozM1JYTllqbnhqOTVaTUZHdW9P?oc=5",
+        "published": "Mon, 14 Dec 2026 23:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ed3k3ZDlsLUZnMHY2RDFib0RXR3kwWEFTSEZOOXBSS0RIa1hiMVN2LTdnQXV4aFE5dHB0b3lhajZTN0lPcUV6MEt3ak1pcXhIdl9GUXVRMFc5Rmh5dk1vcHozM1JYTllqbnhqOTVaTUZHdW9P?oc=5\" target=\"_blank\">九電グループ、FIP転換・市場運用・蓄電池活用を一体支援 - ニュース - メガソーラービジネス plus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BP</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "九電グループによるFIP・蓄電池支援は重要動向",
+        "score": 85,
+        "is_highly_important": true
+      },
+      {
+        "id": 242083,
+        "title": "東急建設、臼杵市のメガソーラーを「FIP転＋蓄電池」に - ニュース - メガソーラービジネス plus - 日経BP",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51MTk3cWZSM1FhYTUtUEd5VUVXcVp6QXBqd0QzaGJkblNYdml3MWsxQk9EUnFGdXhrNG9MRkYxcTNGay1uT0xxNDlBR2Z1NVRCSURCcEliQWxYYVNsdnVRMDlLSlg5aEZoS0Z5bFQzbFFzQ3pw?oc=5",
+        "published": "Tue, 15 Dec 2026 01:22:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE51MTk3cWZSM1FhYTUtUEd5VUVXcVp6QXBqd0QzaGJkblNYdml3MWsxQk9EUnFGdXhrNG9MRkYxcTNGay1uT0xxNDlBR2Z1NVRCSURCcEliQWxYYVNsdnVRMDlLSlg5aEZoS0Z5bFQzbFFzQ3pw?oc=5\" target=\"_blank\">東急建設、臼杵市のメガソーラーを「FIP転＋蓄電池」に - ニュース - メガソーラービジネス plus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BP</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Project",
+        "reason": "既存メガソーラーの蓄電池付設事例",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "九州エリアにおける再エネ出力制御率の急増（2035年度21%予測）が、FITからFIPへの移行と蓄電池導入を強制する最大の動機となっている。",
+        "九電グループの「Enebee FIP」は、発電・需給管理・ハード（蓄電池）を一括提供し、自社運用の知見をサービス化することでアグリゲーション事業を強化している。",
+        "東急建設のような事業者が蓄電池併設へ舵を切ったことは、FIP制度下での「再エネ有効活用」が資産防衛から収益最大化へ戦略転換したことを意味する。"
+      ],
+      "insight": "九州エリアで先行する出力制御リスクは、もはや「防衛」の対象ではなく、EMS技術と蓄電池を組み合わせた「市場取引（需給調整・スポット）」による収益化の機会へと変貌しています。今後は、単なるパネル設置能力よりも、アグリゲーションによる時間帯別価値の最大化技術と、最適制御を行うEMSの精度が、発電資産のLCOE（均等化発電原価）を実質的に決定づける先行指標となるでしょう。"
+    }
+  },
+  {
+    "topic_name": "系統用蓄電池の案件規模別内訳",
+    "article_ids": [
+      66850
+    ],
+    "articles": [
+      {
+        "id": 66850,
+        "title": "大型の蓄電所の稼働や着工の発表が続く中、蓄電所（系統用蓄電池）の売り案件は2～10MW未満が141件で最も多く、30MW以上は30件でした｜Infoseekニュース - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SckJIU1FiZDZBYmNlYjVQUm5TcEJlLTl1d05CS1hVTDZxMjAwVFVodXpjd1FJWF90U0ZaVGJ5OWxLTWotaTI0LVMydU5aTWV5QW1tdm1QaDNaa1ZFUUM5MGJneEQtMlFCQTNyeWNIWkFkZw?oc=5",
+        "published": "Mon, 14 Dec 2026 14:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9SckJIU1FiZDZBYmNlYjVQUm5TcEJlLTl1d05CS1hVTDZxMjAwVFVodXpjd1FJWF90U0ZaVGJ5OWxLTWotaTI0LVMydU5aTWV5QW1tdm1QaDNaa1ZFUUM5MGJneEQtMlFCQTNyeWNIWkFkZw?oc=5\" target=\"_blank\">大型の蓄電所の稼働や着工の発表が続く中、蓄電所（系統用蓄電池）の売り案件は2～10MW未満が141件で最も多く、30MW以上は30件でした｜Infoseekニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "蓄電所市場の案件サイズ分布を示す有用なデータ",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "売り案件の6割以上が2～10MW未満の小規模な高圧案件であり、市場の裾野が広がっている",
+        "30MW以上の大規模案件は13%に留まるものの、その大半（29件）が権利譲渡型であり、開発主導の市場環境を反映している",
+        "九州エリアに30MW以上の案件が集中しており、再エネ出力制御の影響を緩和する系統用蓄電池の需要が特異的に高い"
+      ],
+      "insight": "市場は二極化の様相を呈しています。高圧帯（2MW）は再エネ特措法等の投資案件として安定した流動性を示していますが、特高帯はグリッド接続や需給調整市場を見据えた資本集約型の開発競争が激化しています。特に権利譲渡が主流の現状は、開発リスクをヘッジしたい事業者と、インフラ権益を早期確保したい金融・電力側の需要がマッチしていることを示唆しています。"
+    }
+  },
+  {
+    "topic_name": "エネバンク蓄電池2000件突破",
+    "article_ids": [
+      203702
+    ],
+    "articles": [
+      {
+        "id": 203702,
+        "title": "エネルギーバンク株式会社、系統用低圧蓄電池の開発組成が2,000件完了 - 写真・画像(1/1) - 西日本新聞me",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pMWZKR25DQWxQWjJHdGxjdnY1aF9FVE81c0RvYXFXYUY1RTUtRi1wQnlxaXlWYUx2UmhCaGk5V3FKWnFDeFhGWUhVb29FMGJNdnlYY0hNVQ?oc=5",
+        "published": "Tue, 15 Dec 2026 01:47:10 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pMWZKR25DQWxQWjJHdGxjdnY1aF9FVE81c0RvYXFXYUY1RTUtRi1wQnlxaXlWYUx2UmhCaGk5V3FKWnFDeFhGWUhVb29FMGJNdnlYY0hNVQ?oc=5\" target=\"_blank\">エネルギーバンク株式会社、系統用低圧蓄電池の開発組成が2,000件完了 - 写真・画像(1/1)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">西日本新聞me</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Project",
+        "reason": "2,000件という具体的数値は一次情報として価値あり",
+        "score": 80,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "系統用低圧蓄電池の開発組成が累計2,000件を突破",
+        "低圧連系を活用した分散型電源の市場浸透が加速",
+        "エネルギーバンクによる小規模蓄電インフラの標準化"
+      ],
+      "insight": "FIT/FIP終盤における市場の焦点は、大規模から『小規模分散』へ完全にシフトした。2,000件という組成数は、単なる設置数を超え、低圧系統におけるVPP基盤としての面的な普及を意味する。今後は、個々の蓄電池を束ねる制御技術の最適化と、卸電力市場でのアグリゲーション価値をどこまで高められるかが、投資回収の成否を握る重要な鍵となる。"
+    }
+  },
+  {
+    "topic_name": "世界的な蓄電池セル出荷量と産業構造の変化",
+    "article_ids": [
+      10063
+    ],
+    "articles": [
+      {
+        "id": 10063,
+        "title": "蓄電池が1テラワット時を突破：セルとシステムの大手が互いの領域に進出、2027年の利益再配分に不透明感 - BigGo ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcG1hank0Y2ZldnR6WS1nWnYxMzJzQ0dzZG9YaWt5SkdYSjFQbkJfbnVLSUtNekltZmswZDhLU1ZqcXdPN05DMkRhRmpYVXdyVVM5WkxUZ0VFeDNRNTZfOExsQTd5Xzc2ZzVHZF85UDF4Mnhs?oc=5",
+        "published": "Mon, 14 Dec 2026 16:55:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcG1hank0Y2ZldnR6WS1nWnYxMzJzQ0dzZG9YaWt5SkdYSjFQbkJfbnVLSUtNekltZmswZDhLU1ZqcXdPN05DMkRhRmpYVXdyVVM5WkxUZ0VFeDNRNTZfOExsQTd5Xzc2ZzVHZF85UDF4Mnhs?oc=5\" target=\"_blank\">蓄電池が1テラワット時を突破：セルとシステムの大手が互いの領域に進出、2027年の利益再配分に不透明感</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "グローバル市場規模の拡大と不透明感の指摘",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "1TWh突破の量産フェーズに突入するも、競争激化で収益性は向上せず",
+        "セル・システム間の垂直統合が進み、境界領域での共食い状態が発生",
+        "大型セル競争がコモディティ化を加速させ、技術的優位性の維持が困難に"
+      ],
+      "insight": "1TWhという節目は、市場が「成長期」から「利益収穫期」へ転換するはずの合図でしたが、現実には垂直統合による共食いと、セル大型化という泥沼のコスト競争に陥っています。特に系統接続や長期運営という参入障壁への対応力が問われる次フェーズでは、製品単体ではなく、ファイナンスとコンプライアンスを含めた『システムとしての統合能力』を持つ企業だけが勝ち残る淘汰が始まります。"
+    }
+  },
+  {
+    "topic_name": "ホンダ埼玉製作所におけるカーボンニュートラル化達成",
+    "article_ids": [
+      117155
+    ],
+    "articles": [
+      {
+        "id": 117155,
+        "title": "『ホンダ埼玉製作所完成車工場』で初のカーボンニュートラル化達成 年間約2600トンになるガス由来のCO2排出をゼロに 地域の避難所としても機能 - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEdpdVdfeDQ2YW9weTU1Zm9WSFhTcE5wZUNCYkc4WUI1eW0zS0ZFT1JoczFvN2E1Z18wSXZualFDeDZxUnQzTjN0ZjA5VnpNcVA0R3lBbXVsX0U0SnJHMmxoMDYxakpFREYwc0o5bFQtcHNvWk9GTV9FYU9TRVJ4eFNlZGtEdmdHWDJkVjh3?oc=5",
+        "published": "Tue, 15 Dec 2026 02:25:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEdpdVdfeDQ2YW9weTU1Zm9WSFhTcE5wZUNCYkc4WUI1eW0zS0ZFT1JoczFvN2E1Z18wSXZualFDeDZxUnQzTjN0ZjA5VnpNcVA0R3lBbXVsX0U0SnJHMmxoMDYxakpFREYwc0o5bFQtcHNvWk9GTV9FYU9TRVJ4eFNlZGtEdmdHWDJkVjh3?oc=5\" target=\"_blank\">『ホンダ埼玉製作所完成車工場』で初のカーボンニュートラル化達成 年間約2600トンになるガス由来のCO2排出をゼロに 地域の避難所としても機能</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Project",
+        "reason": "工場での再エネ・蓄電池活用モデル",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "ホンダ埼玉製作所における完成車工場のCO2排出実質ゼロ化達成",
+        "ガス由来のCO2年間約2600トン削減を実現",
+        "災害時の避難所機能を付帯させた地域共生型の環境拠点モデル"
+      ],
+      "insight": "製造プロセスでの脱炭素は、単なるクリーンエネルギー調達に留まらず、インフラ融合による地域レジリエンス向上がセットの時代へ。特にガス由来排出の撲滅は、熱エネルギー転換という難所に切り込んだ証左。ホンダが掲げる環境経営において、生産拠点が『地域の防災ハブ』に変貌を遂げた意義は極めて大きい。"
+    }
+  }
+]
