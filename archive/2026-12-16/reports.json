@@ -1,0 +1,46 @@
+[
+  {
+    "topic_name": "系統用蓄電池の待機価格と電気価格の地域相関",
+    "article_ids": [
+      947716,
+      875382
+    ],
+    "articles": [
+      {
+        "id": 947716,
+        "title": "系統用蓄電池の待機価格、東北は電気価格と逆に動く傾向 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oSmhIZ2ZpM2swUmctVEc1VDFCMjNxTDBVSjhySk5mekQ4bk9jQUVRdTlORG1KMkRwWHc1RHRFdFYya05tLXl3?oc=5",
+        "published": "Wed, 16 Dec 2026 01:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oSmhIZ2ZpM2swUmctVEc1VDFCMjNxTDBVSjhySk5mekQ4bk9jQUVRdTlORG1KMkRwWHc1RHRFdFYya05tLXl3?oc=5\" target=\"_blank\">系統用蓄電池の待機価格、東北は電気価格と逆に動く傾向</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "地域別待機価格の分析、市場設計の示唆を含み重要。",
+        "score": 75,
+        "is_highly_important": true
+      },
+      {
+        "id": 875382,
+        "title": "電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QRXVDdThqMU1iYVpwS1RUWnlUUnFXYkdwRmtpTkV3WVZFOHRjU0p4TWlQNXBfalF0TjFXVW40S0FTeURSQkdHeUtBaUYtSklPc3R2Wk52Z2t3cGh2MmJobG1BTDVQRklpRVE?oc=5",
+        "published": "Wed, 16 Dec 2026 01:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9QRXVDdThqMU1iYVpwS1RUWnlUUnFXYkdwRmtpTkV3WVZFOHRjU0p4TWlQNXBfalF0TjFXVW40S0FTeURSQkdHeUtBaUYtSklPc3R2Wk52Z2t3cGh2MmJobG1BTDVQRklpRVE?oc=5\" target=\"_blank\">電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "「待機価格」に関する比較分析。市場の効率性を示唆。",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "需給調整市場の待機価格と卸電力価格の相関には管区間で顕著な地域差が存在する",
+        "中国・東京・北陸では両価格が正の相関を示す一方、東北では負の相関が観測された",
+        "東北における逆相関の背景には、発電所の稼働コスト回収という地域特有の需給・電源構成要因が関与している可能性が高い"
+      ],
+      "insight": "本データは蓄電池の収益最大化戦略が「管区依存型」であることを示唆する。東京等の正の相関エリアでは『電気が安い＝稼働利益が薄い＝待機入札を下げてでも落札を狙う』動機が働く。対して東北の負の相関は、再エネ過多や旧式火力等の『特定電源の限界費用を待機料で補填せざるを得ない』需給構造の歪みを反映しており、蓄電池の裁定機会が他地域と異なるロジックで形成されていることを示している。"
+    }
+  }
+]
