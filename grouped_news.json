@@ -1,0 +1,40 @@
+[
+  {
+    "topic_name": "JALCOホールディングスによる大田原特別高圧蓄電所事業への出資参画",
+    "article_ids": [
+      548543,
+      383472,
+      621642,
+      30969
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "DMM主催の低圧系統用蓄電池ビジネスセミナー",
+    "article_ids": [
+      949324
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "ジャパンブランディングによる北海道電力ネットワークの系統側蓄電池ウェビナー",
+    "article_ids": [
+      435901
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "操電による和歌山県海南市の系統用蓄電所の運転開始",
+    "article_ids": [
+      915432
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "日本の全固体電池市場およびサプライチェーンの動向",
+    "article_ids": [
+      336891
+    ],
+    "is_grouped": false
+  }
+]
