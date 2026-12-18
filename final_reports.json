@@ -1,152 +1,122 @@
 [
   {
-    "topic_name": "JALCOホールディングスによる大田原特別高圧蓄電所事業への出資参画",
+    "topic_name": "系統用蓄電池の需給調整市場における「待機」価格・枠使用率の分析",
     "article_ids": [
-      548543,
-      383472,
-      621642,
-      30969
+      477882,
+      493862,
+      475426
     ],
     "articles": [
       {
-        "id": 548543,
-        "title": "ＪＡＬＣＯ、14億1000万円の蓄電池事業の持分取得を決済 大田原の50MW蓄電所を巡り合意書締結 - Tokyo Brief",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVV9rblVkZmd5M1czdFEwS0ZaVGgtU2RGYXZEcjlsd1ZoOERoa3lQc2dXSjRUa2o1LUlsWWpHZ3pCWnI2QzRxd05Ga3RxakxrUnhTN0RXRXV4WU5odVFMMGh0WWpHVDVlcGVuWHB2OUVCRXloOFFIOVBtM1V2aGxkT3BWOA?oc=5",
-        "published": "Wed, 16 Dec 2026 10:53:20 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOVV9rblVkZmd5M1czdFEwS0ZaVGgtU2RGYXZEcjlsd1ZoOERoa3lQc2dXSjRUa2o1LUlsWWpHZ3pCWnI2QzRxd05Ga3RxakxrUnhTN0RXRXV4WU5odVFMMGh0WWpHVDVlcGVuWHB2OUVCRXloOFFIOVBtM1V2aGxkT3BWOA?oc=5\" target=\"_blank\">ＪＡＬＣＯ、14億1000万円の蓄電池事業の持分取得を決済 大田原の50MW蓄電所を巡り合意書締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tokyo Brief</font>",
+        "id": 477882,
+        "title": "電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ReDhSR3lUZndnZ2tyejZYZ0NYRElEQVM2dkpvTUItLWpLQW9UV051enVOLU1fSGZQdmNEMVlfM3RDMW53NjAtb0Zmek43RWF4VGo1aHhXM2xQaVNJREpWTFVQNndCMnpHSk1NMWp1a3Rfdw?oc=5",
+        "published": "Wed, 16 Dec 2026 19:10:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9ReDhSR3lUZndnZ2tyejZYZ0NYRElEQVM2dkpvTUItLWpLQW9UV051enVOLU1fSGZQdmNEMVlfM3RDMW53NjAtb0Zmek43RWF4VGo1aHhXM2xQaVNJREpWTFVQNndCMnpHSk1NMWp1a3Rfdw?oc=5\" target=\"_blank\">電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Large Project",
-        "reason": "50MW規模の蓄電事業参画で重要度が高い。",
-        "score": 85,
+        "primary_category": "市場・制度",
+        "reason": "系統用蓄電池の収益環境に関する深い市場分析。",
+        "score": 80,
         "is_highly_important": true
       },
       {
-        "id": 383472,
-        "title": "ＪＡＬＣＯホールディングス[6625]：系統用蓄電池事業に係る匿名組合出資持分の追加取得及び大田原特別高圧蓄電所事業への出資参画に関する合意書締結のお知らせ 2026年12月16日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMl9IRXBoSVlkX2MySGhxYXRBd0dRUXVGQjhkSk1KQ2phUmp6TEZyalBrcnRYN241bzRkbjNjWUZSRF9wSlMzM0xqSm9panVMamphRkx4UE55aVFHczR1dk9XM3ktTGFoUnc?oc=5",
-        "published": "Wed, 16 Dec 2026 02:30:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMl9IRXBoSVlkX2MySGhxYXRBd0dRUXVGQjhkSk1KQ2phUmp6TEZyalBrcnRYN241bzRkbjNjWUZSRF9wSlMzM0xqSm9panVMamphRkx4UE55aVFHczR1dk9XM3ktTGFoUnc?oc=5\" target=\"_blank\">ＪＡＬＣＯホールディングス[6625]：系統用蓄電池事業に係る匿名組合出資持分の追加取得及び大田原特別高圧蓄電所事業への出資参画に関する合意書締結のお知らせ 2026年12月16日(適時開示) ：日経会社情報DIGITAL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+        "id": 493862,
+        "title": "蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYmNlbERSeWlJMXdVRW1MZ1F2TEZKSFRuUk5ocHIwRGxnWGFONFlBcDBmSDUzakQ0Q3dIOElId1gyVVRmZEg2ZnNOdGxfMWNvMmNvNkFKNjNhdUpWNGIzQ2YzZWxqbHhNMGc?oc=5",
+        "published": "Thu, 17 Dec 2026 01:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYmNlbERSeWlJMXdVRW1MZ1F2TEZKSFRuUk5ocHIwRGxnWGFONFlBcDBmSDUzakQ0Q3dIOElId1gyVVRmZEg2ZnNOdGxfMWNvMmNvNkFKNjNhdUpWNGIzQ2YzZWxqbHhNMGc?oc=5\" target=\"_blank\">蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Corporate Finance",
-        "reason": "上場企業の適時開示情報であり信頼性が高い。",
-        "score": 90,
-        "is_highly_important": true
-      },
-      {
-        "id": 621642,
-        "title": "JALCOホールディングス、栃木県大田原市の特別高圧蓄電所事業への出資でTAOKE ENERGYと合意 - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDR04xNElfSV9NUWNEWXZrQk52ZnVvUExaRkI1YldUeE1CU0lnbzdESGZiaUdnVGZsM0E1NlV1MnhadDgzcjNYQVNISmxSWUJlRnN3eURRUy1SYldpSllMNmc2LWdUU0c1Y1ZqNXBFVGRMQQ?oc=5",
-        "published": "Wed, 16 Dec 2026 15:40:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBDR04xNElfSV9NUWNEWXZrQk52ZnVvUExaRkI1YldUeE1CU0lnbzdESGZiaUdnVGZsM0E1NlV1MnhadDgzcjNYQVNISmxSWUJlRnN3eURRUy1SYldpSllMNmc2LWdUU0c1Y1ZqNXBFVGRMQQ?oc=5\" target=\"_blank\">JALCOホールディングス、栃木県大田原市の特別高圧蓄電所事業への出資でTAOKE ENERGYと合意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Corporate Finance",
-        "reason": "蓄電事業への出資合意。",
+        "primary_category": "市場・制度",
+        "reason": "需給調整市場の価格データ。市場参加者には重要な指標。",
         "score": 75,
         "is_highly_important": true
       },
       {
-        "id": 30969,
-        "title": "JALCO、栃木県大田原市の特別高圧蓄電所に出資合意 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XR240UFlJUmN0SW5hY3U3MXM5Q1RtaWpRd2VzZGhJUE9SckZlcW9GcWpJdE5MMzVhc2hLckVqSENtSHhWYmlz?oc=5",
-        "published": "Wed, 16 Dec 2026 03:20:21 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XR240UFlJUmN0SW5hY3U3MXM5Q1RtaWpRd2VzZGhJUE9SckZlcW9GcWpJdE5MMzVhc2hLckVqSENtSHhWYmlz?oc=5\" target=\"_blank\">JALCO、栃木県大田原市の特別高圧蓄電所に出資合意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "id": 475426,
+        "title": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5",
+        "published": "Thu, 17 Dec 2026 02:27:34 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5\" target=\"_blank\">蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Corporate Finance",
-        "reason": "蓄電事業出資のニュース。",
-        "score": 70,
+        "primary_category": "市場・制度",
+        "reason": "系統容量の逼迫状況を示す重要統計。",
+        "score": 80,
         "is_highly_important": true
       }
     ],
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "JALCOがTAOKE ENERGYと共同で、50MW/211.66MWh規模の大田原特別高圧蓄電所事業への参画を決定",
-        "高圧蓄電所25カ所相当を1拠点で集約することで、スケールメリットによるCAPEX・OPEXの徹底的な低減を図る戦略",
-        "既存の匿名組合持分（PP6/7号）を買い増しつつ、特別高圧案件へピボットすることでポートフォリオの大型化と収益構造の長期化を推進"
+        "需給調整市場における蓄電池専用枠の需給ギャップが拡大し、東京・中部では激しい価格競争が発生",
+        "管区ごとの需給環境の差が価格形成に直結しており、東京（低価格・供給過多）と関西（高価格・供給不足）で二極化",
+        "電気卸市場価格と調整力価格の相関性に地域差（東北での逆相関など）が見られ、各エリアの電源構成と市場参加者の行動特性が浮き彫りに"
       ],
-      "insight": "高圧（分散型）から特高（集中型）への戦略転換は、系統混雑と接続コストが増大する中で極めて合理的な一手。単なる容量の積み増しではなく、共通インフラの共有によるkW単価の抑制を狙っており、TAOKEとの協業を軸とした「設備仕様の標準化」こそが、競争激化する調整力市場で生き残るための強力な防壁（エコノミック・モート）となる。"
+      "insight": "蓄電池の調整力市場への参入が加速し、東京・中部では「早い者勝ち」の過当競争による価格破壊が起きている。一方で関西や中国など「枠が埋まらない」エリアとの価格差は大きく、今後は価格裁定を狙う蓄電池事業者にとって、エリア選定が投資回収を左右する最重要KPIとなる。調整力確保と卸市場取引の最適化という複合戦略の難易度が急上昇している。"
     }
   },
   {
-    "topic_name": "DMM主催の低圧系統用蓄電池ビジネスセミナー",
+    "topic_name": "系統用蓄電池の運用と接続ルールの解説",
     "article_ids": [
-      949324
+      778871,
+      421332
     ],
     "articles": [
       {
-        "id": 949324,
-        "title": "DMMの蓄電池セミナーから見えた、低圧系統用蓄電池の勝ち筋とは？ - ソーラージャーナル",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUM2N6bUJzYVVtQmx3VWh1RVFCUzI0NEJlTDN4c0JGU0VobUN2ZFJfdGFNX0NSdW9HdVE1cnIwZHNudmZ1WXdEa1ZOXzY?oc=5",
-        "published": "Wed, 16 Dec 2026 03:13:38 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUM2N6bUJzYVVtQmx3VWh1RVFCUzI0NEJlTDN4c0JGU0VobUN2ZFJfdGFNX0NSdW9HdVE1cnIwZHNudmZ1WXdEa1ZOXzY?oc=5\" target=\"_blank\">DMMの蓄電池セミナーから見えた、低圧系統用蓄電池の勝ち筋とは？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ソーラージャーナル</font>",
+        "id": 778871,
+        "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催 - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82dVN2TU56ZVNGQTZBbnh0M0RrRGVhenN0bk9yRms1ZXZzY1haSDkzemI2SklBOGN5NkNKMVNfRDJaWk5INGVOSWFwRzI1QXR0TFEtaWt2Uy10aE13dkk4Q1hQdUFDT0J2dmdKWGU5OXZpQQ?oc=5",
+        "published": "Thu, 17 Dec 2026 09:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE82dVN2TU56ZVNGQTZBbnh0M0RrRGVhenN0bk9yRms1ZXZzY1haSDkzemI2SklBOGN5NkNKMVNfRDJaWk5INGVOSWFwRzI1QXR0TFEtaWt2Uy10aE13dkk4Q1hQdUFDT0J2dmdKWGU5OXZpQQ?oc=5\" target=\"_blank\">系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Analysis",
-        "reason": "系統用蓄電池のトレンド分析であり専門性が高い。",
-        "score": 75,
+        "primary_category": "市場・制度",
+        "reason": "系統接続ルールの議論に関する専門的ウェビナー。極めて重要。",
+        "score": 90,
+        "is_highly_important": true
+      },
+      {
+        "id": 421332,
+        "title": "自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催 - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0WTFPUFpIaUI1ZWpicl9lUE5nVVQzYnh3R3hESV9zUEJRdFNaQ2c2Zmd1TTEwWldwV1dzU2hlZGo4YTVRZURhZDd3eHI4UFo2U0IyTQ?oc=5",
+        "published": "Wed, 16 Dec 2026 20:21:19 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0WTFPUFpIaUI1ZWpicl9lUE5nVVQzYnh3R3hESV9zUEJRdFNaQ2c2Zmd1TTEwWldwV1dzU2hlZGo4YTVRZURhZDd3eHI4UFo2U0IyTQ?oc=5\" target=\"_blank\">自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "市場・制度",
+        "reason": "系統側蓄電池の最新議論に関する専門的解説。",
+        "score": 80,
         "is_highly_important": true
       }
     ],
-    "is_grouped": false,
+    "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "系統用蓄電池の小規模化（約6坪）によるリードタイム短縮と先行者優位の確保",
-        "需給調整・容量・JEPX市場をAIで最適化するマルチ市場運用モデルの確立",
-        "アグリゲーションと投資促進税制の活用による中小オーナーの参入障壁低減"
+        "系統用蓄電池の恒久接続ルールとして『計画値制御』と『リアルタイム制御』の二択が焦点化",
+        "リアルタイム制御の全国展開には約800〜900億円規模のインフラ投資が必要となり、費用対効果が論点",
+        "先行する暫定措置から恒久制度への移行過程で生じるインバランスリスクやシステム開発負担が参入障壁"
       ],
-      "insight": "高圧連系の遅延と競争激化を背景に、低圧系統用蓄電池が「遊休地の収益化」から「VPPの中核」へと転換している。特にアグリゲーターによるAI制御と税制優遇の組み合わせは、個人・中小投資家の参入を促し、分散型電源の量的な積み上げを加速させる。今後は、単なる機器設置から、運用スキームの質とアグリゲーターの市場予測精度が収益格差を決定づけるフェーズに突入した。"
+      "insight": "系統用蓄電池のビジネスモデルは、これまでの「制度の隙間」を狙うフェーズから、制御コストの内部化を伴う「最適運用」のフェーズへ移行する。計画値制御による予測誤差リスクと、リアルタイム制御による設備投資負担という二律背反に対し、事業者側はAI需給予測等の高度化で対抗せざるを得ない。このルール決定は、日本市場における収益の安定性を左右する分水嶺となる。"
     }
   },
   {
-    "topic_name": "北電NWの系統用蓄電池解説",
+    "topic_name": "Shizen Connectによる系統用蓄電池のアグリゲーション基盤採用",
     "article_ids": [
-      435901
+      977165
     ],
     "articles": [
       {
-        "id": 435901,
-        "title": "自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催 - PR TIMES",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RRldSZWpkLW1WQ21lcGdEUjhxeGRLVmZrdkNJSENXVjQ1eHEtT0k1c3BaMnIyVjVvSWRLa3hhbnk5TlZ2TnI2eWUwcGc0dEhEWFdiSXB0NERkellDZUdiUG5jMlFEeWxqMkE?oc=5",
-        "published": "Wed, 16 Dec 2026 09:00:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9RRldSZWpkLW1WQ21lcGdEUjhxeGRLVmZrdkNJSENXVjQ1eHEtT0k1c3BaMnIyVjVvSWRLa3hhbnk5TlZ2TnI2eWUwcGc0dEhEWFdiSXB0NERkellDZUdiUG5jMlFEeWxqMkE?oc=5\" target=\"_blank\">自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "id": 977165,
+        "title": "Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfb3pLMlhGcnN4SUVWa242WkQ4R09naE9hcUkzWk5UbmJnS0ZvOXI5bUw5Qmp6MlZQMkNCUmEyUVlGVkVDUzV1OWh3elpHNmxpQzhqNXptZVFPVmYySTNmRFhfMXdHY1NUTEE?oc=5",
+        "published": "Thu, 17 Dec 2026 05:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBfb3pLMlhGcnN4SUVWa242WkQ4R09naE9hcUkzWk5UbmJnS0ZvOXI5bUw5Qmp6MlZQMkNCUmEyUVlGVkVDUzV1OWh3elpHNmxpQzhqNXptZVFPVmYySTNmRFhfMXdHY1NUTEE?oc=5\" target=\"_blank\">Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Policy/Grid",
-        "reason": "系統側蓄電池の戦略的重要性を扱っており注目すべき。",
-        "score": 75,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "北海道電力の系統側蓄電池は、風力発電の連系拡大を目的とした『共有インフラモデル』の先駆的試みである。",
-        "ノンファーム型接続の普及や制度変遷により、第2期募集が中止され、蓄電池活用のフェーズが転換した。",
-        "本ウェビナーは、過去の制度設計から学び、次世代の蓄電池投資に必要な視座を再定義する場となる。"
-      ],
-      "insight": "本件は、単なる蓄電池のスペック議論ではなく、電力系統の制約を「制度」と「インフラ」でどう解消するかという構造転換の歴史を読み解くものだ。第2期中止は敗北ではなく、ノンファーム接続という市場メカニズムへの移行を意味する。今後、系統用蓄電池は『送配電網の一部』から『市場で稼ぐ収益源』への二極化が加速し、プレイヤーには精緻な収益モデルの構築が求められる。"
-    }
-  },
-  {
-    "topic_name": "操電による和歌山県海南市の系統用蓄電所の運転開始",
-    "article_ids": [
-      915432
-    ],
-    "articles": [
-      {
-        "id": 915432,
-        "title": "操電、和歌山県海南市における系統用蓄電所の運転を開始 - ニコニコニュース",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TQ1NuS3ZVNWF0dG52Sjl2Z2JNUGNHcms5TDBUOVU4RXNJTV9PcERKajRaVmlTYUhmVzNXQlBpdXJ0d3lCWGU3N2ViZ3dFWG5Cek1oVWRXWlZtVUpsMEEwdGJSOFVkZGItT3A4Yk16aFBWbEdtY1E?oc=5",
-        "published": "Wed, 16 Dec 2026 01:15:27 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9TQ1NuS3ZVNWF0dG52Sjl2Z2JNUGNHcms5TDBUOVU4RXNJTV9PcERKajRaVmlTYUhmVzNXQlBpdXJ0d3lCWGU3N2ViZ3dFWG5Cek1oVWRXWlZtVUpsMEEwdGJSOFVkZGItT3A4Yk16aFBWbEdtY1E?oc=5\" target=\"_blank\">操電、和歌山県海南市における系統用蓄電所の運転を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Large Project",
-        "reason": "系統用蓄電所の運転開始は具体的な市場進展を示す。",
+        "primary_category": "蓄電池",
+        "reason": "アグリゲーション基盤の採用事例。システム連携は技術・市場の要。",
         "score": 70,
         "is_highly_important": true
       }
@@ -154,29 +124,29 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "操電が和歌山県海南市にて系統用蓄電所の商業運転を開始",
-        "電力需給の調整力確保と再エネの出力抑制回避を狙う地域密着型プロジェクト",
-        "FIP制度下での収益最大化を目指す蓄電池ビジネスモデルの具現化"
+        "Shizen Connectの制御基盤がQ.ENESTの系統用蓄電池事業に採用",
+        "API連携により市場取引から遠隔制御までを最適化し収益を最大化",
+        "将来的には小売顧客の需要側リソース制御への拡張も視野"
       ],
-      "insight": "海南市という立地は、関西圏の需給逼迫エリアや太陽光発電の集中地点を意識した戦略的な選定。再エネの出力抑制が深刻化する中で、単なる容量提供に留まらず、卸電力市場や調整力市場でのボラティリティをいかに収益化するかが肝。今後、分散型電源の統合管理基盤としての蓄電池運用の成熟度が、事業者の勝敗を分けることになる。"
+      "insight": "系統用蓄電池の収益化は、市場取引と物理制御の高度な融合が不可欠です。本件は、制御プラットフォームの「Shizen Connect」と、Q.ENESTの「需給予測・運用知見」をAPIで疎結合させる戦略的協業です。単なるSaaS提供に留まらず、需要家側リソースまで巻き込む将来的なポートフォリオ拡大を見据えており、国内VPP市場における垂直統合型の競争が激化する兆しと言えます。"
     }
   },
   {
-    "topic_name": "全固体電池量産と供給網刷新",
+    "topic_name": "イーフローの系統用蓄電池受託容量伸長",
     "article_ids": [
-      336891
+      595245
     ],
     "articles": [
       {
-        "id": 336891,
-        "title": "日本の全固体電池市場に新たな成長機会 ― 固体電解質の量産化と次世代EV電池の実用化がサプライチェーンを変革 - ZDNET Japan",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1STENjVnhYV0owUG1sVUNwNkRDcVc1X2pkdnM5eFNSa3RfRi1oVzZFMTB2aWhzdUNMTG5maGpWT0N0d0RSazNHZndnU0JnZC03cTVz?oc=5",
-        "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1STENjVnhYV0owUG1sVUNwNkRDcVc1X2pkdnM5eFNSa3RfRi1oVzZFMTB2aWhzdUNMTG5maGpWT0N0d0RSazNHZndnU0JnZC03cTVz?oc=5\" target=\"_blank\">日本の全固体電池市場に新たな成長機会 ― 固体電解質の量産化と次世代EV電池の実用化がサプライチェーンを変革</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET Japan</font>",
+        "id": 595245,
+        "title": "イーフロー、系統用蓄電池受託容量が伸長／業界トップの１５０万キロワット – - 電気新聞ウェブサイト",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOHZER3JRN2NEbjQwZi1iRXlMUDVTeXlENjItUTU2QWpLY1hCLWsxU3JNWnNtVHhrdkZ0SUd6THdKaDdyS3BDUFVKejhOeVRMVWNteVhsaw?oc=5",
+        "published": "Wed, 16 Dec 2026 21:04:59 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOHZER3JRN2NEbjQwZi1iRXlMUDVTeXlENjItUTU2QWpLY1hCLWsxU3JNWnNtVHhrdkZ0SUd6THdKaDdyS3BDUFVKejhOeVRMVWNteVhsaw?oc=5\" target=\"_blank\">イーフロー、系統用蓄電池受託容量が伸長／業界トップの１５０万キロワット –</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電気新聞ウェブサイト</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Technology",
-        "reason": "全固体電池のサプライチェーン変化は重要技術課題。",
+        "primary_category": "蓄電池",
+        "reason": "電気新聞記事。業界トップの受託容量把握は市場動向に不可欠。",
         "score": 80,
         "is_highly_important": true
       }
@@ -184,11 +154,71 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "日本は産学官連携による固体電解質の量産体制構築へ本格移行",
-        "硫化物系を中心に、製造プロセスと歩留まり向上が次なる競争軸",
-        "2030年の本格実用化に向け、石油・素材大手と自動車メーカーの垂直統合が加速"
+        "イーフローの系統用蓄電池受託容量が150万kWに到達し業界首位を独走",
+        "再生可能エネルギー導入拡大に伴う需給調整市場での需要増が背景",
+        "開発・運用・保守の一貫したアセットマネジメント能力が差別化要因"
       ],
-      "insight": "日本の全固体電池戦略は、単なる材料開発から『製造技術の産業化』へシフトした。特に硫化物系の量産化に向け、出光等の異業種参入が供給網のボトルネックを解消しつつある。勝負の分かれ目は界面抵抗制御等の基礎技術に加え、EVコストを許容範囲に抑えるための『量産歩留まり』という泥臭いエンジニアリングの成否に懸かっている。"
+      "insight": "単なる開発・施工に留まらず、電力市場のボラティリティを収益化する運用スキルが勝敗を分けるフェーズに入った。150万kWの受託規模は、単なる容量確保を超え、広域的な系統安定化への影響力を持つ。今後、調整力市場の単価下落リスクに対し、いかにマルチユースや充放電最適化で収益性を維持できるかが成長持続の鍵となる。"
+    }
+  },
+  {
+    "topic_name": "需給調整市場における複合商品の約定",
+    "article_ids": [
+      664861
+    ],
+    "articles": [
+      {
+        "id": 664861,
+        "title": "系統用蓄電池を活用した需給調整市場における複合商品の約定について - Excite エキサイト",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kejR2ZThlNHB1dnJlSXIyaE1jTjR5V0hkRml0V3FhRk15eHFCV2d1UWV2anR1UG1zUGhzNzVyM21KSk03NmpYcXhweWMtbVdTUk5TbzBha2JXQ3dRai1zU0oxY1dzQ1FmZVJtM0hSTEt2NDZm?oc=5",
+        "published": "Thu, 17 Dec 2026 07:15:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9kejR2ZThlNHB1dnJlSXIyaE1jTjR5V0hkRml0V3FhRk15eHFCV2d1UWV2anR1UG1zUGhzNzVyM21KSk03NmpYcXhweWMtbVdTUk5TbzBha2JXQ3dRai1zU0oxY1dzQ1FmZVJtM0hSTEt2NDZm?oc=5\" target=\"_blank\">系統用蓄電池を活用した需給調整市場における複合商品の約定について</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "市場・制度",
+        "reason": "需給調整市場の約定実績。市場の実効性を示すデータ。",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "需給調整市場における複合商品（ΔkW＋電力量）の約定メカニズムの深化",
+        "系統用蓄電池のアービトラージと調整力提供の高度なポートフォリオ運用",
+        "再生可能エネルギー導入拡大に伴う変動性対応への蓄電池活用の実効性向上"
+      ],
+      "insight": "単なる充放電の「容量提供」から、市場価格と周波数制御を最適化する「複合的収益ポートフォリオ」への転換点が来ています。特に複合商品の約定は、蓄電池のSOC（充電状態）管理の難易度を劇的に引き上げます。今後はアルゴリズムの精度が競争力の源泉となり、単体運用からVPPによる群制御での市場最適化が業界の標準解となるでしょう。"
+    }
+  },
+  {
+    "topic_name": "PJMの容量オークション延期提案",
+    "article_ids": [
+      731413
+    ],
+    "articles": [
+      {
+        "id": 731413,
+        "title": "PJM、AIデータセンター需要の高まりを受け、容量オークションの延期を提案 - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkFkakFrMGowYWpodlhOdEQwVXU4NDdKeGc4WHVDeTBLZFNjN2Vha2hnZUhNRWUxbUMzLTJEZlVUQXAxZVVWN2RxVmdkcmxfTGhDMzc1UjZObjdRRnBEOWJvbFhSMzRvMG9icllmLVNOc2pURzh3SVZ3dEZJMkczRUlfRGt2UVFYTXM2dk12bk9FT1Z3?oc=5",
+        "published": "Thu, 17 Dec 2026 06:13:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkFkakFrMGowYWpodlhOdEQwVXU4NDdKeGc4WHVDeTBLZFNjN2Vha2hnZUhNRWUxbUMzLTJEZlVUQXAxZVVWN2RxVmdkcmxfTGhDMzc1UjZObjdRRnBEOWJvbFhSMzRvMG9icllmLVNOc2pURzh3SVZ3dEZJMkczRUlfRGt2UVFYTXM2dk12bk9FT1Z3?oc=5\" target=\"_blank\">PJM、AIデータセンター需要の高まりを受け、容量オークションの延期を提案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unite.AI</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "電力市場",
+        "reason": "米国PJM市場の動向。AI需要に伴う影響はグローバルで重要。",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "PJMが容量オークションを3年先取りから直近調達型・季節別市場へ移行する構造改革を提案",
+        "AIデータセンターの急増と電源開発（特に太陽光の季節性）のタイムラグによる供給力不足が露呈",
+        "発電事業者と配電事業者間で価格予測の不確実性と投資回収リスクを巡り賛否が割れる"
+      ],
+      "insight": "今回の変更は、容量市場が単なる『余力確保』から『時々刻々と変化する実需給への適応』へ変質したことを示す歴史的転換点です。特に再エネ偏重の系統で、AI需要という定常負荷の増大が、価格形成の硬直化と季節的逼迫リスクを先鋭化させています。発電投資のリードタイムとオークションサイクルのデカップリングは、投資予見性を低下させる諸刃の剣であり、FERCの判断は今後の全米電力市場の試金石となります。"
     }
   }
 ]
