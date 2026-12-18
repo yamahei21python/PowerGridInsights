@@ -1,427 +1,94 @@
 {
-  "updated_at": "2026-12-18 00:07:02",
-  "total_count": 64,
+  "updated_at": "2026-12-18 15:31:38",
+  "total_count": 50,
   "articles": [
     {
-      "id": 579519,
-      "title": "【焦点リポート】パワーエックス コンテナ型蓄電池の受注順調 一貫体制強みに営業展開 - 山陽新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mc2p4WVhIaVdaVVRudmNuMDRGQzNBM0ZBRmNSZzc4NjJPaXl0X1pqZ0g1UUFpQThsYU8zTUJ4SUx1aENLbTQ0VndJYm1uNVhqRXc?oc=5",
-      "published": "Thu, 17 Dec 2026 12:04:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mc2p4WVhIaVdaVVRudmNuMDRGQzNBM0ZBRmNSZzc4NjJPaXl0X1pqZ0g1UUFpQThsYU8zTUJ4SUx1aENLbTQ0VndJYm1uNVhqRXc?oc=5\" target=\"_blank\">【焦点リポート】パワーエックス コンテナ型蓄電池の受注順調 一貫体制強みに営業展開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+      "id": 780946,
+      "title": "IGホールディングスが上場 矢花社長「中小規模の蓄電池市場大きく」 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wUlhVa0s0UHhkSVloQ3VZWkNtUnhkYXZDOS1yRjllTlhIRUxWSmZ3M1dNSXlOemRrNy1LUHZKcHdqeEEwRFhoQ0FLUm1zamFIRjZ4bkx6U1BwYmZYNnllMVZNNlI3TUs1V0prQg?oc=5",
+      "published": "Fri, 18 Dec 2026 10:30:17 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE0wUlhVa0s0UHhkSVloQ3VZWkNtUnhkYXZDOS1yRjllTlhIRUxWSmZ3M1dNSXlOemRrNy1LUHZKcHdqeEEwRFhoQ0FLUm1zamFIRjZ4bkx6U1BwYmZYNnllMVZNNlI3TUs1V0prQg?oc=5\" target=\"_blank\">IGホールディングスが上場 矢花社長「中小規模の蓄電池市場大きく」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 538294,
-      "title": "クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞 - 共同通信PRワイヤー",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRW9XMHNFaVBPQ1NFODR3WTRLVWdIV2tCVDBLNGVpTWJTb3JDcUxLVFVOY0JsbmhJWTlsLWlpajV5R3VaTElmLWxKZ1gyZUxydVpxb2JlUmFTc0k?oc=5",
-      "published": "Thu, 17 Dec 2026 04:00:16 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRW9XMHNFaVBPQ1NFODR3WTRLVWdIV2tCVDBLNGVpTWJTb3JDcUxLVFVOY0JsbmhJWTlsLWlpajV5R3VaTElmLWxKZ1gyZUxydVpxb2JlUmFTc0k?oc=5\" target=\"_blank\">クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">共同通信PRワイヤー</font>",
+      "id": 446328,
+      "title": "京セラ、太陽光発電と蓄電池を活用した非常時の電源対策を解説 - 北海道新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMVIxUE1PWkJLZ2hWSy1jdzZfM0lHcGRqUnV5Y3I2Nno5aXlhRFlkc3NDMWg4anJFdklFM25PU0F5VU4yZEFjSnBvM2x6OXFvemNhTGtLMjdWR0RGLWsza1NEUXpIckxHSDh1WG9xU3lUc2hYU0x3QjhNcmtLZVNmaW4xaDljM0dS?oc=5",
+      "published": "Fri, 18 Dec 2026 11:15:10 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMVIxUE1PWkJLZ2hWSy1jdzZfM0lHcGRqUnV5Y3I2Nno5aXlhRFlkc3NDMWg4anJFdklFM25PU0F5VU4yZEFjSnBvM2x6OXFvemNhTGtLMjdWR0RGLWsza1NEUXpIckxHSDh1WG9xU3lUc2hYU0x3QjhNcmtLZVNmaW4xaDljM0dS?oc=5\" target=\"_blank\">京セラ、太陽光発電と蓄電池を活用した非常時の電源対策を解説</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 759453,
-      "title": "Ｂｉｒｄｍａｎ[7063]：（開示事項の経過）系統用蓄電池設備の一次調整力市場への参入及び本格稼働開始に関するお知らせ 2026年12月17日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IOEdCeHFPUlZmZUpGT2EyTWhodk5kNWpQYk1FcFdmSzd3cVRvU3UzYzVGVFBpYkdWd19UODdlbUc0MTI4bU9PWk5WY1JMTFhiaHNVUWRldHkyVE1hZHBnNzBrWVozbXFvYVE?oc=5",
-      "published": "Thu, 17 Dec 2026 06:30:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9IOEdCeHFPUlZmZUpGT2EyTWhodk5kNWpQYk1FcFdmSzd3cVRvU3UzYzVGVFBpYkdWd19UODdlbUc0MTI4bU9PWk5WY1JMTFhiaHNVUWRldHkyVE1hZHBnNzBrWVozbXFvYVE?oc=5\" target=\"_blank\">Ｂｉｒｄｍａｎ[7063]：（開示事項の経過）系統用蓄電池設備の一次調整力市場への参入及び本格稼働開始に関するお知らせ 2026年12月17日(適時開示) ：日経会社情報DIGITAL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+      "id": 205440,
+      "title": "Bluefield Energy株式会社との系統用蓄電池のバリューアップ及びGPU併設蓄電池の共同開発に関する業務提携の基本合意書締結のお知らせ - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03aVRIbTJFZHdoc180OEZZSFpFYTcweExSMEgtMzlfQ1JFMEhrWFE5M2E5YkszVW9sdTRqLV9iS1F4WFBwdEsyOERlWlU1QWhzTnVEdk9JYVJIaTkyUFppNWV0amNjZVlqN3pGcWs0VUFRZw?oc=5",
+      "published": "Fri, 18 Dec 2026 08:15:23 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE03aVRIbTJFZHdoc180OEZZSFpFYTcweExSMEgtMzlfQ1JFMEhrWFE5M2E5YkszVW9sdTRqLV9iS1F4WFBwdEsyOERlWlU1QWhzTnVEdk9JYVJIaTkyUFppNWV0amNjZVlqN3pGcWs0VUFRZw?oc=5\" target=\"_blank\">Bluefield Energy株式会社との系統用蓄電池のバリューアップ及びGPU併設蓄電池の共同開発に関する業務提携の基本合意書締結のお知らせ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 977165,
-      "title": "Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfb3pLMlhGcnN4SUVWa242WkQ4R09naE9hcUkzWk5UbmJnS0ZvOXI5bUw5Qmp6MlZQMkNCUmEyUVlGVkVDUzV1OWh3elpHNmxpQzhqNXptZVFPVmYySTNmRFhfMXdHY1NUTEE?oc=5",
-      "published": "Thu, 17 Dec 2026 05:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBfb3pLMlhGcnN4SUVWa242WkQ4R09naE9hcUkzWk5UbmJnS0ZvOXI5bUw5Qmp6MlZQMkNCUmEyUVlGVkVDUzV1OWh3elpHNmxpQzhqNXptZVFPVmYySTNmRFhfMXdHY1NUTEE?oc=5\" target=\"_blank\">Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+      "id": 496352,
+      "title": "スターシーズ－反発 Ｂｌｕｅｆｉｅｌｄ Ｅｎｅｒｇｙと系統用蓄電池のバリューアップなどで協業へ(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOem9EcUczVllVdC03NkpDNkdCcmVSTjZDOEwtSTlob2V3LVFpTVhlN2szOFRILWdld1RBdlU0eVNVMVRXRmdYaVBVU3pKeExlWW90WGMxX2cwaVR5WGtzUWFEdHJtZEVqT0tZcmo5enNtRGdsWEtOOGFsZXN5UC0xYWE2X0lFdDQ?oc=5",
+      "published": "Fri, 18 Dec 2026 06:00:03 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOem9EcUczVllVdC03NkpDNkdCcmVSTjZDOEwtSTlob2V3LVFpTVhlN2szOFRILWdld1RBdlU0eVNVMVRXRmdYaVBVU3pKeExlWW90WGMxX2cwaVR5WGtzUWFEdHJtZEVqT0tZcmo5enNtRGdsWEtOOGFsZXN5UC0xYWE2X0lFdDQ?oc=5\" target=\"_blank\">スターシーズ－反発 Ｂｌｕｅｆｉｅｌｄ Ｅｎｅｒｇｙと系統用蓄電池のバリューアップなどで協業へ(トレーダーズ・ウェブ)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ファイナンス</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 510439,
-      "title": "系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KS05Oc2ZLOFhyVTVMRWpvSk91YUl4bGtlT0phdTlJZXVMZzhUOFZBZGlHRHNGLVZsd1RYTEVvTk5OSld3OFJNcUxDeFhkcDZRMHVZcEd4YzZfR0MtNGJlcFotRzdta1ZKQnAyeC1BZy1OZw?oc=5",
-      "published": "Thu, 17 Dec 2026 13:40:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1KS05Oc2ZLOFhyVTVMRWpvSk91YUl4bGtlT0phdTlJZXVMZzhUOFZBZGlHRHNGLVZsd1RYTEVvTk5OSld3OFJNcUxDeFhkcDZRMHVZcEd4YzZfR0MtNGJlcFotRzdta1ZKQnAyeC1BZy1OZw?oc=5\" target=\"_blank\">系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+      "id": 137163,
+      "title": "パワーエックスがエナジー社と提携 ２７年にも米国へ蓄電池供給へ - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xUUZBcTNLd1ZKcUY0TEdIUV9qUWlUcDgzQnBrMFpYRUJFbDdYc093aDc4SDJhc2hPeEVzdlN5TG5ncFhWTlVuRWJUVTVsZ1dPZkE?oc=5",
+      "published": "Fri, 18 Dec 2026 04:55:09 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xUUZBcTNLd1ZKcUY0TEdIUV9qUWlUcDgzQnBrMFpYRUJFbDdYc093aDc4SDJhc2hPeEVzdlN5TG5ncFhWTlVuRWJUVTVsZ1dPZkE?oc=5\" target=\"_blank\">パワーエックスがエナジー社と提携 ２７年にも米国へ蓄電池供給へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 801336,
-      "title": "カナダ・ソーラー子会社、アリゾナ州で150MW太陽光・600MWhの蓄電池が商業運転開始 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMGtzVG4wU3I1eUVGVGE2eUNqQzdBckoyZThCLXZVcTFQRlptVTVwQzV2SjdGSmRsOTZFMVZtS0VNOUFIZER5b29WdmdIalAxdlRMQ0NtYWRyZmhza0pCdGJUbWdPZHVpa2F3azNjM0c?oc=5",
-      "published": "Thu, 17 Dec 2026 12:08:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMGtzVG4wU3I1eUVGVGE2eUNqQzdBckoyZThCLXZVcTFQRlptVTVwQzV2SjdGSmRsOTZFMVZtS0VNOUFIZER5b29WdmdIalAxdlRMQ0NtYWRyZmhza0pCdGJUbWdPZHVpa2F3azNjM0c?oc=5\" target=\"_blank\">カナダ・ソーラー子会社、アリゾナ州で150MW太陽光・600MWhの蓄電池が商業運転開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</font>",
+      "id": 536181,
+      "title": "東邦銀など３社の蓄電池事業 「新エネ大賞」特別賞に - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1naFpnV29iNkFuRUlObU03cU5sZW1hTFpjbWVwajhfZTRzQ0k0eHVQSmgtYUZDbWhGRW5nSHJVWG5RYnZpck5odEFiNA?oc=5",
+      "published": "Fri, 18 Dec 2026 02:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1naFpnV29iNkFuRUlObU03cU5sZW1hTFpjbWVwajhfZTRzQ0k0eHVQSmgtYUZDbWhGRW5nSHJVWG5RYnZpck5odEFiNA?oc=5\" target=\"_blank\">東邦銀など３社の蓄電池事業 「新エネ大賞」特別賞に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 595245,
-      "title": "イーフロー、系統用蓄電池受託容量が伸長／業界トップの１５０万キロワット – - 電気新聞ウェブサイト",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOHZER3JRN2NEbjQwZi1iRXlMUDVTeXlENjItUTU2QWpLY1hCLWsxU3JNWnNtVHhrdkZ0SUd6THdKaDdyS3BDUFVKejhOeVRMVWNteVhsaw?oc=5",
-      "published": "Wed, 16 Dec 2026 21:04:59 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOHZER3JRN2NEbjQwZi1iRXlMUDVTeXlENjItUTU2QWpLY1hCLWsxU3JNWnNtVHhrdkZ0SUd6THdKaDdyS3BDUFVKejhOeVRMVWNteVhsaw?oc=5\" target=\"_blank\">イーフロー、系統用蓄電池受託容量が伸長／業界トップの１５０万キロワット –</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電気新聞ウェブサイト</font>",
+      "id": 588680,
+      "title": "系統用蓄電池コンテナに液冷という選択肢――セル間の温度差を抑える冷却方式を読み解くウェビナーを開催 - イザ！",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpWjhOZ3p0UTlYNTNYMHlpYjhUOUE3N2F3OUFOaW5QSUJPMXFqUDZpdkNvVU5BbzFUUXVRcTdjWlVLMVdvZnBrR0dCMWt3VzB0NjlGc2Z3ajdYTEVydlc4Tnl0Nk1KOU03MGRhWUJPVDkydllVUWhRSFFB?oc=5",
+      "published": "Fri, 18 Dec 2026 09:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBpWjhOZ3p0UTlYNTNYMHlpYjhUOUE3N2F3OUFOaW5QSUJPMXFqUDZpdkNvVU5BbzFUUXVRcTdjWlVLMVdvZnBrR0dCMWt3VzB0NjlGc2Z3ajdYTEVydlc4Tnl0Nk1KOU03MGRhWUJPVDkydllVUWhRSFFB?oc=5\" target=\"_blank\">系統用蓄電池コンテナに液冷という選択肢――セル間の温度差を抑える冷却方式を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">イザ！</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 6169,
-      "title": "Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用 (2026年12月17日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84M2JFcWJNTUNHT1NxVWwzZGJpNUd3XzMtenRhZThOU3F0V1ZFUFctZlVkWWh6Mk5rMjBZUWdwR29aYTl1TXB3alRGbU9nMi1PSWpSN2R6WC13YkhrbUk1OGZ3?oc=5",
-      "published": "Thu, 17 Dec 2026 13:20:40 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE84M2JFcWJNTUNHT1NxVWwzZGJpNUd3XzMtenRhZThOU3F0V1ZFUFctZlVkWWh6Mk5rMjBZUWdwR29aYTl1TXB3alRGbU9nMi1PSWpSN2R6WC13YkhrbUk1OGZ3?oc=5\" target=\"_blank\">Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用 (2026年12月17日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
+      "id": 397857,
+      "title": "Bluefield Energy株式会社との系統用蓄電池のバリューアップ及びGPU併設蓄電池の共同開発に関する業務提携の基本合意書締結のお知らせ (2026年12月18日掲載) - ライブドアニュース",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LZ3RHalZwN2VlODRHeFhSVU9xbGVNU0RRV19pQzBNUXBOdndJcjRsVmxkQUpYZUxPSlZaZWRNUHhKYnYtTGpaWDNIMXM3Q254WjN6LVplRUJOYjZxMXhrZWh3?oc=5",
+      "published": "Fri, 18 Dec 2026 09:24:12 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LZ3RHalZwN2VlODRHeFhSVU9xbGVNU0RRV19pQzBNUXBOdndJcjRsVmxkQUpYZUxPSlZaZWRNUHhKYnYtTGpaWDNIMXM3Q254WjN6LVplRUJOYjZxMXhrZWh3?oc=5\" target=\"_blank\">Bluefield Energy株式会社との系統用蓄電池のバリューアップ及びGPU併設蓄電池の共同開発に関する業務提携の基本合意書締結のお知らせ (2026年12月18日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 65306,
-      "title": "クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞 - 秋田魁新報電子版",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFbnc4aGNlazZUR2RxUGt4SzBqNEJreGxZUHhOMVJtbUFOYzh0OU5IdXlieW1rZ3c4azRQdXl4LXpBaUFJYnlwZWZ0TFpxTGJYSzVhSkR0MjF4aEZXZDlRdUdn?oc=5",
-      "published": "Thu, 17 Dec 2026 04:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFbnc4aGNlazZUR2RxUGt4SzBqNEJreGxZUHhOMVJtbUFOYzh0OU5IdXlieW1rZ3c4azRQdXl4LXpBaUFJYnlwZWZ0TFpxTGJYSzVhSkR0MjF4aEZXZDlRdUdn?oc=5\" target=\"_blank\">クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">秋田魁新報電子版</font>",
+      "id": 422325,
+      "title": "冬の節電が呼びかけられる中、蓄電所（系統用蓄電池）や発電所が売る「待機」の1種類は、電気の余裕が小さい時間に、送配電会社の買う量が約6割少なくなっていました - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PaHZXQUhob0NBMnVDZ2RVRjNoQVZ6b3FUV20xSE90X3hIRlZTTlA2ZVpUUmRZdWVWd2wzLW02T09jNlRfOXVNX2pmZVZ0VHRwTVRsLQ?oc=5",
+      "published": "Fri, 18 Dec 2026 06:45:27 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PaHZXQUhob0NBMnVDZ2RVRjNoQVZ6b3FUV20xSE90X3hIRlZTTlA2ZVpUUmRZdWVWd2wzLW02T09jNlRfOXVNX2pmZVZ0VHRwTVRsLQ?oc=5\" target=\"_blank\">冬の節電が呼びかけられる中、蓄電所（系統用蓄電池）や発電所が売る「待機」の1種類は、電気の余裕が小さい時間に、送配電会社の買う量が約6割少なくなっていました</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 176809,
-      "title": "キナンの太陽光発電所2箇所向けに併設型蓄電システムを受注 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wb1pHV1BwblYwUkxHZ3oyMXVrZ1lDb0N2OVVuZXQ0cGZYVnBSX2tjeGY2cGx1MnBHX294c2FuY1R5Sk9RZlZNZE5UZVdMSmVtT1YtZlVING5pOWNmY2pjNjRCcXd1dkR2eEFBRFZzMUFNVHhla0E?oc=5",
-      "published": "Thu, 17 Dec 2026 09:45:25 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1wb1pHV1BwblYwUkxHZ3oyMXVrZ1lDb0N2OVVuZXQ0cGZYVnBSX2tjeGY2cGx1MnBHX294c2FuY1R5Sk9RZlZNZE5UZVdMSmVtT1YtZlVING5pOWNmY2pjNjRCcXd1dkR2eEFBRFZzMUFNVHhla0E?oc=5\" target=\"_blank\">キナンの太陽光発電所2箇所向けに併設型蓄電システムを受注</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 290396,
-      "title": "低圧蓄電所、年2000案件組成する企業 利回り14～18％で投資回収6年 - 環境ビジネスオンライン",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUTTczM3BpY1BlNkFMTmExT3FJOG9jYnZnNWptR2JLYjMtSUszOUlCYzdidDhzZUpvaGR2U0RaWVUyOFhpWWJleTNwZy1PU1A1bG5pVl81QTZReldlVVQ3czN6RzduTlN6S3dLWnJTSEdhQWRrWUNYWEVkNE8?oc=5",
-      "published": "Thu, 17 Dec 2026 04:28:34 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBUTTczM3BpY1BlNkFMTmExT3FJOG9jYnZnNWptR2JLYjMtSUszOUlCYzdidDhzZUpvaGR2U0RaWVUyOFhpWWJleTNwZy1PU1A1bG5pVl81QTZReldlVVQ3czN6RzduTlN6S3dLWnJTSEdhQWRrWUNYWEVkNE8?oc=5\" target=\"_blank\">低圧蓄電所、年2000案件組成する企業 利回り14～18％で投資回収6年</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">環境ビジネスオンライン</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 778871,
-      "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82dVN2TU56ZVNGQTZBbnh0M0RrRGVhenN0bk9yRms1ZXZzY1haSDkzemI2SklBOGN5NkNKMVNfRDJaWk5INGVOSWFwRzI1QXR0TFEtaWt2Uy10aE13dkk4Q1hQdUFDT0J2dmdKWGU5OXZpQQ?oc=5",
-      "published": "Thu, 17 Dec 2026 09:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE82dVN2TU56ZVNGQTZBbnh0M0RrRGVhenN0bk9yRms1ZXZzY1haSDkzemI2SklBOGN5NkNKMVNfRDJaWk5INGVOSWFwRzI1QXR0TFEtaWt2Uy10aE13dkk4Q1hQdUFDT0J2dmdKWGU5OXZpQQ?oc=5\" target=\"_blank\">系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 562297,
-      "title": "便器も蓄電池も、工場はAI半導体向けに転用 TOTOやNGKが生産拡大 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5la0gyQVJURUdnQ3ctUFlxVHVQNmgwZ0phM0pKanlsbXZFVWNQTDZXRjhOYXhqTkNVbVBKcWxWQ0VVRW1ZODMwTE1MTC1IdmtyTzBYeVZvalRMdG5vakJCSkJ6MldGdU9hTV9iVA?oc=5",
-      "published": "Wed, 16 Dec 2026 20:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5la0gyQVJURUdnQ3ctUFlxVHVQNmgwZ0phM0pKanlsbXZFVWNQTDZXRjhOYXhqTkNVbVBKcWxWQ0VVRW1ZODMwTE1MTC1IdmtyTzBYeVZvalRMdG5vakJCSkJ6MldGdU9hTV9iVA?oc=5\" target=\"_blank\">便器も蓄電池も、工場はAI半導体向けに転用 TOTOやNGKが生産拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 467373,
-      "title": "JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKMHp5YmEtX0Rwb0dEZnlrR0c0bHhiZHpOMm5Yay02V2hLNnUwdHBSZ3JBQ2dpUXFma2JJZ2Jxak5xRHhha1prNE84anhDU25QRTc3OTNlTlhpUTdjSE5VblRjMmRlaUxSa3c?oc=5",
-      "published": "Thu, 17 Dec 2026 03:14:41 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBKMHp5YmEtX0Rwb0dEZnlrR0c0bHhiZHpOMm5Yay02V2hLNnUwdHBSZ3JBQ2dpUXFma2JJZ2Jxak5xRHhha1prNE84anhDU25QRTc3OTNlTlhpUTdjSE5VblRjMmRlaUxSa3c?oc=5\" target=\"_blank\">JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 283616,
-      "title": "クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞 - 千葉テレビ放送株式会社",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVGRHQTZ4Vmk2Q2JmRlJUakM4cnVpQlBMU2sxYllna3hnaE9jbGxBZkdMZzNuZU15MVlVdzBlcTJhY2JDMU9tRHZMUUtuVW1adUREanVLU1JvUndJZV9r?oc=5",
-      "published": "Thu, 17 Dec 2026 04:14:45 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVGRHQTZ4Vmk2Q2JmRlJUakM4cnVpQlBMU2sxYllna3hnaE9jbGxBZkdMZzNuZU15MVlVdzBlcTJhY2JDMU9tRHZMUUtuVW1adUREanVLU1JvUndJZV9r?oc=5\" target=\"_blank\">クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">千葉テレビ放送株式会社</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 571792,
-      "title": "JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成 (2026年12月17日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yWGkxUVgxeks3cUU3cmJQTW1GUFpTN0hvN1JHOU9IT1VxUGMzRjlqS3ZOOGRKVE1EWVY5aGJzYi15YWU4NXNFTWRVOEZ3RWZJREJLXy1qdndvZ2NadVRZYmlR?oc=5",
-      "published": "Thu, 17 Dec 2026 03:14:41 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yWGkxUVgxeks3cUU3cmJQTW1GUFpTN0hvN1JHOU9IT1VxUGMzRjlqS3ZOOGRKVE1EWVY5aGJzYi15YWU4NXNFTWRVOEZ3RWZJREJLXy1qdndvZ2NadVRZYmlR?oc=5\" target=\"_blank\">JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成 (2026年12月17日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 567896,
-      "title": "【受託】キナンの太陽光発電所２案件のFIP転併設蓄電池の最適運用業務 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WTTJCTG5ZbDdCVUxhcUNMaVNkT1Z3RlkxVUozWEozRlJoX2JHRm10MDNxb3MtbktmdE1vajNSMWlnZFp5TDRMcDB1b3NfUUV5MDRfTGlYcU1WWldCZU1pZnRsMnNIWFFKaGc?oc=5",
-      "published": "Thu, 17 Dec 2026 02:10:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1WTTJCTG5ZbDdCVUxhcUNMaVNkT1Z3RlkxVUozWEozRlJoX2JHRm10MDNxb3MtbktmdE1vajNSMWlnZFp5TDRMcDB1b3NfUUV5MDRfTGlYcU1WWldCZU1pZnRsMnNIWFFKaGc?oc=5\" target=\"_blank\">【受託】キナンの太陽光発電所２案件のFIP転併設蓄電池の最適運用業務</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 268167,
-      "title": "系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始 (2026年12月17日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTWDdqTGNLQldGYUQzRDhWSVpFQWU0RDFtZEd2SThCbVZxNDd3dmdTallNQWhJOE56bDIxbEp3QUVLX2NsVWtENW5iVzRWOTZKM2lKRHNYa29WWVpkMkhTeWJn?oc=5",
-      "published": "Thu, 17 Dec 2026 01:30:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTWDdqTGNLQldGYUQzRDhWSVpFQWU0RDFtZEd2SThCbVZxNDd3dmdTallNQWhJOE56bDIxbEp3QUVLX2NsVWtENW5iVzRWOTZKM2lKRHNYa29WWVpkMkhTeWJn?oc=5\" target=\"_blank\">系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始 (2026年12月17日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 477882,
-      "title": "電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ReDhSR3lUZndnZ2tyejZYZ0NYRElEQVM2dkpvTUItLWpLQW9UV051enVOLU1fSGZQdmNEMVlfM3RDMW53NjAtb0Zmek43RWF4VGo1aHhXM2xQaVNJREpWTFVQNndCMnpHSk1NMWp1a3Rfdw?oc=5",
-      "published": "Wed, 16 Dec 2026 19:10:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9ReDhSR3lUZndnZ2tyejZYZ0NYRElEQVM2dkpvTUItLWpLQW9UV051enVOLU1fSGZQdmNEMVlfM3RDMW53NjAtb0Zmek43RWF4VGo1aHhXM2xQaVNJREpWTFVQNndCMnpHSk1NMWp1a3Rfdw?oc=5\" target=\"_blank\">電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 144979,
-      "title": "Shizen Connect、ローカルEMSメーカー5社と新たにパートナー契約を締結 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfRk10UTBYVE9nZkw4RFM0cDAxZTlUa0VHaTNUVDRBVVVBVnFUSG9wbl93LUt6OFZJQWwtVUI4WFRHdTIyaVFjUzdTLUR4aElQZ042Z0dUZngxbHhBMVBCbWw4RHcxQ185RzFGQmRNWWNFUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 02:15:24 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBfRk10UTBYVE9nZkw4RFM0cDAxZTlUa0VHaTNUVDRBVVVBVnFUSG9wbl93LUt6OFZJQWwtVUI4WFRHdTIyaVFjUzdTLUR4aElQZ042Z0dUZngxbHhBMVBCbWw4RHcxQ185RzFGQmRNWWNFUQ?oc=5\" target=\"_blank\">Shizen Connect、ローカルEMSメーカー5社と新たにパートナー契約を締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 493862,
-      "title": "蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYmNlbERSeWlJMXdVRW1MZ1F2TEZKSFRuUk5ocHIwRGxnWGFONFlBcDBmSDUzakQ0Q3dIOElId1gyVVRmZEg2ZnNOdGxfMWNvMmNvNkFKNjNhdUpWNGIzQ2YzZWxqbHhNMGc?oc=5",
-      "published": "Thu, 17 Dec 2026 01:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYmNlbERSeWlJMXdVRW1MZ1F2TEZKSFRuUk5ocHIwRGxnWGFONFlBcDBmSDUzakQ0Q3dIOElId1gyVVRmZEg2ZnNOdGxfMWNvMmNvNkFKNjNhdUpWNGIzQ2YzZWxqbHhNMGc?oc=5\" target=\"_blank\">蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 421332,
-      "title": "自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0WTFPUFpIaUI1ZWpicl9lUE5nVVQzYnh3R3hESV9zUEJRdFNaQ2c2Zmd1TTEwWldwV1dzU2hlZGo4YTVRZURhZDd3eHI4UFo2U0IyTQ?oc=5",
-      "published": "Wed, 16 Dec 2026 20:21:19 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0WTFPUFpIaUI1ZWpicl9lUE5nVVQzYnh3R3hESV9zUEJRdFNaQ2c2Zmd1TTEwWldwV1dzU2hlZGo4YTVRZURhZDd3eHI4UFo2U0IyTQ?oc=5\" target=\"_blank\">自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 664861,
-      "title": "系統用蓄電池を活用した需給調整市場における複合商品の約定について - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kejR2ZThlNHB1dnJlSXIyaE1jTjR5V0hkRml0V3FhRk15eHFCV2d1UWV2anR1UG1zUGhzNzVyM21KSk03NmpYcXhweWMtbVdTUk5TbzBha2JXQ3dRai1zU0oxY1dzQ1FmZVJtM0hSTEt2NDZm?oc=5",
-      "published": "Thu, 17 Dec 2026 07:15:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9kejR2ZThlNHB1dnJlSXIyaE1jTjR5V0hkRml0V3FhRk15eHFCV2d1UWV2anR1UG1zUGhzNzVyM21KSk03NmpYcXhweWMtbVdTUk5TbzBha2JXQ3dRai1zU0oxY1dzQ1FmZVJtM0hSTEt2NDZm?oc=5\" target=\"_blank\">系統用蓄電池を活用した需給調整市場における複合商品の約定について</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 700247,
-      "title": "Shizen Connect、Q.ENESTの系統用蓄電池事業でアグリゲーション基盤に採用 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Jd0JhZWhlbEkzcVpRYUpWX0Y2YW43Q2U5ZzJxNTNuMk1yZlpPOXU5NDFtR1dzWmZOQklfNmVqSDBHeEJrUko0?oc=5",
-      "published": "Thu, 17 Dec 2026 05:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Jd0JhZWhlbEkzcVpRYUpWX0Y2YW43Q2U5ZzJxNTNuMk1yZlpPOXU5NDFtR1dzWmZOQklfNmVqSDBHeEJrUko0?oc=5\" target=\"_blank\">Shizen Connect、Q.ENESTの系統用蓄電池事業でアグリゲーション基盤に採用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 475426,
-      "title": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5",
-      "published": "Thu, 17 Dec 2026 02:27:34 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5\" target=\"_blank\">蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 306872,
-      "title": "日鉄エンジニアリング、キナンの太陽光発電所2ヶ所で蓄電池の最適運用を受託 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBva0k4RGpRRU9lZGZuNzAwYTBJOEo4UTFlaEJqSjdtcGRuQ3I0V0NTQnN6NjFSbXVSNHgyX08tRmc1dHNBY0NN?oc=5",
-      "published": "Thu, 17 Dec 2026 02:10:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBva0k4RGpRRU9lZGZuNzAwYTBJOEo4UTFlaEJqSjdtcGRuQ3I0V0NTQnN6NjFSbXVSNHgyX08tRmc1dHNBY0NN?oc=5\" target=\"_blank\">日鉄エンジニアリング、キナンの太陽光発電所2ヶ所で蓄電池の最適運用を受託</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 832282,
-      "title": "JOAホールディング、系統用低圧蓄電池の設置用地が累計約500件に - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05WDdnX2VCVm9TQVBWQkpOS3Buamh6dHNQUTRuZWNXMGJPM0dqVTEwZHBHZDViZUk3aGZOUmRmQ3BzdVdtYUJz?oc=5",
-      "published": "Thu, 17 Dec 2026 03:14:41 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE05WDdnX2VCVm9TQVBWQkpOS3Buamh6dHNQUTRuZWNXMGJPM0dqVTEwZHBHZDViZUk3aGZOUmRmQ3BzdVdtYUJz?oc=5\" target=\"_blank\">JOAホールディング、系統用低圧蓄電池の設置用地が累計約500件に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 975545,
-      "title": "需給調整市場の蓄電池向け枠、11月は東京1.13円・関西6.84円 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta0hBWEl4YXV5bHJFRWpDd0k5Y0RkR05SaGU2aEpsRnFuQXRsbjVzSFBJVGpRWXp6TnpXMkxZcERVcmxLT1RJ?oc=5",
-      "published": "Thu, 17 Dec 2026 01:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta0hBWEl4YXV5bHJFRWpDd0k5Y0RkR05SaGU2aEpsRnFuQXRsbjVzSFBJVGpRWXp6TnpXMkxZcERVcmxLT1RJ?oc=5\" target=\"_blank\">需給調整市場の蓄電池向け枠、11月は東京1.13円・関西6.84円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 352655,
-      "title": "FPS、需給調整市場で複合商品の約定が成立 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CNWRoRTJjZ2tGbEQ2d1UwdGplNWRocmtSVTNsX0NpZ1kwRjRDQUxGbVJoQVZyVVhYTlNjLXpva1FTQ19wQkI0?oc=5",
-      "published": "Thu, 17 Dec 2026 06:10:01 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CNWRoRTJjZ2tGbEQ2d1UwdGplNWRocmtSVTNsX0NpZ1kwRjRDQUxGbVJoQVZyVVhYTlNjLXpva1FTQ19wQkI0?oc=5\" target=\"_blank\">FPS、需給調整市場で複合商品の約定が成立</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 973732,
-      "title": "パワーエックスなど、太陽光発電所2カ所に併設する蓄電システムを受注 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KNGFKbFIxNndmekFkcFlPeEtfZFB6eV95TVYxb2NxeWtJa1l0eWFZUURMMFlKMXhGakttdkFDZjNsUkFQU19Z?oc=5",
-      "published": "Thu, 17 Dec 2026 02:00:03 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KNGFKbFIxNndmekFkcFlPeEtfZFB6eV95TVYxb2NxeWtJa1l0eWFZUURMMFlKMXhGakttdkFDZjNsUkFQU19Z?oc=5\" target=\"_blank\">パワーエックスなど、太陽光発電所2カ所に併設する蓄電システムを受注</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 825319,
-      "title": "第一生命保険などの実証が新エネ大賞の審査委員長特別賞を受賞 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JQVhtR0JGX054bFVSMU9OWmNxYjJjVUVBRk52R1g0aWtrWHZqQjNJVTRWR1ZSNlF5MllNeFQ5QS1ZY0VYWlU0?oc=5",
-      "published": "Thu, 17 Dec 2026 04:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JQVhtR0JGX054bFVSMU9OWmNxYjJjVUVBRk52R1g0aWtrWHZqQjNJVTRWR1ZSNlF5MllNeFQ5QS1ZY0VYWlU0?oc=5\" target=\"_blank\">第一生命保険などの実証が新エネ大賞の審査委員長特別賞を受賞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 796450,
-      "title": "Shizen Connect、ローカルEMSの連携先を合計9社に拡大 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GN0dLbDRUR2VDTTJDTk1oeU1WcnV0elBaemt5X2phUEdlQTBZaHVkdzY3QldmV0MtZHE3SHNYcUVHX0hBQmE0?oc=5",
-      "published": "Thu, 17 Dec 2026 01:00:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GN0dLbDRUR2VDTTJDTk1oeU1WcnV0elBaemt5X2phUEdlQTBZaHVkdzY3QldmV0MtZHE3SHNYcUVHX0hBQmE0?oc=5\" target=\"_blank\">Shizen Connect、ローカルEMSの連携先を合計9社に拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 942365,
-      "title": "Shizen Connect、ローカルEMSメーカー5社と新たにパートナー契約を締結 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CTkMybTdOamdLVmRXdFJhRG5vY01fZkt4cW9KaEg1dHpYdWFNNVFKR0d5UmpNeTdJVW5JN0JCWVhGZkNCQ292X2drcy15RVpNWUNyU3Vob0l4cVZaWHFmcGZ2N3VYWGd4?oc=5",
-      "published": "Thu, 17 Dec 2026 03:21:26 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CTkMybTdOamdLVmRXdFJhRG5vY01fZkt4cW9KaEg1dHpYdWFNNVFKR0d5UmpNeTdJVW5JN0JCWVhGZkNCQ292X2drcy15RVpNWUNyU3Vob0l4cVZaWHFmcGZ2N3VYWGd4?oc=5\" target=\"_blank\">Shizen Connect、ローカルEMSメーカー5社と新たにパートナー契約を締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 926155,
-      "title": "自社保有の系統用蓄電所稼働開始に合わせて、ご契約者様向けの「完成見学会」を実施！ - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FYTRLRVI2WE5acE1kUEtBel91Tmdmc3pYWlZPTk9WSmxLZ3YzdFNVSFVQWGpZMDI3YVU3ci1KUl9HYk5UcUxBWXNKelZCV0pzaVI0NEhuUjJJNUJCcE0zRm00dXJDZG1pNGRDWV9uSENRU0Z2?oc=5",
-      "published": "Thu, 17 Dec 2026 03:15:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1FYTRLRVI2WE5acE1kUEtBel91Tmdmc3pYWlZPTk9WSmxLZ3YzdFNVSFVQWGpZMDI3YVU3ci1KUl9HYk5UcUxBWXNKelZCV0pzaVI0NEhuUjJJNUJCcE0zRm00dXJDZG1pNGRDWV9uSENRU0Z2?oc=5\" target=\"_blank\">自社保有の系統用蓄電所稼働開始に合わせて、ご契約者様向けの「完成見学会」を実施！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 208364,
-      "title": "ライジングコーポレーションが兵庫の蓄電所を稼働、契約者に設備を公開 - とれまがニュース",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxZFRHdGhzSG1NM09FNlpFTU9lWEpVclBvamhzbUR2M0JGV3plVm9oR3VyMFNWRzlacjJ1RXRBOVhDOVBhTHo5bHNtUGFwYnU3NkVUendLQm1CVzFJOVcwS2FkRzVIdw?oc=5",
-      "published": "Thu, 17 Dec 2026 03:19:54 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxZFRHdGhzSG1NM09FNlpFTU9lWEpVclBvamhzbUR2M0JGV3plVm9oR3VyMFNWRzlacjJ1RXRBOVhDOVBhTHo5bHNtUGFwYnU3NkVUendLQm1CVzFJOVcwS2FkRzVIdw?oc=5\" target=\"_blank\">ライジングコーポレーションが兵庫の蓄電所を稼働、契約者に設備を公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">とれまがニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 724528,
-      "title": "TAOKE ENERGY、三重県四日市市の2MW系統用蓄電所の系統連系を完了 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81a2UtclBybXRYNklvanB6anc4NkdkdEZTMFpobDVfNHl1ZFpVOGxHYkk4ZHB6b3paQ0EzSkdjRFJiQ0JLWng4UHJqQTh4cXVrYVo4dTEzbU50Y2E3Q1BJLVM2ZVY0VEZ0aHc?oc=5",
-      "published": "Thu, 17 Dec 2026 07:20:13 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE81a2UtclBybXRYNklvanB6anc4NkdkdEZTMFpobDVfNHl1ZFpVOGxHYkk4ZHB6b3paQ0EzSkdjRFJiQ0JLWng4UHJqQTh4cXVrYVo4dTEzbU50Y2E3Q1BJLVM2ZVY0VEZ0aHc?oc=5\" target=\"_blank\">TAOKE ENERGY、三重県四日市市の2MW系統用蓄電所の系統連系を完了</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 275313,
-      "title": "蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1akF2T3RBUkZ3Y2xIcEtPWEUtaDdCa2V1Ylg3LUZLU2dQcjg4V01JUW1CZmZzOTN5ckNjQWw4cmtUSDFTV1VRaEoyc3ZjMm1mbmoyWWdzZlB4OEpFRC1UM3h6bkw0ZGZmbUhmY1RDR1p1Zw?oc=5",
-      "published": "Thu, 17 Dec 2026 13:10:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFB1akF2T3RBUkZ3Y2xIcEtPWEUtaDdCa2V1Ylg3LUZLU2dQcjg4V01JUW1CZmZzOTN5ckNjQWw4cmtUSDFTV1VRaEoyc3ZjMm1mbmoyWWdzZlB4OEpFRC1UM3h6bkw0ZGZmbUhmY1RDR1p1Zw?oc=5\" target=\"_blank\">蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 722731,
-      "title": "【想定年利30％・運用期間 約7ヶ月】系統連系の承諾を受けた接続権を引き継ぎ蓄電所を開発『鹿児島県湧水町 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZnVrcncydzN6ODBzcU95eG5qekpPZUN2MVVDRjhoRWdpNWptM3JmdjM4cTRwdGZqWk9lZjJGakhqelRUTlJIWF9oUkFONzJlc3AzX2JMT2s2eWRSVlJmVzd4REhTTTBz?oc=5",
-      "published": "Thu, 17 Dec 2026 00:21:30 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZnVrcncydzN6ODBzcU95eG5qekpPZUN2MVVDRjhoRWdpNWptM3JmdjM4cTRwdGZqWk9lZjJGakhqelRUTlJIWF9oUkFONzJlc3AzX2JMT2s2eWRSVlJmVzd4REhTTTBz?oc=5\" target=\"_blank\">【想定年利30％・運用期間 約7ヶ月】系統連系の承諾を受けた接続権を引き継ぎ蓄電所を開発『鹿児島県湧水町</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 509043,
-      "title": "TAOKE ENERGY、JALCOホールディングスとの系統用蓄電所事業における協業を拡大 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtaGNSak40WEZGdHRkTFNNM3VNaWpqeDVtdHRjdF9IejQ3SFRyel8xNkM2Qk9Mc3RDQ0toaXlnUWh0ekZYNGg1czhDcEZpUndmQkhWdTZGY0FoV2h0LWpmcExRd29DVDBTaUdqV3dYY2Zjdw?oc=5",
-      "published": "Thu, 17 Dec 2026 04:46:21 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBtaGNSak40WEZGdHRkTFNNM3VNaWpqeDVtdHRjdF9IejQ3SFRyel8xNkM2Qk9Mc3RDQ0toaXlnUWh0ekZYNGg1czhDcEZpUndmQkhWdTZGY0FoV2h0LWpmcExRd29DVDBTaUdqV3dYY2Zjdw?oc=5\" target=\"_blank\">TAOKE ENERGY、JALCOホールディングスとの系統用蓄電所事業における協業を拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 898808,
-      "title": "TAOKE ENERGY、三重県四日市市の2MW系統用蓄電所の系統連系を完了 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Vb3A5ZG9VMkxIbS1QeWxTUUxvUjJpWGxmUGlMOEV2ZXlnUWZpeVVDd01PNGJBemtIZG44LWR4M2NySDhyekE1RWozeldkaXNIZVBoTEpFTm5yb0tRcGc5bDlxcHlRMnFNOTZmc0lHWEdPZw?oc=5",
-      "published": "Thu, 17 Dec 2026 07:20:13 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5Vb3A5ZG9VMkxIbS1QeWxTUUxvUjJpWGxmUGlMOEV2ZXlnUWZpeVVDd01PNGJBemtIZG44LWR4M2NySDhyekE1RWozeldkaXNIZVBoTEpFTm5yb0tRcGc5bDlxcHlRMnFNOTZmc0lHWEdPZw?oc=5\" target=\"_blank\">TAOKE ENERGY、三重県四日市市の2MW系統用蓄電所の系統連系を完了</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 884078,
-      "title": "系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtSVhCeDUtc3ZrdjhuRF9ka2h5bVo3dHRHdi1ncnM5SW5JSWFjODZHNERtTkdUNUgxZnNUbWcwa1U1YzdHUEFYLUUtQWxRN1VZcEpqeg?oc=5",
-      "published": "Thu, 17 Dec 2026 06:15:27 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtSVhCeDUtc3ZrdjhuRF9ka2h5bVo3dHRHdi1ncnM5SW5JSWFjODZHNERtTkdUNUgxZnNUbWcwa1U1YzdHUEFYLUUtQWxRN1VZcEpqeg?oc=5\" target=\"_blank\">系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 621642,
-      "title": "JALCOホールディングス、栃木県大田原市の特別高圧蓄電所事業への出資でTAOKE ENERGYと合意 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDR04xNElfSV9NUWNEWXZrQk52ZnVvUExaRkI1YldUeE1CU0lnbzdESGZiaUdnVGZsM0E1NlV1MnhadDgzcjNYQVNISmxSWUJlRnN3eURRUy1SYldpSllMNmc2LWdUU0c1Y1ZqNXBFVGRMQQ?oc=5",
-      "published": "Wed, 16 Dec 2026 15:40:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBDR04xNElfSV9NUWNEWXZrQk52ZnVvUExaRkI1YldUeE1CU0lnbzdESGZiaUdnVGZsM0E1NlV1MnhadDgzcjNYQVNISmxSWUJlRnN3eURRUy1SYldpSllMNmc2LWdUU0c1Y1ZqNXBFVGRMQQ?oc=5\" target=\"_blank\">JALCOホールディングス、栃木県大田原市の特別高圧蓄電所事業への出資でTAOKE ENERGYと合意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 821799,
-      "title": "サステナブルホールディングス、MIRAIを吸収合併し「MIRAI X holdings」に社名変更。第二創業として売上高1,000億円を目指す - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LR0J1dzdhcGI4NzdfTnA1VXJwb1BjZ1JyekdHNUViTFRKbFJZTktqemdiVTVhZTNyYVJYUW1hWnZSS3czaGJveGZBc1Q5MVI0ZmtUaHEtMVQyNlVwYURUa3RyUlcxN3ZURnRaNTE3Y0ZnZw?oc=5",
-      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1LR0J1dzdhcGI4NzdfTnA1VXJwb1BjZ1JyekdHNUViTFRKbFJZTktqemdiVTVhZTNyYVJYUW1hWnZSS3czaGJveGZBc1Q5MVI0ZmtUaHEtMVQyNlVwYURUa3RyUlcxN3ZURnRaNTE3Y0ZnZw?oc=5\" target=\"_blank\">サステナブルホールディングス、MIRAIを吸収合併し「MIRAI X holdings」に社名変更。第二創業として売上高1,000億円を目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 301477,
-      "title": "TAOKE ENERGY、大田原の特別高圧蓄電所でJALCOと合意 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1peWdacXd1d0h1ZzdmbmJlcEhsVEQ3dGRYa1M3eDJSMUVnS3hKVVVLUHBOZHpfZ0FQckVwMzBYVl9nNnQ1RU9J?oc=5",
-      "published": "Thu, 17 Dec 2026 04:46:21 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1peWdacXd1d0h1ZzdmbmJlcEhsVEQ3dGRYa1M3eDJSMUVnS3hKVVVLUHBOZHpfZ0FQckVwMzBYVl9nNnQ1RU9J?oc=5\" target=\"_blank\">TAOKE ENERGY、大田原の特別高圧蓄電所でJALCOと合意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 731413,
-      "title": "PJM、AIデータセンター需要の高まりを受け、容量オークションの延期を提案 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkFkakFrMGowYWpodlhOdEQwVXU4NDdKeGc4WHVDeTBLZFNjN2Vha2hnZUhNRWUxbUMzLTJEZlVUQXAxZVVWN2RxVmdkcmxfTGhDMzc1UjZObjdRRnBEOWJvbFhSMzRvMG9icllmLVNOc2pURzh3SVZ3dEZJMkczRUlfRGt2UVFYTXM2dk12bk9FT1Z3?oc=5",
-      "published": "Thu, 17 Dec 2026 06:13:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkFkakFrMGowYWpodlhOdEQwVXU4NDdKeGc4WHVDeTBLZFNjN2Vha2hnZUhNRWUxbUMzLTJEZlVUQXAxZVVWN2RxVmdkcmxfTGhDMzc1UjZObjdRRnBEOWJvbFhSMzRvMG9icllmLVNOc2pURzh3SVZ3dEZJMkczRUlfRGt2UVFYTXM2dk12bk9FT1Z3?oc=5\" target=\"_blank\">PJM、AIデータセンター需要の高まりを受け、容量オークションの延期を提案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unite.AI</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 980304,
-      "title": "強制撹拌ミキサー市場の規模、シェア、および成長分析：ミキサータイプ別、容量別、用途別、エンドユーザー別、モビリティ別、地域別 - 業界予測、2026年～2033年 - Newscast.jp",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RZmIwc3YyRG03WGxieHdXaERWQnpINlJGTGRzaTZHTUU0aERZQ3hHWVNZRGRFOVhxZTQzQXN2M0tycHFXUFM3Vm5mbmNJbjg?oc=5",
-      "published": "Thu, 17 Dec 2026 04:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RZmIwc3YyRG03WGxieHdXaERWQnpINlJGTGRzaTZHTUU0aERZQ3hHWVNZRGRFOVhxZTQzQXN2M0tycHFXUFM3Vm5mbmNJbjg?oc=5\" target=\"_blank\">強制撹拌ミキサー市場の規模、シェア、および成長分析：ミキサータイプ別、容量別、用途別、エンドユーザー別、モビリティ別、地域別 - 業界予測、2026年～2033年</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newscast.jp</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 823587,
-      "title": "ストレージ・アセットマネジメント、下関第二蓄電所の接続権ファンドを募集 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56NktobVJreGhnQUlVc2dKYTlBMHlqSEVONVRjWW9hb0lTSTJNOEZ6dXRvTWJnYW5kWFlDOG9KMW1mT0gtakhv?oc=5",
-      "published": "Thu, 17 Dec 2026 01:30:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE56NktobVJreGhnQUlVc2dKYTlBMHlqSEVONVRjWW9hb0lTSTJNOEZ6dXRvTWJnYW5kWFlDOG9KMW1mT0gtakhv?oc=5\" target=\"_blank\">ストレージ・アセットマネジメント、下関第二蓄電所の接続権ファンドを募集</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "id": 225309,
+      "title": "スターシーズ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YMmw1WWlpeDI4dUFKRDc0alMwYmNPaDljcGVGSWhxV1BpUDdRaDdMUG1abnpKRXlBT2ZXeFhvR3g4X0xyN0NTQV8ycVpRSmtrN0RrYUk4MGx1UDc3dnE0OGxkRnBzajNnVWc?oc=5",
+      "published": "Fri, 18 Dec 2026 05:50:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5YMmw1WWlpeDI4dUFKRDc0alMwYmNPaDljcGVGSWhxV1BpUDdRaDdMUG1abnpKRXlBT2ZXeFhvR3g4X0xyN0NTQV8ycVpRSmtrN0RrYUk4MGx1UDc3dnE0OGxkRnBzajNnVWc?oc=5\" target=\"_blank\">スターシーズ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
@@ -435,65 +102,227 @@
       "source_type": "rss"
     },
     {
-      "id": 849467,
+      "id": 743921,
+      "title": "ヤンゴンのEVバス充電施設、太陽光発電と蓄電池を活用へ – ミャンマー最新ニュース・情報誌 - MYANMAR JAPON",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sZmxZWUhmWnVtNVNOQ0JDU1ZwUC14bEh6QlBKeThncGRxV0EtWGZ0aFhtXzE4eVVoX3dxTWVwTGxoQW1aSnVGOVM4QW5RRXFFWW4xcWxvbnJyTUdiY0JvbG9wYWQ3ejg?oc=5",
+      "published": "Fri, 18 Dec 2026 04:39:54 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sZmxZWUhmWnVtNVNOQ0JDU1ZwUC14bEh6QlBKeThncGRxV0EtWGZ0aFhtXzE4eVVoX3dxTWVwTGxoQW1aSnVGOVM4QW5RRXFFWW4xcWxvbnJyTUdiY0JvbG9wYWQ3ejg?oc=5\" target=\"_blank\">ヤンゴンのEVバス充電施設、太陽光発電と蓄電池を活用へ – ミャンマー最新ニュース・情報誌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MYANMAR JAPON</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 922368,
+      "title": "蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした - 時事ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oSGhpY3ROZlZtM01BMkplMFM4cW83VXV1U3ZJVUNfaTVwdTU0MmFsZHNISVVhamVXMWlsaXdHTzhmV1ZJejNiTXdvTTE3TU1tb2hnZnpnRXh6VXdOY040NVpfYUllSnRuZy1J?oc=5",
+      "published": "Thu, 17 Dec 2026 19:10:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9oSGhpY3ROZlZtM01BMkplMFM4cW83VXV1U3ZJVUNfaTVwdTU0MmFsZHNISVVhamVXMWlsaXdHTzhmV1ZJejNiTXdvTTE3TU1tb2hnZnpnRXh6VXdOY040NVpfYUllSnRuZy1J?oc=5\" target=\"_blank\">蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 510439,
+      "title": "系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KS05Oc2ZLOFhyVTVMRWpvSk91YUl4bGtlT0phdTlJZXVMZzhUOFZBZGlHRHNGLVZsd1RYTEVvTk5OSld3OFJNcUxDeFhkcDZRMHVZcEd4YzZfR0MtNGJlcFotRzdta1ZKQnAyeC1BZy1OZw?oc=5",
+      "published": "Fri, 18 Dec 2026 12:10:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1KS05Oc2ZLOFhyVTVMRWpvSk91YUl4bGtlT0phdTlJZXVMZzhUOFZBZGlHRHNGLVZsd1RYTEVvTk5OSld3OFJNcUxDeFhkcDZRMHVZcEd4YzZfR0MtNGJlcFotRzdta1ZKQnAyeC1BZy1OZw?oc=5\" target=\"_blank\">系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 145855,
+      "title": "【受託】キナンの太陽光発電所２案件のFIP転併設蓄電池の最適運用業務 - Excite エキサイト",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmLXhxQkw2bl96RW1MaTBtNlFUN2RzdEZVamFMY21sSVJqTlF4WW1oeC14cUNJUW9GNjJ5TENJX05Udk9GeHFYVThtLXZGMDcySExGbkx0blhlMjNaOHhYSzJMQ095dExPSk96aXFyRm5NV3Fz?oc=5",
+      "published": "Thu, 17 Dec 2026 20:10:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBmLXhxQkw2bl96RW1MaTBtNlFUN2RzdEZVamFMY21sSVJqTlF4WW1oeC14cUNJUW9GNjJ5TENJX05Udk9GeHFYVThtLXZGMDcySExGbkx0blhlMjNaOHhYSzJMQ095dExPSk96aXFyRm5NV3Fz?oc=5\" target=\"_blank\">【受託】キナンの太陽光発電所２案件のFIP転併設蓄電池の最適運用業務</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 552899,
+      "title": "大ガス、蓄電池で新事業 点検ドローン市場に投入 - 北海道新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekJqRTlDWk1sY2JKeEgtQ3lwanN3REhuRndDbnZwRGtsblprUzFONE5iWWVfazBvSWpOM1pWMVlVVnFCOFBRbFpOSlhvNzlsZ3ZnOWRNdWlCY1pJcFlhc3hsR2g5Tk82YjdnMkE0ZmZfUWJ0NHNNUHphNzExSnVYa041RkIyZlRj?oc=5",
+      "published": "Fri, 18 Dec 2026 09:14:42 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekJqRTlDWk1sY2JKeEgtQ3lwanN3REhuRndDbnZwRGtsblprUzFONE5iWWVfazBvSWpOM1pWMVlVVnFCOFBRbFpOSlhvNzlsZ3ZnOWRNdWlCY1pJcFlhc3hsR2g5Tk82YjdnMkE0ZmZfUWJ0NHNNUHphNzExSnVYa041RkIyZlRj?oc=5\" target=\"_blank\">大ガス、蓄電池で新事業 点検ドローン市場に投入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 680020,
       "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrTnMwTGNsZzBBWnBHekE3Ylo3ZnphLTU1TG0zTDF5OERoWmJ1SFh0MXltS3pFUHk1NWlpcVd1X1NOV2VWQjl3blE4em9pZXZRWGRiYTdDSjVORFJCOFNLOEZsLUVxcm9BYmVNOTk1SmhlUVpPc0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtMG5UNUZnZ1JneHJuYlhVbHpVejRqNDVtRnZtQVltV2dCUUV2MWZUc052WWlUMkxuZlFaZzBPSlN0alVtMnhBWWM1Ul9aWjc4UG1rcQ?oc=5",
       "published": "Thu, 17 Dec 2026 20:00:29 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBrTnMwTGNsZzBBWnBHekE3Ylo3ZnphLTU1TG0zTDF5OERoWmJ1SFh0MXltS3pFUHk1NWlpcVd1X1NOV2VWQjl3blE4em9pZXZRWGRiYTdDSjVORFJCOFNLOEZsLUVxcm9BYmVNOTk1SmhlUVpPc0E?oc=5\" target=\"_blank\">系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtMG5UNUZnZ1JneHJuYlhVbHpVejRqNDVtRnZtQVltV2dCUUV2MWZUc052WWlUMkxuZlFaZzBPSlN0alVtMnhBWWM1Ul9aWjc4UG1rcQ?oc=5\" target=\"_blank\">系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 238858,
-      "title": "大規模蓄電所向けラインナップ拡充 新型蓄電池や周辺装置を開発 販売強化狙いにパワーエックス - 山陽新聞",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QZ0NnSGxCbUlGd3ZvOUtWYklUS0hXNU1tMDZPSlJrN1VOdV9WUVF1M3hrLXdMNjRWM2c3dWY0N0pkaS1Bd1hCbHhsbmxoU0s4T3gySExVYWVINnN0X2htNkZzTFlMeFV6M3BOS1pfWQ?oc=5",
-      "published": "Thu, 17 Dec 2026 02:38:33 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5QZ0NnSGxCbUlGd3ZvOUtWYklUS0hXNU1tMDZPSlJrN1VOdV9WUVF1M3hrLXdMNjRWM2c3dWY0N0pkaS1Bd1hCbHhsbmxoU0s4T3gySExVYWVINnN0X2htNkZzTFlMeFV6M3BOS1pfWQ?oc=5\" target=\"_blank\">大規模蓄電所向けラインナップ拡充 新型蓄電池や周辺装置を開発 販売強化狙いにパワーエックス</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+      "id": 426669,
+      "title": "Fit Founder、日本エネルギー総合システムの北海道007蓄電所 プロジェクトを支援 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zWHdQS1JRXzFVTW0ydjVCLXRMd1ZSaWV4N05TVkdDam5EOHBIeVRNWUdrejlDa2NfeWJCSk11RTJ1R1pNUTlxalk3Umc0Zy1OQ3NWQ196d0p2ZFU?oc=5",
+      "published": "Thu, 17 Dec 2026 16:43:55 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zWHdQS1JRXzFVTW0ydjVCLXRMd1ZSaWV4N05TVkdDam5EOHBIeVRNWUdrejlDa2NfeWJCSk11RTJ1R1pNUTlxalk3Umc0Zy1OQ3NWQ196d0p2ZFU?oc=5\" target=\"_blank\">Fit Founder、日本エネルギー総合システムの北海道007蓄電所 プロジェクトを支援</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 466505,
+      "id": 891098,
+      "title": "JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tR21KYjR2TVh5bWtqYTk1OUdqYlBUdDQzZUlJSHA1TUVMd2IxOGNTcDBiMW1XSXFfNHNycGlJQUY3TWVKSGtveHg2Ulk1eFhCeEJCOGVrcG5INXZsWjNBd2M4OHc2YzVCalFBVUUyNmd6QQ?oc=5",
+      "published": "Thu, 17 Dec 2026 15:45:23 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5tR21KYjR2TVh5bWtqYTk1OUdqYlBUdDQzZUlJSHA1TUVMd2IxOGNTcDBiMW1XSXFfNHNycGlJQUY3TWVKSGtveHg2Ulk1eFhCeEJCOGVrcG5INXZsWjNBd2M4OHc2YzVCalFBVUUyNmd6QQ?oc=5\" target=\"_blank\">JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 764025,
       "title": "系統用蓄電池を活用した需給調整市場における複合商品の約定について - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YU0dkUWdMUUJGVEloZk1pR1pWNm55cDAyZ2lfdjFGb1psVzdwMmZKM3BQT3JOVnJrTFRoemM3YXhWNW1PV0J4a0VPS05Rczd2bXQ2OWk4cjdyQ1BTY0o4dHBIRXlBR0RSRmRTU1JkRDVMU3VWRGxzVw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lR25rNGNjRGlsa0hjeUtmSmZ4Y3ZGTy1uUDV3OVpLaGEtV1k4T1Y1NEpCRThJanZkWXl4WmJJdmR3dE1CQ181YmwyVEd5TGNkaGgteg?oc=5",
       "published": "Thu, 17 Dec 2026 17:30:18 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1YU0dkUWdMUUJGVEloZk1pR1pWNm55cDAyZ2lfdjFGb1psVzdwMmZKM3BQT3JOVnJrTFRoemM3YXhWNW1PV0J4a0VPS05Rczd2bXQ2OWk4cjdyQ1BTY0o4dHBIRXlBR0RSRmRTU1JkRDVMU3VWRGxzVw?oc=5\" target=\"_blank\">系統用蓄電池を活用した需給調整市場における複合商品の約定について</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lR25rNGNjRGlsa0hjeUtmSmZ4Y3ZGTy1uUDV3OVpLaGEtV1k4T1Y1NEpCRThJanZkWXl4WmJJdmR3dE1CQ181YmwyVEd5TGNkaGgteg?oc=5\" target=\"_blank\">系統用蓄電池を活用した需給調整市場における複合商品の約定について</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 207346,
-      "title": "クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞 - 秋田魁新報電子版",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtX29EWlprSG9jek90d3lmakMxZUZDNlZQWHZHZHowc1BEM3JZZ0VaQ3hZVlF1eEZySHRlbFktVF9DNkhnbnBpNnUtczdMSVJaZVd6TG9RTGlWNlZUd2RHcFR3?oc=5",
-      "published": "Thu, 17 Dec 2026 04:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtX29EWlprSG9jek90d3lmakMxZUZDNlZQWHZHZHowc1BEM3JZZ0VaQ3hZVlF1eEZySHRlbFktVF9DNkhnbnBpNnUtczdMSVJaZVd6TG9RTGlWNlZUd2RHcFR3?oc=5\" target=\"_blank\">クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">秋田魁新報電子版</font>",
+      "id": 807568,
+      "title": "Bluefield Energyとスターシーズ、GPU併設蓄電池を共同開発へ - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GTU9oVlgzdkJ0ZDlicmZTVFlYSGJYUlV4YjBtd19BcnFNejhmLVphNnRPcHg4OUpZdlV4WC1LZk5tRm5UY1dz?oc=5",
+      "published": "Fri, 18 Dec 2026 10:00:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GTU9oVlgzdkJ0ZDlicmZTVFlYSGJYUlV4YjBtd19BcnFNejhmLVphNnRPcHg4OUpZdlV4WC1LZk5tRm5UY1dz?oc=5\" target=\"_blank\">Bluefield Energyとスターシーズ、GPU併設蓄電池を共同開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 472267,
-      "title": "クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞 - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xSnluWFZ6X2pHMFZweEZ5LU5wMkhLQ3RIdW80Y2JXV09QWS1TRENYRVgzSk1zQjlXVkJ4UTlabUpXeTNWb2FreWJ1bGtXcV9wZHkzajVFdEd2WDlyZXc2UVh3?oc=5",
-      "published": "Thu, 17 Dec 2026 04:00:00 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xSnluWFZ6X2pHMFZweEZ5LU5wMkhLQ3RIdW80Y2JXV09QWS1TRENYRVgzSk1zQjlXVkJ4UTlabUpXeTNWb2FreWJ1bGtXcV9wZHkzajVFdEd2WDlyZXc2UVh3?oc=5\" target=\"_blank\">クリーンエナジーコネクト、第一生命・東邦銀行との蓄電池実証で「新エネ大賞」審査委員長特別賞を受賞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
+      "id": 796686,
+      "title": "系統用蓄電池の冷却方式を解説するウェビナー、2027年2月上旬に開催予定 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XVHRBRHZkMXFXeWdRY3Jxb211dkJyeEZxdFIyTUFxY25tVFJ4dlVJMzRRb1ZxQ0M5QWthemVYU3k4dndLNHVZ?oc=5",
+      "published": "Fri, 18 Dec 2026 09:00:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XVHRBRHZkMXFXeWdRY3Jxb211dkJyeEZxdFIyTUFxY25tVFJ4dlVJMzRRb1ZxQ0M5QWthemVYU3k4dndLNHVZ?oc=5\" target=\"_blank\">系統用蓄電池の冷却方式を解説するウェビナー、2027年2月上旬に開催予定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 50214,
-      "title": "【受託】キナンの太陽光発電所２案件のFIP転併設蓄電池の最適運用業務 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBbTJqN0xfWEpqeEYyVHh2VXlVZHhULURWNThkNEpjTDVDUklSb2hNc3NPVC03aWNyZjRIVTdKYUs5MFV1UHAzeWoxSklaQVU0WFR5Rw?oc=5",
-      "published": "Thu, 17 Dec 2026 10:00:15 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBbTJqN0xfWEpqeEYyVHh2VXlVZHhULURWNThkNEpjTDVDUklSb2hNc3NPVC03aWNyZjRIVTdKYUs5MFV1UHAzeWoxSklaQVU0WFR5Rw?oc=5\" target=\"_blank\">【受託】キナンの太陽光発電所２案件のFIP転併設蓄電池の最適運用業務</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "id": 636459,
+      "title": "スターシーズ、Bluefield EnergyとGPU併設蓄電池を共同開発へ - ニュースメディアVOIX",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwdDVtWTlJZDh2V3FhLW93VnBEVmRmcF9SOEVHZW40UjdkdERJZlJ4cGhhOWtLSEZLWTQ1SDRvekVrR2drNkVOdkcxQVh0T20wS0tB?oc=5",
+      "published": "Fri, 18 Dec 2026 06:26:29 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwdDVtWTlJZDh2V3FhLW93VnBEVmRmcF9SOEVHZW40UjdkdERJZlJ4cGhhOWtLSEZLWTQ1SDRvekVrR2drNkVOdkcxQVh0T20wS0tB?oc=5\" target=\"_blank\">スターシーズ、Bluefield EnergyとGPU併設蓄電池を共同開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースメディアVOIX</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 473371,
-      "title": "系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jYkxqUWtrNFJKbW1HenQwbjczXzVZOXV0WE5HdmNQUF9qbG1nUldscXFBQlM4YWd4SVV6MnI5TXZjQ0ZEanFrdUdnR3UxMkV2c3paMEtpakxBWVVWYlFyYUZlaVE0VjNYTWc?oc=5",
-      "published": "Thu, 17 Dec 2026 01:30:02 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9jYkxqUWtrNFJKbW1HenQwbjczXzVZOXV0WE5HdmNQUF9qbG1nUldscXFBQlM4YWd4SVV6MnI5TXZjQ0ZEanFrdUdnR3UxMkV2c3paMEtpakxBWVVWYlFyYUZlaVE0VjNYTWc?oc=5\" target=\"_blank\">系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+      "id": 925839,
+      "title": "NanoFrontier、福島県「ふくしまベンチャーアワード2026」ファイナリストに選出 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00T3A5NkNxYlVRLXRYX0d6WHl5QmNoVlp0aFVkQmFqbDNsNnRQdlVqblE1N1JraUluMXRvZkFlelNkYjl6YndGN2R0X0pvS21jM2cwdUVtS2xQY1FMWXAxTV9jYi1qYmRBTlBMSDBqY3FXeHE0OXJuVjQ5SQ?oc=5",
+      "published": "Fri, 18 Dec 2026 02:00:35 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE00T3A5NkNxYlVRLXRYX0d6WHl5QmNoVlp0aFVkQmFqbDNsNnRQdlVqblE1N1JraUluMXRvZkFlelNkYjl6YndGN2R0X0pvS21jM2cwdUVtS2xQY1FMWXAxTV9jYi1qYmRBTlBMSDBqY3FXeHE0OXJuVjQ5SQ?oc=5\" target=\"_blank\">NanoFrontier、福島県「ふくしまベンチャーアワード2026」ファイナリストに選出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 247653,
+      "title": "リチウム電池の区分管理義務化＝火災相次ぎ、来年４月から―政府 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9udEFBU2xyRTBPa1ZERGtBdVlTWV9mY00tQXJ4SFJYMDgwY1hLU21WdnhQQWo1T1JMYXdQZkFZR1VRdlRoaWhNaHNvVU5ZdXRyZnJQSjlkS1RQaF9DRnZaOU84MXdkQdIBa0FVX3lxTE9wT1VVOF9VeTVDMU10TVJvd041cmpfRW9ZWGFidWZSdVpmeURWQzhoT0kteVlyVUloYXg5V1RRM3ZiNE0waE1fVjQwR3RnZ2QxTVptZ25oQXR0OGRsaUY5dkMwcHpvNG00LUJ3?oc=5",
+      "published": "Fri, 18 Dec 2026 02:38:05 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9udEFBU2xyRTBPa1ZERGtBdVlTWV9mY00tQXJ4SFJYMDgwY1hLU21WdnhQQWo1T1JMYXdQZkFZR1VRdlRoaWhNaHNvVU5ZdXRyZnJQSjlkS1RQaF9DRnZaOU84MXdkQdIBa0FVX3lxTE9wT1VVOF9VeTVDMU10TVJvd041cmpfRW9ZWGFidWZSdVpmeURWQzhoT0kteVlyVUloYXg5V1RRM3ZiNE0waE1fVjQwR3RnZ2QxTVptZ25oQXR0OGRsaUY5dkMwcHpvNG00LUJ3?oc=5\" target=\"_blank\">リチウム電池の区分管理義務化＝火災相次ぎ、来年４月から―政府</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 112330,
+      "title": "スターシーズ、Bluefield Energyと蓄電所のバリューアップで基本合意 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XVGhQTWdjZVJBM081UTU2ak9XcXVYV1Y4MlRiYnEyRmJDeUtMalBnMnVVVXR1NGpJdEp5WXpTQW1WY0FneXBR?oc=5",
+      "published": "Fri, 18 Dec 2026 06:21:03 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XVGhQTWdjZVJBM081UTU2ak9XcXVYV1Y4MlRiYnEyRmJDeUtMalBnMnVVVXR1NGpJdEp5WXpTQW1WY0FneXBR?oc=5\" target=\"_blank\">スターシーズ、Bluefield Energyと蓄電所のバリューアップで基本合意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 564881,
+      "title": "福島県内の低圧蓄電所、第1号が受電開始 4社が100カ所を計画 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDWkRDNm1vaXlFQ0xlS281OEV2VEZicjdsMTQzS0RsVXhfSEVUNkw5bGcwU3VCdVRaVHlPd3F6MnpmSVgxd3VF?oc=5",
+      "published": "Thu, 17 Dec 2026 22:06:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDWkRDNm1vaXlFQ0xlS281OEV2VEZicjdsMTQzS0RsVXhfSEVUNkw5bGcwU3VCdVRaVHlPd3F6MnpmSVgxd3VF?oc=5\" target=\"_blank\">福島県内の低圧蓄電所、第1号が受電開始 4社が100カ所を計画</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 495152,
+      "title": "【12/18発行】変遷する市場に挑め！BATTERY JOURNAL vol.02 - ソーラージャーナル",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4RHNiSmVFaUdTeElSU3NrQmxxTlBJNUVWT0ZmM1Z0VE9MXzR0anV4QnlNSmo2T3hhSF9TWWlHNV9FX3dlaUxZVjktWQ?oc=5",
+      "published": "Fri, 18 Dec 2026 03:08:55 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4RHNiSmVFaUdTeElSU3NrQmxxTlBJNUVWT0ZmM1Z0VE9MXzR0anV4QnlNSmo2T3hhSF9TWWlHNV9FX3dlaUxZVjktWQ?oc=5\" target=\"_blank\">【12/18発行】変遷する市場に挑め！BATTERY JOURNAL vol.02</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ソーラージャーナル</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 857818,
+      "title": "大田原市に50MWの特別高圧蓄電所、JALCOが最大70％出資 - ニュース - メガソーラービジネス plus - 日経BP",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85R0x4NmhqTlVYejR0MHc3MHMxM0ZEUnQ4N0hmMzdlWi1fcExXRzJRcmZ3aERrRDVZOEhVS1lzQ2pIUnB1bjhXZUN1Zll4UTdPdU81dnRhMjJ2N281ekdVR2llSlFEbzNRcjA0?oc=5",
+      "published": "Fri, 18 Dec 2026 01:51:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE85R0x4NmhqTlVYejR0MHc3MHMxM0ZEUnQ4N0hmMzdlWi1fcExXRzJRcmZ3aERrRDVZOEhVS1lzQ2pIUnB1bjhXZUN1Zll4UTdPdU81dnRhMjJ2N281ekdVR2llSlFEbzNRcjA0?oc=5\" target=\"_blank\">大田原市に50MWの特別高圧蓄電所、JALCOが最大70％出資 - ニュース - メガソーラービジネス plus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BP</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 366949,
+      "title": "東邦銀、PPA実証で新エネ大賞特別賞 オフィスビルの再エネ利用で - ニッキンONLINE",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUtXSVhRZEwyZXNIT3FqMGtsTjlOb0hZbmNjaFV6YXNQVWMwUUtRYms2amZWaFpybDJxVy1wY25ORnlMbXpxN2J1ZEV1VFdrdm9VTXVGMGIzc2I1WE9nV29vY09rZjBrN3BBLVV6SVItQ3R2R2dNNHJ1N2E2LWhqN0p6QUlkQlgzaTkzeXU4UTZXOHQyQTNMNkVvYWUzeVJ1dDJCaW9R?oc=5",
+      "published": "Fri, 18 Dec 2026 02:37:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUtXSVhRZEwyZXNIT3FqMGtsTjlOb0hZbmNjaFV6YXNQVWMwUUtRYms2amZWaFpybDJxVy1wY25ORnlMbXpxN2J1ZEV1VFdrdm9VTXVGMGIzc2I1WE9nV29vY09rZjBrN3BBLVV6SVItQ3R2R2dNNHJ1N2E2LWhqN0p6QUlkQlgzaTkzeXU4UTZXOHQyQTNMNkVvYWUzeVJ1dDJCaW9R?oc=5\" target=\"_blank\">東邦銀、PPA実証で新エネ大賞特別賞 オフィスビルの再エネ利用で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニッキンONLINE</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 787280,
+      "title": "「新エネ大賞」審査委員長特別賞を受賞 東邦銀行などの蓄電池実証:福島ニュース - 福島民友新聞社",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkYmgtUlg4MC1qNTVGaDRFYVYxejlmeExjUDZiSEpkWUNzd1pRMWt4ZmNiUGV4TlVkV1hnbDBrcHJHelRGSVdiLVNzTDBUaXBWRzIyOVZBaENXY3hKbU5fOFBNSGp3Nm5n?oc=5",
+      "published": "Thu, 17 Dec 2026 22:50:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkYmgtUlg4MC1qNTVGaDRFYVYxejlmeExjUDZiSEpkWUNzd1pRMWt4ZmNiUGV4TlVkV1hnbDBrcHJHelRGSVdiLVNzTDBUaXBWRzIyOVZBaENXY3hKbU5fOFBNSGp3Nm5n?oc=5\" target=\"_blank\">「新エネ大賞」審査委員長特別賞を受賞 東邦銀行などの蓄電池実証:福島ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">福島民友新聞社</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 91215,
+      "title": "グローアップ、「かせぐり」で投資促進税制の活用を支援 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14YnNkd29oZkhpQUk5R19rM2JwT3B2MVlQMG1WcEZNZzRubGVTcjBBT2ViU0NWR1RLd1VLY2FSUW5IdG10ZzU0?oc=5",
+      "published": "Fri, 18 Dec 2026 05:40:11 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE14YnNkd29oZkhpQUk5R19rM2JwT3B2MVlQMG1WcEZNZzRubGVTcjBBT2ViU0NWR1RLd1VLY2FSUW5IdG10ZzU0?oc=5\" target=\"_blank\">グローアップ、「かせぐり」で投資促進税制の活用を支援</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 709988,
+      "title": "クラダシ、系統用蓄電所6基の匿名組合に出資へ - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pMVlOVDV1UWMzX251UG96X29zNVdnNTNtQkpGNDVhRXhib2JnN0F5WkpTVXE2N190R0NIZ1pSTTNucjRQTW5R?oc=5",
+      "published": "Fri, 18 Dec 2026 07:00:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pMVlOVDV1UWMzX251UG96X29zNVdnNTNtQkpGNDVhRXhib2JnN0F5WkpTVXE2N190R0NIZ1pSTTNucjRQTW5R?oc=5\" target=\"_blank\">クラダシ、系統用蓄電所6基の匿名組合に出資へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 588797,
+      "title": "RSアセットアドバイザーズとRUTILEA、東京都のデータセンターファンド運営候補に選定 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03UHFhYmwxZmlpTS1QY2ZvcHR3YXpHTmdqMXFrcVRwVDBka2RrOVVGcTZZWm8zSHJsMzlqTndpUEF0dGE4QWw4?oc=5",
+      "published": "Fri, 18 Dec 2026 06:00:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE03UHFhYmwxZmlpTS1QY2ZvcHR3YXpHTmdqMXFrcVRwVDBka2RrOVVGcTZZWm8zSHJsMzlqTndpUEF0dGE4QWw4?oc=5\" target=\"_blank\">RSアセットアドバイザーズとRUTILEA、東京都のデータセンターファンド運営候補に選定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 657052,
+      "title": "NanoFrontier、ふくしまベンチャーアワード2026のファイナリストに選出 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KTmZ2M3h2aE5YVEI2ekZhclB0OFliRFVWM05abHNEQWFnTkV4emhWOHlnaUt0eC1iTWttSWRveXRuXzFnZERJ?oc=5",
+      "published": "Fri, 18 Dec 2026 00:00:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KTmZ2M3h2aE5YVEI2ekZhclB0OFliRFVWM05abHNEQWFnTkV4emhWOHlnaUt0eC1iTWttSWRveXRuXzFnZERJ?oc=5\" target=\"_blank\">NanoFrontier、ふくしまベンチャーアワード2026のファイナリストに選出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 514019,
+      "title": "Silver Palaceの短命な帯電コア：入手場所・購入方法・必要なキャラクター - Wotpack.ru",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGNyVGQ3bFdfdGpDMm90U1NkOGdMXzEtQjVSckp5RmZkVTdzNFpjVXNpRDVkUmV4YXIxc1p1SWtXb3ozbWFtZ0ZCYVJ6elFiZ0MtVXZGRnFaXzlrSzBWSWlvTnRLSENRYk9GcjZubnNocll2czMxRmc1d0FMNVJleE1PTTlxUkN3QWE4a3FMYTdCX3p5QUdpQ3RUR2FrYTA?oc=5",
+      "published": "Fri, 18 Dec 2026 03:13:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGNyVGQ3bFdfdGpDMm90U1NkOGdMXzEtQjVSckp5RmZkVTdzNFpjVXNpRDVkUmV4YXIxc1p1SWtXb3ozbWFtZ0ZCYVJ6elFiZ0MtVXZGRnFaXzlrSzBWSWlvTnRLSENRYk9GcjZubnNocll2czMxRmc1d0FMNVJleE1PTTlxUkN3QWE4a3FMYTdCX3p5QUdpQ3RUR2FrYTA?oc=5\" target=\"_blank\">Silver Palaceの短命な帯電コア：入手場所・購入方法・必要なキャラクター</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wotpack.ru</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
@@ -507,29 +336,20 @@
       "source_type": "rss"
     },
     {
-      "id": 996822,
-      "title": "【想定年利30％・運用期間 約7ヶ月】系統連系の承諾を受けた接続権を引き継ぎ蓄電所を開発『鹿児島県湧水町 系統用蓄電所開発ファンド』12/16(水)募集開始 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDcGtfUlUtRENWd3VaZzQ5b1hqcFEwYlNCZk0wcHd1WUxaS3lMMWRFNks0cWVlcUNENTYyMHhBczZDSVJ5b1NWcDJGUWJEM1U1QmJJal9WWDNyZjg2SFo4bUl2NVZpWHlxazI2cFYzblBHUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 00:15:29 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBDcGtfUlUtRENWd3VaZzQ5b1hqcFEwYlNCZk0wcHd1WUxaS3lMMWRFNks0cWVlcUNENTYyMHhBczZDSVJ5b1NWcDJGUWJEM1U1QmJJal9WWDNyZjg2SFo4bUl2NVZpWHlxazI2cFYzblBHUQ?oc=5\" target=\"_blank\">【想定年利30％・運用期間 約7ヶ月】系統連系の承諾を受けた接続権を引き継ぎ蓄電所を開発『鹿児島県湧水町 系統用蓄電所開発ファンド』12/16(水)募集開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+      "id": 509515,
+      "title": "TAOKE ENERGY、三重県四日市市の2MW系統用蓄電所の系統連系を完了 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PdkVEQ2hRQThtOHk1bXBmYnNUaV9pZ0djMjRYWUpPVGNfbTMza1NMWnYzN1NzUUJET2NGTUItdUQzank1SlhiaE9LTk54bTUtcU1jc3RSdFVQSTdEU2pkMDJ2eU0yUVAzc0kzZlRnSQ?oc=5",
+      "published": "Thu, 17 Dec 2026 18:30:24 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5PdkVEQ2hRQThtOHk1bXBmYnNUaV9pZ0djMjRYWUpPVGNfbTMza1NMWnYzN1NzUUJET2NGTUItdUQzank1SlhiaE9LTk54bTUtcU1jc3RSdFVQSTdEU2pkMDJ2eU0yUVAzc0kzZlRnSQ?oc=5\" target=\"_blank\">TAOKE ENERGY、三重県四日市市の2MW系統用蓄電所の系統連系を完了</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 595561,
-      "title": "ミラリタ、鹿児島県湧水町で蓄電所を開発するファンドの募集を案内 - とれまがニュース",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhZGpfLXZXTTZHbEhjVjFzOXltOGYyVDIweU93aXk4VXpfYUNtdko0alhsVTJfQWpDa1praTZ5RzJCbi1YSXo1WmNlYld5dFRwd0RieWdGU1lkUmxGRmtqWjFqUzQxQQ?oc=5",
-      "published": "Thu, 17 Dec 2026 00:22:46 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhZGpfLXZXTTZHbEhjVjFzOXltOGYyVDIweU93aXk4VXpfYUNtdko0alhsVTJfQWpDa1praTZ5RzJCbi1YSXo1WmNlYld5dFRwd0RieWdGU1lkUmxGRmtqWjFqUzQxQQ?oc=5\" target=\"_blank\">ミラリタ、鹿児島県湧水町で蓄電所を開発するファンドの募集を案内</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">とれまがニュース</font>",
-      "site_name": "Googleニュース",
-      "source_type": "rss"
-    },
-    {
-      "id": 79991,
-      "title": "Shizen Connect、ローカルEMSメーカー5社と新たにパートナー契約を締結 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRdmhxZVhZTFpYeWZaNElQekwzNTdYUVdJU3ZHUU9rbEstcEZyQXg4TnZ6cjV6alRDY2NleFRRZkJXNWxHWUJPNmhxdHQxV3hBbHZXcGxzNlZVZ0VwY1VYZWdxNnpvUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 03:21:26 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRdmhxZVhZTFpYeWZaNElQekwzNTdYUVdJU3ZHUU9rbEstcEZyQXg4TnZ6cjV6alRDY2NleFRRZkJXNWxHWUJPNmhxdHQxV3hBbHZXcGxzNlZVZ0VwY1VYZWdxNnpvUQ?oc=5\" target=\"_blank\">Shizen Connect、ローカルEMSメーカー5社と新たにパートナー契約を締結</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "id": 592345,
+      "title": "NanoFrontier、福島県「ふくしまベンチャーアワード2026」ファイナリストに選出 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZNE9pOW9QZk0zb2ZEQ3N5bjZoLVVOWTdRcEp3Zy12Xzg1VWl1c2tYb3I4dnQzZ0hyLVRxQTcwSm5XdjVSaGFuX1draWJzQm9nYkw2TF8yX2ltX09vMHZYSmtuNlFXRlZGQkl5ZnZ3MEQzQQ?oc=5",
+      "published": "Fri, 18 Dec 2026 01:45:24 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1ZNE9pOW9QZk0zb2ZEQ3N5bjZoLVVOWTdRcEp3Zy12Xzg1VWl1c2tYb3I4dnQzZ0hyLVRxQTcwSm5XdjVSaGFuX1draWJzQm9nYkw2TF8yX2ltX09vMHZYSmtuNlFXRlZGQkl5ZnZ3MEQzQQ?oc=5\" target=\"_blank\">NanoFrontier、福島県「ふくしまベンチャーアワード2026」ファイナリストに選出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
@@ -543,38 +363,92 @@
       "source_type": "rss"
     },
     {
-      "id": 116653,
-      "title": "EVNNPCは、バッテリー式エネルギー貯蔵技術の応用における先駆者であり、ベトナム北部における電力供給能力の向上に貢献している。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmZZMzZWanVEbHlJcmRhZVRvZzVYdFA2djZqbi11M1h4UGx2RXBsaXdXNHZDS0U0dnZVUFpoRkc3cXdVeXJYNXVTdzBkTG5jX1pNM21laERLYkFpRW5NanVjMDhoZlJUdmFILVR1R2FGZk9oSE1vNTFrcFpvS1BWdTNvTElzTVhwSERiNGRCMFBIQm4tZ2U5dllFa3FzUHJSbHVWY29IcnFIYWN4OXB1cXNRMlo3a2x1VFlIa3drM0lfWnBJdmxoeFRGYw?oc=5",
-      "published": "Thu, 17 Dec 2026 11:16:38 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmZZMzZWanVEbHlJcmRhZVRvZzVYdFA2djZqbi11M1h4UGx2RXBsaXdXNHZDS0U0dnZVUFpoRkc3cXdVeXJYNXVTdzBkTG5jX1pNM21laERLYkFpRW5NanVjMDhoZlJUdmFILVR1R2FGZk9oSE1vNTFrcFpvS1BWdTNvTElzTVhwSERiNGRCMFBIQm4tZ2U5dllFa3FzUHJSbHVWY29IcnFIYWN4OXB1cXNRMlo3a2x1VFlIa3drM0lfWnBJdmxoeFRGYw?oc=5\" target=\"_blank\">EVNNPCは、バッテリー式エネルギー貯蔵技術の応用における先駆者であり、ベトナム北部における電力供給能力の向上に貢献している。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "id": 404060,
+      "title": "太陽光発電は北極圏へと広がりつつあり、送電と蓄電における課題が浮き彫りになっている。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkk4RE43NmdxTVdEZU9JZTc3M3hqMW1Qb25uRzBOYzA2d3NMQlhFU0tSUGppZXBUNTROczVyMFJ5NTNWVE5aT0REM0JDZHRWV0ExbGpSZU4tUG5rbG54UUpud1pWckFFcE0xTFB3MDVwTy1ZVV8wZk55SkVESUtjRnR0YUVycm91Ujl1cTdxYXRLd1E?oc=5",
+      "published": "Fri, 18 Dec 2026 07:03:34 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxObkk4RE43NmdxTVdEZU9JZTc3M3hqMW1Qb25uRzBOYzA2d3NMQlhFU0tSUGppZXBUNTROczVyMFJ5NTNWVE5aT0REM0JDZHRWV0ExbGpSZU4tUG5rbG54UUpud1pWckFFcE0xTFB3MDVwTy1ZVV8wZk55SkVESUtjRnR0YUVycm91Ujl1cTdxYXRLd1E?oc=5\" target=\"_blank\">太陽光発電は北極圏へと広がりつつあり、送電と蓄電における課題が浮き彫りになっている。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 327358,
+      "id": 66564,
+      "title": "NPSCは、成長のためにAIとデジタルトランスフォーメーションを活用している。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmxjUzB0MEpzNFc5cGVqeld6c3dWcEZtWUpxLXNnS2xiWkRuLXdzdmwwS0NKTUVHdHRubUdVWDNoLUxSdU1xSEp1ZmJJSVFYT2w0akdteS1OcnZubFBMTjFDYUMyNHVqWGhmTmI5V1BWUXNvblN3Z1FDUGNqOHNxTFVydlA?oc=5",
+      "published": "Fri, 18 Dec 2026 02:42:36 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmxjUzB0MEpzNFc5cGVqeld6c3dWcEZtWUpxLXNnS2xiWkRuLXdzdmwwS0NKTUVHdHRubUdVWDNoLUxSdU1xSEp1ZmJJSVFYT2w0akdteS1OcnZubFBMTjFDYUMyNHVqWGhmTmI5V1BWUXNvblN3Z1FDUGNqOHNxTFVydlA?oc=5\" target=\"_blank\">NPSCは、成長のためにAIとデジタルトランスフォーメーションを活用している。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 292849,
       "title": "サステナブルホールディングス、MIRAIを吸収合併し「MIRAI X holdings」に社名変更。第二創業として売上高1,000億円を目指す - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pRzlTbmRWTkdSenYtbkNoRW1kSk1sTndIRExoV21mdGZRRTdZMzhfRzNNbXU1ZkhfcDhMZ1BkenBrR01SYjFEeEF5M3NocWhMRFgzazR1NUtNS1hrQnRhUUswRTV2b3VHa0R0Y0RJaHZwcXZ3M1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEY3piNVl4WTZDN0tNemZsZENsNEl6dUNPaXBpY1hmUUxld3p6a1lreVR1aFhzVmc4ajhlbVp1M1pmaGxrUWZETFR3bElkNzVndFpTYw?oc=5",
       "published": "Thu, 17 Dec 2026 19:00:43 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5pRzlTbmRWTkdSenYtbkNoRW1kSk1sTndIRExoV21mdGZRRTdZMzhfRzNNbXU1ZkhfcDhMZ1BkenBrR01SYjFEeEF5M3NocWhMRFgzazR1NUtNS1hrQnRhUUswRTV2b3VHa0R0Y0RJaHZwcXZ3M1E?oc=5\" target=\"_blank\">サステナブルホールディングス、MIRAIを吸収合併し「MIRAI X holdings」に社名変更。第二創業として売上高1,000億円を目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEY3piNVl4WTZDN0tNemZsZENsNEl6dUNPaXBpY1hmUUxld3p6a1lreVR1aFhzVmc4ajhlbVp1M1pmaGxrUWZETFR3bElkNzVndFpTYw?oc=5\" target=\"_blank\">サステナブルホールディングス、MIRAIを吸収合併し「MIRAI X holdings」に社名変更。第二創業として売上高1,000億円を目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 417431,
-      "title": "EVNNPCは技術の活用を強化し、電力供給を積極的に確保している。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1g4dlB0eUt4dVQxbm5SZ0NadmhzUkJXNTZxcDVzQ1hMWXc5RE1iUWQtTV9ZSDFYdG1fMVF4a0xCOXNRbC1leksxeGxaNGl1dHJHYU9fazZ0WEhRQW1TWExvQWZrZHB0UlN4dnJlZ2lmS1FhbmNQd1VNSy1IVFNJZ2lNcXNQQXlMSVRmbW9tWHh3aGFpSUE?oc=5",
-      "published": "Thu, 17 Dec 2026 12:01:08 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1g4dlB0eUt4dVQxbm5SZ0NadmhzUkJXNTZxcDVzQ1hMWXc5RE1iUWQtTV9ZSDFYdG1fMVF4a0xCOXNRbC1leksxeGxaNGl1dHJHYU9fazZ0WEhRQW1TWExvQWZrZHB0UlN4dnJlZ2lmS1FhbmNQd1VNSy1IVFNJZ2lNcXNQQXlMSVRmbW9tWHh3aGFpSUE?oc=5\" target=\"_blank\">EVNNPCは技術の活用を強化し、電力供給を積極的に確保している。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "id": 226226,
+      "title": "電気の余裕が小さい時間、三次調整力②の買う量は約6割減 - Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5",
+      "published": "Fri, 18 Dec 2026 01:00:02 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5\" target=\"_blank\">電気の余裕が小さい時間、三次調整力②の買う量は約6割減</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     },
     {
-      "id": 583523,
-      "title": "自社保有の系統用蓄電所稼働開始に合わせて、ご契約者様向けの「完成見学会」を実施！ - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oZVBXbUY2VXNyWDdnSTRNRENsb1NXSEcyX2REdG04TUcybllUc1J0V1BaRUdFY0JMYzNnM1RKT3FNdExtNjV0Sk1Ra3dfSjk5R1RtRg?oc=5",
-      "published": "Thu, 17 Dec 2026 06:21:35 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oZVBXbUY2VXNyWDdnSTRNRENsb1NXSEcyX2REdG04TUcybllUc1J0V1BaRUdFY0JMYzNnM1RKT3FNdExtNjV0Sk1Ra3dfSjk5R1RtRg?oc=5\" target=\"_blank\">自社保有の系統用蓄電所稼働開始に合わせて、ご契約者様向けの「完成見学会」を実施！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+      "id": 597022,
+      "title": "プレスリリース：匿名組合出資に伴う子会社の異動に関するお知らせ（PR TIMES） - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ENHg3Y3pybl9OdkxpSE5fUTF2SExLcU5hMUFKOTI0S0k1QWdxTHEtODhSNGJTcmxxemxNV3BNcGMzWTd3S2NQb29qZDJ3WTgwNWQtbTRwbUN3azZQeHlTanFIQXRHRjV0?oc=5",
+      "published": "Fri, 18 Dec 2026 10:22:42 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ENHg3Y3pybl9OdkxpSE5fUTF2SExLcU5hMUFKOTI0S0k1QWdxTHEtODhSNGJTcmxxemxNV3BNcGMzWTd3S2NQb29qZDJ3WTgwNWQtbTRwbUN3azZQeHlTanFIQXRHRjV0?oc=5\" target=\"_blank\">プレスリリース：匿名組合出資に伴う子会社の異動に関するお知らせ（PR TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 948897,
+      "title": "パチンコ業界のJALCO、栃木県50MW特高蓄電所の70％を出資 - 環境ビジネスオンライン",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05MllOLUpJdS1pYjgwSHJ0MUtqQTNSRFZnU3p0OGF6cjJTd1lkYUhFeERRaFZlMXA1ME1RV0FzX3R1aTMwT3FNeXZ2YmVXLTBRNHQ2VHQ2Q2JTUU1YVENtTGZjTzJTOU9nSGNuNjZZcmpfMmVjek9Vc0M2MVE?oc=5",
+      "published": "Fri, 18 Dec 2026 06:19:21 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE05MllOLUpJdS1pYjgwSHJ0MUtqQTNSRFZnU3p0OGF6cjJTd1lkYUhFeERRaFZlMXA1ME1RV0FzX3R1aTMwT3FNeXZ2YmVXLTBRNHQ2VHQ2Q2JTUU1YVENtTGZjTzJTOU9nSGNuNjZZcmpfMmVjek9Vc0M2MVE?oc=5\" target=\"_blank\">パチンコ業界のJALCO、栃木県50MW特高蓄電所の70％を出資</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">環境ビジネスオンライン</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 443568,
+      "title": "クラダシ、蓄電所6基保有の組合に出資し子会社化 - ニュースメディアVOIX",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xNUJEMGhDbG9DdUJnU2NoYmF2ZWNDY05pQml5R0F6QTFZVTZqRXdFOV8wcDRwTXR6R0dseFJySTktVmYxbHRodm5xeWUzdmU3NHZF?oc=5",
+      "published": "Fri, 18 Dec 2026 07:03:59 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xNUJEMGhDbG9DdUJnU2NoYmF2ZWNDY05pQml5R0F6QTFZVTZqRXdFOV8wcDRwTXR6R0dseFJySTktVmYxbHRodm5xeWUzdmU3NHZF?oc=5\" target=\"_blank\">クラダシ、蓄電所6基保有の組合に出資し子会社化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースメディアVOIX</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 920936,
+      "title": "リチウム電池用全自動真空乾燥ラインの世界市場（2026年～2032年）、市場規模（容量800L、容量1000L、その他）・分析レポートを発表 - Newscast.jp",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xZlUxVXItdDYyRXpJZU5zQmRvNjNZQlBGQ3dQRDd5bER1OFNKQ1Z1SWhPTGo1RlZDRGRiNzZSWWNlZ3pVYVlpa1paNHJRb3M?oc=5",
+      "published": "Fri, 18 Dec 2026 02:30:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xZlUxVXItdDYyRXpJZU5zQmRvNjNZQlBGQ3dQRDd5bER1OFNKQ1Z1SWhPTGo1RlZDRGRiNzZSWWNlZ3pVYVlpa1paNHJRb3M?oc=5\" target=\"_blank\">リチウム電池用全自動真空乾燥ラインの世界市場（2026年～2032年）、市場規模（容量800L、容量1000L、その他）・分析レポートを発表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newscast.jp</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 914021,
+      "title": "データセンター向けUPS市場規模、シェア、動向、2031年までの世界予測（MarketsandMarkets） - ZDNET Japan",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zaTFuN3NZQTJMdnJMaTFsenpyQVJTV013MWVXYlJGbDlBVi1TdGRXanliVllFY0QxTGtVOXN0cE9iQ1hEaUhVdVl0Z0l0dUNleGtz?oc=5",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zaTFuN3NZQTJMdnJMaTFsenpyQVJTV013MWVXYlJGbDlBVi1TdGRXanliVllFY0QxTGtVOXN0cE9iQ1hEaUhVdVl0Z0l0dUNleGtz?oc=5\" target=\"_blank\">データセンター向けUPS市場規模、シェア、動向、2031年までの世界予測（MarketsandMarkets）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZDNET Japan</font>",
+      "site_name": "Googleニュース",
+      "source_type": "rss"
+    },
+    {
+      "id": 101839,
+      "title": "国内外8団体が共同声明を発表 「エネルギー自給率の向上は日本の経済安全保障の基盤であり、再エネはその中核を担う」 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aT2JrZTlqT1cwaWh6QjNPTXFfNHJVTkg2VHR6T2NnemRScUlSZElpdlA1RDl3blRhVGFWUDJsa2JqYUE0ZEE4WXQxd2JVSm9DVlBrWW5hdGo4LWVwUGxKbw?oc=5",
+      "published": "Fri, 18 Dec 2026 05:15:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aT2JrZTlqT1cwaWh6QjNPTXFfNHJVTkg2VHR6T2NnemRScUlSZElpdlA1RDl3blRhVGFWUDJsa2JqYUE0ZEE4WXQxd2JVSm9DVlBrWW5hdGo4LWVwUGxKbw?oc=5\" target=\"_blank\">国内外8団体が共同声明を発表 「エネルギー自給率の向上は日本の経済安全保障の基盤であり、再エネはその中核を担う」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
       "site_name": "Googleニュース",
       "source_type": "rss"
     }
