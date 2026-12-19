@@ -1,48 +1,34 @@
 [
   {
-    "topic_name": "系統用蓄電池の需給調整市場における「待機」価格・枠使用率の分析",
+    "topic_name": "Bluefield Energy株式会社とスターシーズ株式会社によるGPU併設蓄電池の共同開発",
     "article_ids": [
-      477882,
-      493862,
-      475426
+      205440,
+      807568
     ],
     "articles": [
       {
-        "id": 477882,
-        "title": "電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ReDhSR3lUZndnZ2tyejZYZ0NYRElEQVM2dkpvTUItLWpLQW9UV051enVOLU1fSGZQdmNEMVlfM3RDMW53NjAtb0Zmek43RWF4VGo1aHhXM2xQaVNJREpWTFVQNndCMnpHSk1NMWp1a3Rfdw?oc=5",
-        "published": "Wed, 16 Dec 2026 19:10:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9ReDhSR3lUZndnZ2tyejZYZ0NYRElEQVM2dkpvTUItLWpLQW9UV051enVOLU1fSGZQdmNEMVlfM3RDMW53NjAtb0Zmek43RWF4VGo1aHhXM2xQaVNJREpWTFVQNndCMnpHSk1NMWp1a3Rfdw?oc=5\" target=\"_blank\">電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "id": 205440,
+        "title": "Bluefield Energy株式会社との系統用蓄電池のバリューアップ及びGPU併設蓄電池の共同開発に関する業務提携の基本合意書締結のお知らせ - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03aVRIbTJFZHdoc180OEZZSFpFYTcweExSMEgtMzlfQ1JFMEhrWFE5M2E5YkszVW9sdTRqLV9iS1F4WFBwdEsyOERlWlU1QWhzTnVEdk9JYVJIaTkyUFppNWV0amNjZVlqN3pGcWs0VUFRZw?oc=5",
+        "published": "Fri, 18 Dec 2026 08:15:23 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE03aVRIbTJFZHdoc180OEZZSFpFYTcweExSMEgtMzlfQ1JFMEhrWFE5M2E5YkszVW9sdTRqLV9iS1F4WFBwdEsyOERlWlU1QWhzTnVEdk9JYVJIaTkyUFppNWV0amNjZVlqN3pGcWs0VUFRZw?oc=5\" target=\"_blank\">Bluefield Energy株式会社との系統用蓄電池のバリューアップ及びGPU併設蓄電池の共同開発に関する業務提携の基本合意書締結のお知らせ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "市場・制度",
-        "reason": "系統用蓄電池の収益環境に関する深い市場分析。",
+        "primary_category": "Project",
+        "reason": "蓄電池とGPU併設という技術的トレンドの提携。",
         "score": 80,
         "is_highly_important": true
       },
       {
-        "id": 493862,
-        "title": "蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした - PR TIMES",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYmNlbERSeWlJMXdVRW1MZ1F2TEZKSFRuUk5ocHIwRGxnWGFONFlBcDBmSDUzakQ0Q3dIOElId1gyVVRmZEg2ZnNOdGxfMWNvMmNvNkFKNjNhdUpWNGIzQ2YzZWxqbHhNMGc?oc=5",
-        "published": "Thu, 17 Dec 2026 01:00:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9XYmNlbERSeWlJMXdVRW1MZ1F2TEZKSFRuUk5ocHIwRGxnWGFONFlBcDBmSDUzakQ0Q3dIOElId1gyVVRmZEg2ZnNOdGxfMWNvMmNvNkFKNjNhdUpWNGIzQ2YzZWxqbHhNMGc?oc=5\" target=\"_blank\">蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "id": 807568,
+        "title": "Bluefield Energyとスターシーズ、GPU併設蓄電池を共同開発へ - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GTU9oVlgzdkJ0ZDlicmZTVFlYSGJYUlV4YjBtd19BcnFNejhmLVphNnRPcHg4OUpZdlV4WC1LZk5tRm5UY1dz?oc=5",
+        "published": "Fri, 18 Dec 2026 10:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GTU9oVlgzdkJ0ZDlicmZTVFlYSGJYUlV4YjBtd19BcnFNejhmLVphNnRPcHg4OUpZdlV4WC1LZk5tRm5UY1dz?oc=5\" target=\"_blank\">Bluefield Energyとスターシーズ、GPU併設蓄電池を共同開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "市場・制度",
-        "reason": "需給調整市場の価格データ。市場参加者には重要な指標。",
-        "score": 75,
-        "is_highly_important": true
-      },
-      {
-        "id": 475426,
-        "title": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5",
-        "published": "Thu, 17 Dec 2026 02:27:34 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5\" target=\"_blank\">蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "市場・制度",
-        "reason": "系統容量の逼迫状況を示す重要統計。",
+        "primary_category": "Project",
+        "reason": "GPU併設型蓄電池の共同開発合意。",
         "score": 80,
         "is_highly_important": true
       }
@@ -50,43 +36,87 @@
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "需給調整市場における蓄電池専用枠の需給ギャップが拡大し、東京・中部では激しい価格競争が発生",
-        "管区ごとの需給環境の差が価格形成に直結しており、東京（低価格・供給過多）と関西（高価格・供給不足）で二極化",
-        "電気卸市場価格と調整力価格の相関性に地域差（東北での逆相関など）が見られ、各エリアの電源構成と市場参加者の行動特性が浮き彫りに"
+        "スターシーズの系統用蓄電池開発・売買事業とBluefield EnergyのAIアグリゲーションを結合し、運用実績付き資産によるバリューアップを図る。",
+        "第2フェーズとして、データセンターのGPU稼働と蓄電池を統合制御する『GPU併設蓄電池』を共同開発し、2030年頃の商用化を目指す。",
+        "需給調整市場の価格下落を見越し、単なるハードウェアの売買から、予測・運用ノウハウを付加した『運用サービス一体型資産』への転換を狙う。"
       ],
-      "insight": "蓄電池の調整力市場への参入が加速し、東京・中部では「早い者勝ち」の過当競争による価格破壊が起きている。一方で関西や中国など「枠が埋まらない」エリアとの価格差は大きく、今後は価格裁定を狙う蓄電池事業者にとって、エリア選定が投資回収を左右する最重要KPIとなる。調整力確保と卸市場取引の最適化という複合戦略の難易度が急上昇している。"
+      "insight": "本提携の本質は、ハードウェアの飽和と運用難易度の上昇への回答です。蓄電池の収益源が需給調整市場一辺倒からマルチマーケットへと複雑化する中、実績データ（Track Record）こそが売却益を左右する決定的な因子となりました。GPU併設は、データセンターの急峻な負荷変動を蓄電池の充放電で平滑化し、AIインフラの電力制約を突破する「DR（デマンドレスポンス）とエネルギーマネジメントの究極系」への挑戦と評価できます。"
     }
   },
   {
-    "topic_name": "系統用蓄電池の運用と接続ルールの解説",
+    "topic_name": "需給調整市場での蓄電池調達状況",
     "article_ids": [
-      778871,
-      421332
+      922368,
+      226226
     ],
     "articles": [
       {
-        "id": 778871,
-        "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催 - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82dVN2TU56ZVNGQTZBbnh0M0RrRGVhenN0bk9yRms1ZXZzY1haSDkzemI2SklBOGN5NkNKMVNfRDJaWk5INGVOSWFwRzI1QXR0TFEtaWt2Uy10aE13dkk4Q1hQdUFDT0J2dmdKWGU5OXZpQQ?oc=5",
-        "published": "Thu, 17 Dec 2026 09:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE82dVN2TU56ZVNGQTZBbnh0M0RrRGVhenN0bk9yRms1ZXZzY1haSDkzemI2SklBOGN5NkNKMVNfRDJaWk5INGVOSWFwRzI1QXR0TFEtaWt2Uy10aE13dkk4Q1hQdUFDT0J2dmdKWGU5OXZpQQ?oc=5\" target=\"_blank\">系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "id": 922368,
+        "title": "蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした - 時事ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oSGhpY3ROZlZtM01BMkplMFM4cW83VXV1U3ZJVUNfaTVwdTU0MmFsZHNISVVhamVXMWlsaXdHTzhmV1ZJejNiTXdvTTE3TU1tb2hnZnpnRXh6VXdOY040NVpfYUllSnRuZy1J?oc=5",
+        "published": "Thu, 17 Dec 2026 19:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9oSGhpY3ROZlZtM01BMkplMFM4cW83VXV1U3ZJVUNfaTVwdTU0MmFsZHNISVVhamVXMWlsaXdHTzhmV1ZJejNiTXdvTTE3TU1tb2hnZnpnRXh6VXdOY040NVpfYUllSnRuZy1J?oc=5\" target=\"_blank\">蓄電池の申し込みが東京で増える中、蓄電所が売る「待機」の値段は2026年11月、蓄電池向けの枠で東京1.13円・関西6.84円でした</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "市場・制度",
-        "reason": "系統接続ルールの議論に関する専門的ウェビナー。極めて重要。",
-        "score": 90,
+        "primary_category": "Market",
+        "reason": "需給調整市場の価格推移という重要な市場データ。",
+        "score": 85,
         "is_highly_important": true
       },
       {
-        "id": 421332,
-        "title": "自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催 - ニコニコニュース",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0WTFPUFpIaUI1ZWpicl9lUE5nVVQzYnh3R3hESV9zUEJRdFNaQ2c2Zmd1TTEwWldwV1dzU2hlZGo4YTVRZURhZDd3eHI4UFo2U0IyTQ?oc=5",
-        "published": "Wed, 16 Dec 2026 20:21:19 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0WTFPUFpIaUI1ZWpicl9lUE5nVVQzYnh3R3hESV9zUEJRdFNaQ2c2Zmd1TTEwWldwV1dzU2hlZGo4YTVRZURhZDd3eHI4UFo2U0IyTQ?oc=5\" target=\"_blank\">自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+        "id": 226226,
+        "title": "電気の余裕が小さい時間、三次調整力②の買う量は約6割減 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5",
+        "published": "Fri, 18 Dec 2026 01:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5\" target=\"_blank\">電気の余裕が小さい時間、三次調整力②の買う量は約6割減</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "市場・制度",
-        "reason": "系統側蓄電池の最新議論に関する専門的解説。",
+        "primary_category": "Market",
+        "reason": "需給調整市場の分析データ。",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "需給調整市場の一次調整力において、地域間で蓄電池の供給力に極端なミスマッチ（東京は過剰、関西は不足）が生じている",
+        "調整力市場の価格形成において、蓄電池の普及が先行するエリアでは1.13円/kWまで下落し、収益化に向けた選別圧力が強まっている",
+        "需給逼迫時の三次調整力②の市場調達量が大幅に減少しており、市場外調達へのシフトと制度上の必要量調整が蓄電池の参入環境に影響を与えている"
+      ],
+      "insight": "需給調整市場は「量」の確保から「質と地域」の最適化フェーズへ移行した。東京圏の低価格化は蓄電池の過剰供給を示唆し、関西圏の供給不足は参入余地を残す一方、逼迫時の市場調達抑制というルール変更は、ボラティリティ頼みのビジネスモデルに警鐘を鳴らしている。今後は単純なキロワット対価だけでなく、オフライン枠を活用した精緻な運用収益の多角化が生存戦略の鍵となる。"
+    }
+  },
+  {
+    "topic_name": "系統用蓄電池に関連する接続権および運営ルールの整備",
+    "article_ids": [
+      510439,
+      680020
+    ],
+    "articles": [
+      {
+        "id": 510439,
+        "title": "系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始 - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KS05Oc2ZLOFhyVTVMRWpvSk91YUl4bGtlT0phdTlJZXVMZzhUOFZBZGlHRHNGLVZsd1RYTEVvTk5OSld3OFJNcUxDeFhkcDZRMHVZcEd4YzZfR0MtNGJlcFotRzdta1ZKQnAyeC1BZy1OZw?oc=5",
+        "published": "Fri, 18 Dec 2026 12:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1KS05Oc2ZLOFhyVTVMRWpvSk91YUl4bGtlT0phdTlJZXVMZzhUOFZBZGlHRHNGLVZsd1RYTEVvTk5OSld3OFJNcUxDeFhkcDZRMHVZcEd4YzZfR0MtNGJlcFotRzdta1ZKQnAyeC1BZy1OZw?oc=5\" target=\"_blank\">系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Financial",
+        "reason": "系統用蓄電池の資金調達・証券化の動き。",
+        "score": 75,
+        "is_highly_important": true
+      },
+      {
+        "id": 680020,
+        "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催 - ニコニコニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtMG5UNUZnZ1JneHJuYlhVbHpVejRqNDVtRnZtQVltV2dCUUV2MWZUc052WWlUMkxuZlFaZzBPSlN0alVtMnhBWWM1Ul9aWjc4UG1rcQ?oc=5",
+        "published": "Thu, 17 Dec 2026 20:00:29 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtMG5UNUZnZ1JneHJuYlhVbHpVejRqNDVtRnZtQVltV2dCUUV2MWZUc052WWlUMkxuZlFaZzBPSlN0alVtMnhBWWM1Ul9aWjc4UG1rcQ?oc=5\" target=\"_blank\">系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Policy",
+        "reason": "接続ルールの今後の動向を左右する重要な議論。",
         "score": 80,
         "is_highly_important": true
       }
@@ -94,131 +124,11 @@
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "系統用蓄電池の恒久接続ルールとして『計画値制御』と『リアルタイム制御』の二択が焦点化",
-        "リアルタイム制御の全国展開には約800〜900億円規模のインフラ投資が必要となり、費用対効果が論点",
-        "先行する暫定措置から恒久制度への移行過程で生じるインバランスリスクやシステム開発負担が参入障壁"
+        "系統連系接続権そのものを金融商品化する匿名組合スキームの台頭",
+        "工事費負担金納付済みという『権利確定』段階での転売益（キャピタルゲイン）狙い",
+        "系統容量逼迫を背景とした、送電枠の『権利の希少性』が市場価値を決定する構造"
       ],
-      "insight": "系統用蓄電池のビジネスモデルは、これまでの「制度の隙間」を狙うフェーズから、制御コストの内部化を伴う「最適運用」のフェーズへ移行する。計画値制御による予測誤差リスクと、リアルタイム制御による設備投資負担という二律背反に対し、事業者側はAI需給予測等の高度化で対抗せざるを得ない。このルール決定は、日本市場における収益の安定性を左右する分水嶺となる。"
-    }
-  },
-  {
-    "topic_name": "Shizen Connectによる系統用蓄電池のアグリゲーション基盤採用",
-    "article_ids": [
-      977165
-    ],
-    "articles": [
-      {
-        "id": 977165,
-        "title": "Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用 - PR TIMES",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfb3pLMlhGcnN4SUVWa242WkQ4R09naE9hcUkzWk5UbmJnS0ZvOXI5bUw5Qmp6MlZQMkNCUmEyUVlGVkVDUzV1OWh3elpHNmxpQzhqNXptZVFPVmYySTNmRFhfMXdHY1NUTEE?oc=5",
-        "published": "Thu, 17 Dec 2026 05:00:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBfb3pLMlhGcnN4SUVWa242WkQ4R09naE9hcUkzWk5UbmJnS0ZvOXI5bUw5Qmp6MlZQMkNCUmEyUVlGVkVDUzV1OWh3elpHNmxpQzhqNXptZVFPVmYySTNmRFhfMXdHY1NUTEE?oc=5\" target=\"_blank\">Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "蓄電池",
-        "reason": "アグリゲーション基盤の採用事例。システム連携は技術・市場の要。",
-        "score": 70,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "Shizen Connectの制御基盤がQ.ENESTの系統用蓄電池事業に採用",
-        "API連携により市場取引から遠隔制御までを最適化し収益を最大化",
-        "将来的には小売顧客の需要側リソース制御への拡張も視野"
-      ],
-      "insight": "系統用蓄電池の収益化は、市場取引と物理制御の高度な融合が不可欠です。本件は、制御プラットフォームの「Shizen Connect」と、Q.ENESTの「需給予測・運用知見」をAPIで疎結合させる戦略的協業です。単なるSaaS提供に留まらず、需要家側リソースまで巻き込む将来的なポートフォリオ拡大を見据えており、国内VPP市場における垂直統合型の競争が激化する兆しと言えます。"
-    }
-  },
-  {
-    "topic_name": "イーフローの系統用蓄電池受託容量伸長",
-    "article_ids": [
-      595245
-    ],
-    "articles": [
-      {
-        "id": 595245,
-        "title": "イーフロー、系統用蓄電池受託容量が伸長／業界トップの１５０万キロワット – - 電気新聞ウェブサイト",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOHZER3JRN2NEbjQwZi1iRXlMUDVTeXlENjItUTU2QWpLY1hCLWsxU3JNWnNtVHhrdkZ0SUd6THdKaDdyS3BDUFVKejhOeVRMVWNteVhsaw?oc=5",
-        "published": "Wed, 16 Dec 2026 21:04:59 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOHZER3JRN2NEbjQwZi1iRXlMUDVTeXlENjItUTU2QWpLY1hCLWsxU3JNWnNtVHhrdkZ0SUd6THdKaDdyS3BDUFVKejhOeVRMVWNteVhsaw?oc=5\" target=\"_blank\">イーフロー、系統用蓄電池受託容量が伸長／業界トップの１５０万キロワット –</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電気新聞ウェブサイト</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "蓄電池",
-        "reason": "電気新聞記事。業界トップの受託容量把握は市場動向に不可欠。",
-        "score": 80,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "イーフローの系統用蓄電池受託容量が150万kWに到達し業界首位を独走",
-        "再生可能エネルギー導入拡大に伴う需給調整市場での需要増が背景",
-        "開発・運用・保守の一貫したアセットマネジメント能力が差別化要因"
-      ],
-      "insight": "単なる開発・施工に留まらず、電力市場のボラティリティを収益化する運用スキルが勝敗を分けるフェーズに入った。150万kWの受託規模は、単なる容量確保を超え、広域的な系統安定化への影響力を持つ。今後、調整力市場の単価下落リスクに対し、いかにマルチユースや充放電最適化で収益性を維持できるかが成長持続の鍵となる。"
-    }
-  },
-  {
-    "topic_name": "需給調整市場における複合商品の約定",
-    "article_ids": [
-      664861
-    ],
-    "articles": [
-      {
-        "id": 664861,
-        "title": "系統用蓄電池を活用した需給調整市場における複合商品の約定について - Excite エキサイト",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kejR2ZThlNHB1dnJlSXIyaE1jTjR5V0hkRml0V3FhRk15eHFCV2d1UWV2anR1UG1zUGhzNzVyM21KSk03NmpYcXhweWMtbVdTUk5TbzBha2JXQ3dRai1zU0oxY1dzQ1FmZVJtM0hSTEt2NDZm?oc=5",
-        "published": "Thu, 17 Dec 2026 07:15:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9kejR2ZThlNHB1dnJlSXIyaE1jTjR5V0hkRml0V3FhRk15eHFCV2d1UWV2anR1UG1zUGhzNzVyM21KSk03NmpYcXhweWMtbVdTUk5TbzBha2JXQ3dRai1zU0oxY1dzQ1FmZVJtM0hSTEt2NDZm?oc=5\" target=\"_blank\">系統用蓄電池を活用した需給調整市場における複合商品の約定について</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "市場・制度",
-        "reason": "需給調整市場の約定実績。市場の実効性を示すデータ。",
-        "score": 70,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "需給調整市場における複合商品（ΔkW＋電力量）の約定メカニズムの深化",
-        "系統用蓄電池のアービトラージと調整力提供の高度なポートフォリオ運用",
-        "再生可能エネルギー導入拡大に伴う変動性対応への蓄電池活用の実効性向上"
-      ],
-      "insight": "単なる充放電の「容量提供」から、市場価格と周波数制御を最適化する「複合的収益ポートフォリオ」への転換点が来ています。特に複合商品の約定は、蓄電池のSOC（充電状態）管理の難易度を劇的に引き上げます。今後はアルゴリズムの精度が競争力の源泉となり、単体運用からVPPによる群制御での市場最適化が業界の標準解となるでしょう。"
-    }
-  },
-  {
-    "topic_name": "PJMの容量オークション延期提案",
-    "article_ids": [
-      731413
-    ],
-    "articles": [
-      {
-        "id": 731413,
-        "title": "PJM、AIデータセンター需要の高まりを受け、容量オークションの延期を提案 - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkFkakFrMGowYWpodlhOdEQwVXU4NDdKeGc4WHVDeTBLZFNjN2Vha2hnZUhNRWUxbUMzLTJEZlVUQXAxZVVWN2RxVmdkcmxfTGhDMzc1UjZObjdRRnBEOWJvbFhSMzRvMG9icllmLVNOc2pURzh3SVZ3dEZJMkczRUlfRGt2UVFYTXM2dk12bk9FT1Z3?oc=5",
-        "published": "Thu, 17 Dec 2026 06:13:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkFkakFrMGowYWpodlhOdEQwVXU4NDdKeGc4WHVDeTBLZFNjN2Vha2hnZUhNRWUxbUMzLTJEZlVUQXAxZVVWN2RxVmdkcmxfTGhDMzc1UjZObjdRRnBEOWJvbFhSMzRvMG9icllmLVNOc2pURzh3SVZ3dEZJMkczRUlfRGt2UVFYTXM2dk12bk9FT1Z3?oc=5\" target=\"_blank\">PJM、AIデータセンター需要の高まりを受け、容量オークションの延期を提案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unite.AI</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "電力市場",
-        "reason": "米国PJM市場の動向。AI需要に伴う影響はグローバルで重要。",
-        "score": 75,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "PJMが容量オークションを3年先取りから直近調達型・季節別市場へ移行する構造改革を提案",
-        "AIデータセンターの急増と電源開発（特に太陽光の季節性）のタイムラグによる供給力不足が露呈",
-        "発電事業者と配電事業者間で価格予測の不確実性と投資回収リスクを巡り賛否が割れる"
-      ],
-      "insight": "今回の変更は、容量市場が単なる『余力確保』から『時々刻々と変化する実需給への適応』へ変質したことを示す歴史的転換点です。特に再エネ偏重の系統で、AI需要という定常負荷の増大が、価格形成の硬直化と季節的逼迫リスクを先鋭化させています。発電投資のリードタイムとオークションサイクルのデカップリングは、投資予見性を低下させる諸刃の剣であり、FERCの判断は今後の全米電力市場の試金石となります。"
+      "insight": "系統接続権の売買は、本来の蓄電池事業（需給調整・アービトラージ）の前の『仕込み段階』を証券化したもの。接続枠が極めて希少な現在、権利の転売だけで年利36%を狙うこのモデルは、インフラ開発における実需と金融の乖離を示唆する。今後は系統混雑管理のルール変更による、接続権の流動性と資産価値の不確実性が最大のリスクとなる。"
     }
   }
 ]
