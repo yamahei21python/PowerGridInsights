@@ -1,0 +1,39 @@
+[
+  {
+    "topic_name": "需給調整市場における2026年11月の蓄電池向け枠の約定単価・需給状況の統計",
+    "article_ids": [
+      975545,
+      475426
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "系統用蓄電池の需給調整市場における収益分析",
+    "article_ids": [
+      723422,
+      549476
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "Shizen ConnectとBIPROGYによる系統用蓄電池の収益最大化支援協業",
+    "article_ids": [
+      373065
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "Bluefield Energyによる蓄電池のAIアグリゲーション運用",
+    "article_ids": [
+      982503
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "需給調整市場における三次調整力②の調達量変動",
+    "article_ids": [
+      226226
+    ],
+    "is_grouped": false
+  }
+]
