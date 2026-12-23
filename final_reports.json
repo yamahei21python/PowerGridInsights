@@ -1,66 +1,22 @@
 [
   {
-    "topic_name": "26年11月蓄電池調整市場の約定状況",
+    "topic_name": "需給調整市場における一次調整力単価の下落と系統用蓄電池への影響",
     "article_ids": [
-      975545,
-      475426
-    ],
-    "articles": [
-      {
-        "id": 975545,
-        "title": "需給調整市場の蓄電池向け枠、11月は東京1.13円・関西6.84円 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta0hBWEl4YXV5bHJFRWpDd0k5Y0RkR05SaGU2aEpsRnFuQXRsbjVzSFBJVGpRWXp6TnpXMkxZcERVcmxLT1RJ?oc=5",
-        "published": "Mon, 21 Dec 2026 23:48:50 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta0hBWEl4YXV5bHJFRWpDd0k5Y0RkR05SaGU2aEpsRnFuQXRsbjVzSFBJVGpRWXp6TnpXMkxZcERVcmxLT1RJ?oc=5\" target=\"_blank\">需給調整市場の蓄電池向け枠、11月は東京1.13円・関西6.84円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "需給調整市場の需給状況を示す定量的データ。",
-        "score": 75,
-        "is_highly_important": true
-      },
-      {
-        "id": 475426,
-        "title": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5",
-        "published": "Mon, 21 Dec 2026 14:41:35 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5\" target=\"_blank\">蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "蓄電池の市場枠利用状況を示す重要データ。",
-        "score": 80,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": true,
-    "analysis": {
-      "summary_points": [
-        "需給調整市場において、東京・中部・九州など競争が激しいエリアでは約定単価が大幅に低下し、枠がほぼ満杯で推移している。",
-        "関西や北陸など、枠に対して申し込みが極端に少ないエリアでは、逆に単価が維持または高止まりする極端な市場分断が発生している。",
-        "蓄電池の導入増加に対し、需給調整市場の枠拡大が追いついておらず、今後は競争による収益性の低下とエリア選定のシビアさが投資の焦点となる。"
-      ],
-      "insight": "市場の二極化が鮮明です。東京や中部は過当競争により『薄利多売の調整力ビジネス』へと変貌し、投資回収リスクが高まっています。対照的に関西等は枠の未消化が顕著で、需給逼迫による高単価が見込めるものの、市場流動性が低いというジレンマがあります。今後は単なる蓄電池の設置から、エリア別の需給調整特性を見極める『地域戦略の高度化』が勝敗を分けるでしょう。"
-    }
-  },
-  {
-    "topic_name": "系統用蓄電池の需給調整市場における収益分析",
-    "article_ids": [
-      723422,
+      738913,
       549476
     ],
     "articles": [
       {
-        "id": 723422,
-        "title": "Tensor Energy、需給調整市場の二次・三次・複合商品を含む系統用蓄電池の収益シミュレーションを提供開始 - PR TIMES",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwbHBTbm1fRGIxaE1YZndxRW9yajJXZWM3dm5SZHJyU0xqelhLUVhrb3RZVmlfMEh6Y0RqOXE1R1VvaENSa3JKNV9OaWlnMTdZZ0JyLUVjQWxhMDh0RDFaM0RHQ29hRFRqdEJN?oc=5",
-        "published": "Tue, 22 Dec 2026 01:00:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFAwbHBTbm1fRGIxaE1YZndxRW9yajJXZWM3dm5SZHJyU0xqelhLUVhrb3RZVmlfMEh6Y0RqOXE1R1VvaENSa3JKNV9OaWlnMTdZZ0JyLUVjQWxhMDh0RDFaM0RHQ29hRFRqdEJN?oc=5\" target=\"_blank\">Tensor Energy、需給調整市場の二次・三次・複合商品を含む系統用蓄電池の収益シミュレーションを提供開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "id": 738913,
+        "title": "需給調整市場の8か月、一次調整力（オフライン枠）の全国約定単価が77%低下―系統用蓄電池のファイナンスを巡る課題を提起 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTURUaHVSQU1kZ3R3RV9DZWEyV3ItZ2N1RVJRNWNmTzRocmJwZGNxeElvb2NfUmNxMkZVb0E2c084azFYUG1VbkxfOGhpdzlHN3N0T1BnSF96a3h6ZHJpa1BTWjRqYWNta3BZ?oc=5",
+        "published": "Tue, 22 Dec 2026 01:30:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTURUaHVSQU1kZ3R3RV9DZWEyV3ItZ2N1RVJRNWNmTzRocmJwZGNxeElvb2NfUmNxMkZVb0E2c084azFYUG1VbkxfOGhpdzlHN3N0T1BnSF96a3h6ZHJpa1BTWjRqYWNta3BZ?oc=5\" target=\"_blank\">需給調整市場の8か月、一次調整力（オフライン枠）の全国約定単価が77%低下―系統用蓄電池のファイナンスを巡る課題を提起</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "系統用蓄電池の収益化サービス拡大を示す重要な市場動向。",
-        "score": 75,
+        "primary_category": "Market Analysis",
+        "reason": "市場の収益構造の課題を突いた鋭い分析",
+        "score": 85,
         "is_highly_important": true
       },
       {
@@ -71,8 +27,8 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE96a0pqcDBvNEdwaS05aWxMQVZ1WV9hMmNlYVQ4OG9Bbjh1ZHctOGJ4U19HSks2R3ZHQmN5b3MxVkZGQW1Dd2tZ?oc=5\" target=\"_blank\">需給調整市場、一次調整力の約定単価は4月比77%低下</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "需給調整市場の価格推移を示す重要な市場データ。",
+        "primary_category": "Market Analysis",
+        "reason": "需給調整市場の価格下落を示す重要な市場データ",
         "score": 80,
         "is_highly_important": true
       }
@@ -80,101 +36,55 @@
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "一次調整力オフライン市場の単価・約定率の激減による、単一市場依存モデルの破綻",
-        "需給調整市場の複数商品およびJEPX市場を跨いだ「マルチマーケット最適化」の不可欠化",
-        "蓄電池事業の投資適格性を担保するための、金融機関が納得する緻密な事業性評価スキームの確立"
+        "一次調整力（オフライン枠）の加重平均約定単価が77%下落し、需給調整市場の需給バランスが供給過多へ急速にシフトした",
+        "上限価格の引き下げ（15円→10円）と応札量の3.2倍増が、収益参考値を83%低下させる主因となった",
+        "系統用蓄電池の事業性は、単一の収益源依存から脱却し、市場のボラティリティを前提とした多角的なファイナンス検証が不可欠なフェーズに突入した"
       ],
-      "insight": "需給調整市場における一次調整力枠の供給過多による「収益のコモディティ化」は、もはや不可逆的です。今後は調整力市場内の裁定（アービトラージ）にとどまらず、JEPXスポット・時間前市場、さらに上限価格撤廃のある三次調整力②を含む「市場横断型ポートフォリオ運用」が収益維持の生命線となります。蓄電池投資は、単なる容量確保から、AIによる機動的な市場選択能力を伴う「アグリゲーションの質」を競うフェーズへ完全に移行しました。"
+      "insight": "単価の急落は、調整力市場が「期待の収益源」から「レッドオーシャン」へ変貌したことを示唆しています。特に一次調整力の供給能力が市場の吸収力を上回った今、蓄電池事業者は卸電力市場（JEPX）でのアービトラージや、将来的な容量市場・非FIT再エネの自己託送との組み合わせなど、市場間連携によるリスクヘッジ戦略が収益性の分岐点となるでしょう。"
     }
   },
   {
-    "topic_name": "Shizen ConnectとBIPROGYによる系統用蓄電池の収益最大化支援協業",
+    "topic_name": "系統用蓄電池投資における税制・財務戦略の解説",
     "article_ids": [
-      373065
+      582915,
+      794256
     ],
     "articles": [
       {
-        "id": 373065,
-        "title": "Shizen Connectと系統用蓄電池の収益最大化を支援するサービス提供に向けた協業を推進 - 共同通信PRワイヤー",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiWjZzOVY1S05leEtuYWQ2OGhsMG93X2dfUGozZGlyVl9wN0Q3S2NRdFBvY00tSTZJdm5ZWkxHa1B2RmdEVF9QR3NiU3M4dWNaa2x2LUdlTVdzaXM?oc=5",
-        "published": "Mon, 21 Dec 2026 06:45:05 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiWjZzOVY1S05leEtuYWQ2OGhsMG93X2dfUGozZGlyVl9wN0Q3S2NRdFBvY00tSTZJdm5ZWkxHa1B2RmdEVF9QR3NiU3M4dWNaa2x2LUdlTVdzaXM?oc=5\" target=\"_blank\">Shizen Connectと系統用蓄電池の収益最大化を支援するサービス提供に向けた協業を推進</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">共同通信PRワイヤー</font>",
+        "id": 582915,
+        "title": "公認会計士が読み解く「系統用蓄電池投資の財務・税務戦略」 【第1回】系統用蓄電池投資の収益性をどう評価するか？ ― 投資利益率15％の意味 - 新電力ネット",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnbWdmc3BZWnFHMUtmM0JWMld3RWpEVmZqWmFxZkZjbkNWWi1jUXJ3THhMZDU0RGJGYW5JZDBSXzdCamJ4V1hJSQ?oc=5",
+        "published": "Tue, 22 Dec 2026 05:48:39 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnbWdmc3BZWnFHMUtmM0JWMld3RWpEVmZqWmFxZkZjbkNWWi1jUXJ3THhMZDU0RGJGYW5JZDBSXzdCamJ4V1hJSQ?oc=5\" target=\"_blank\">公認会計士が読み解く「系統用蓄電池投資の財務・税務戦略」 【第1回】系統用蓄電池投資の収益性をどう評価するか？ ― 投資利益率15％の意味</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新電力ネット</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Partnership",
-        "reason": "蓄電池の収益最大化に向けた企業間連携の進展。",
-        "score": 70,
+        "primary_category": "Market Analysis",
+        "reason": "専門メディアによる財務的視点からの詳細な分析",
+        "score": 85,
         "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "BIPROGYの予測・システム構築技術とShizen ConnectのVPP基盤を融合し、系統用蓄電池の収益化を加速",
-        "BIPROGYが自社で蓄電池事業を手掛け、実運用データを用いた「実学型」のプラットフォーム開発へ転換",
-        "アグリゲーター向け支援とBIPROGYが代行する運用代行モデルの両輪で、収益機会を最大化する戦略"
-      ],
-      "insight": "本件の本質は、ITベンダーであるBIPROGYが自らリスクを取り蓄電池を保有する『実需ベースのプラットフォーム戦略』への転換にある。外部開発に留まらず、運用ノウハウを内製化することで、市場ボラティリティを制する高精度なアルゴリズムの実装を狙う。Shizen Connectの接続基盤を合わせることで、技術・運用・市場参入の垂直統合が完成し、他社追随を許さない先行者利益を確保する構えだ。"
-    }
-  },
-  {
-    "topic_name": "Bluefield Energyによる蓄電池のAIアグリゲーション運用",
-    "article_ids": [
-      982503
-    ],
-    "articles": [
+      },
       {
-        "id": 982503,
-        "title": "Bluefield EnergyのAIアグリゲーション戦略 複数の電力市場を活用する高度運用とは - ソーラージャーナル",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByOHN0V3R1NlR2bUNnNjFpSnRaenhTOTJISV9ub2pHYmVlM1U5eV83UUFsOEs2bHpRN1piRjNLSFdZVmRLQlFqMlpQQVRocFk?oc=5",
-        "published": "Mon, 21 Dec 2026 03:02:17 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFByOHN0V3R1NlR2bUNnNjFpSnRaenhTOTJISV9ub2pHYmVlM1U5eV83UUFsOEs2bHpRN1piRjNLSFdZVmRLQlFqMlpQQVRocFk?oc=5\" target=\"_blank\">Bluefield EnergyのAIアグリゲーション戦略 複数の電力市場を活用する高度運用とは</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ソーラージャーナル</font>",
+        "id": 794256,
+        "title": "即時償却と、蓄電所（系統用蓄電池）にかかる税金を全部解説 47都道府県の率と、固定資産税が高い市町村まで、連載10本を公開 - Howl.link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BcVkwZVJKdHFxelhQNjFzVFBsaG5ycTBfR1UtZ200U2t0dWg0YXk2bTJobU9fZFh3REFR?oc=5",
+        "published": "Tue, 22 Dec 2026 05:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BcVkwZVJKdHFxelhQNjFzVFBsaG5ycTBfR1UtZ200U2t0dWg0YXk2bTJobU9fZFh3REFR?oc=5\" target=\"_blank\">即時償却と、蓄電所（系統用蓄電池）にかかる税金を全部解説 47都道府県の率と、固定資産税が高い市町村まで、連載10本を公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.link</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "高度運用戦略に関する専門的な解説。",
-        "score": 70,
+        "primary_category": "Legal & Finance",
+        "reason": "税務・法務の網羅的な解説は実務者にとって極めて有用",
+        "score": 80,
         "is_highly_important": true
       }
     ],
-    "is_grouped": false,
+    "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "需給調整市場の需給逼迫緩和と価格低迷を受け、単一市場依存モデルから複数市場を跨ぐ最適化運用へ転換期にある。",
-        "AIによる価格予測と「ネガポジ運用」を組み合わせ、充電・放電を極限まで効率化する高度なアグリゲーションが必須。",
-        "ブラックボックス化しがちな外部システムを避け、自社開発の「BF Optimizer」で法改正や市場動向に即応する機動力を確立。"
+        "「投資利益率15％」は税制優遇の要件であり、EBITDAに近い指標に過ぎず、投資判断のIRR（内部収益率）とは峻別が必要。",
+        "系統用蓄電池の投資評価には、市場ボラティリティ、劣化・交換リスク、およびアグリゲーター手数料を含む運用コストの厳密な見積もりが不可欠。",
+        "即時償却や投資促進税制などの税務戦略は、キャッシュフローのタイミングを最適化するが、固定資産税等の自治体間格差を含めた全期間のトータル収支で評価すべき。"
       ],
-      "insight": "蓄電所ビジネスは『価格の刈り取り』から『運用の複雑性への適応』というフェーズへ移行した。特に低圧蓄電池の群制御やネガポジ運用の巧拙が収益の分水嶺となる。今後はハードウェアの容量以上に、OpenADR対応等の通信インフラと、アルゴリズムの更新頻度という『ソフトパワー』が、資産のIRRを決定づける時代になった。"
-    }
-  },
-  {
-    "topic_name": "需給調整市場における三次調整力②の調達量変動",
-    "article_ids": [
-      226226
-    ],
-    "articles": [
-      {
-        "id": 226226,
-        "title": "電気の余裕が小さい時間、三次調整力②の買う量は約6割減 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5",
-        "published": "Mon, 21 Dec 2026 17:33:36 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5\" target=\"_blank\">電気の余裕が小さい時間、三次調整力②の買う量は約6割減</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "需給調整市場の需給逼迫状況を示す重要データ。",
-        "score": 75,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "広域予備率10%未満の逼迫時、三次調整力②の市場調達量が約6割減少",
-        "調達量減の主因は必要量の算出ロジック変更によるもので、逼迫時の市場買い増し連動性は低い",
-        "二次調整力②や三次調整力①は必要量が増える一方、市場外確保優先により市場調達量は限定的"
-      ],
-      "insight": "予備率10%未満という危機的局面において、調整力市場での調達が機械的に縮減される構造は、市場機能への信頼性と供給余力を二律背反させている。特に三次調整力②の急減は、蓄電池等のDRリソースにとって市場シグナルと実需給の乖離を意味する。市場外調達へのシフトは価格形成の不透明さを高め、投資予見性を削ぐリスクがある。"
+      "insight": "系統用蓄電池投資は、売電収益が市場依存である以上、会計上の利益率よりも、減価償却後や維持管理費・再投資コストを考慮した正味現在価値（NPV）的な視点が重要です。税制優遇はあくまで初期のキャッシュフロー改善策であり、事業の本質的な経済性を補完するものではない。自治体ごとの税負担差を含め、収益の不確実性を織り込んだストレステストが投資適格性を分ける鍵となります。"
     }
   }
 ]
