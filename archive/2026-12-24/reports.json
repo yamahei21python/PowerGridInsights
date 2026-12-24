@@ -1,0 +1,196 @@
+[
+  {
+    "topic_name": "系統用蓄電池の需給調整市場におけるエリア別落札データ",
+    "article_ids": [
+      735093,
+      975545
+    ],
+    "articles": [
+      {
+        "id": 735093,
+        "title": "蓄電所（系統用蓄電池）2MW・1基の2026年11月の売上は、北海道で月1,641万円、東京で月588万円と、管区で約3倍の差でした（当社の計算・料金を引く前） - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02YmJNN25COHQ5a0Y0MGRvVGw2VmVXN2EwRDY3WFZ4UWlrN0N3X2N6b0FUSnpFTHF1MlFMMDFMbEp3N2x4SWJkZG4ybWVFXzFuRzNGckpzYnNoQUx5NFByRnNWRERZU2N3UHlsSXV6em52QQ?oc=5",
+        "published": "Wed, 23 Dec 2026 13:10:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE02YmJNN25COHQ5a0Y0MGRvVGw2VmVXN2EwRDY3WFZ4UWlrN0N3X2N6b0FUSnpFTHF1MlFMMDFMbEp3N2x4SWJkZG4ybWVFXzFuRzNGckpzYnNoQUx5NFByRnNWRERZU2N3UHlsSXV6em52QQ?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）2MW・1基の2026年11月の売上は、北海道で月1,641万円、東京で月588万円と、管区で約3倍の差でした（当社の計算・料金を引く前）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Data",
+        "reason": "地域間の売上差を示唆する貴重な実データ",
+        "score": 70,
+        "is_highly_important": false
+      },
+      {
+        "id": 975545,
+        "title": "需給調整市場の蓄電池向け枠、11月は東京1.13円・関西6.84円 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta0hBWEl4YXV5bHJFRWpDd0k5Y0RkR05SaGU2aEpsRnFuQXRsbjVzSFBJVGpRWXp6TnpXMkxZcERVcmxLT1RJ?oc=5",
+        "published": "Wed, 23 Dec 2026 13:06:37 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta0hBWEl4YXV5bHJFRWpDd0k5Y0RkR05SaGU2aEpsRnFuQXRsbjVzSFBJVGpRWXp6TnpXMkxZcERVcmxLT1RJ?oc=5\" target=\"_blank\">需給調整市場の蓄電池向け枠、11月は東京1.13円・関西6.84円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Data",
+        "reason": "需給調整市場の価格データは市場状況の定点観測に有効",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "需給調整市場の価格形成において、管区間で最大3倍の売上格差が露呈し、市場の分断が鮮明化している。",
+        "東京エリアでは蓄電池の大量参入による供給過多で価格が1.13円まで急落し、超過供給による収益性の劣化が顕著である。",
+        "関西や北海道など、需給逼迫や枠に対する申し込み不足が発生するエリアでは依然として高単価が維持されており、裁定取引的視点が必要。"
+      ],
+      "insight": "本データは系統用蓄電池の投資回収が「全国一律」ではなく、極めてローカルな需給バランスに依存する資産であることを証明しています。特に東京圏の収益低下は、調整力市場への過度な期待がリスクであることを示唆しており、今後は容量市場や卸電力市場での活用を含めた、マルチマーケットでの緻密なオペレーション能力が収益格差を分ける決定打となります。"
+    }
+  },
+  {
+    "topic_name": "蓄電池販売業者が経営破綻",
+    "article_ids": [
+      954759
+    ],
+    "articles": [
+      {
+        "id": 954759,
+        "title": "【倒産】蓄電池や太陽光発電システムの販売・設置工事会社が破産開始決定 人件費・外注費・原材料価格の上昇などから資金繰りがひっ迫【東京商工リサーチ】（RKB毎日放送） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc3RKOXpZQlVxWTYySkJGTFNTa3lHQ1RXOWU2VlZ2UHkxQklXYnFjeEJfSGVxTWFoa2xGaW9rXzVHWUx4MEk4Y05DZVRCWG5scG5nbFpxV3ZuTXZSRFdvY3JobWxDNV9sRUJXWHBxemJKaUN5Vm5Mc0lVR1NaSEk?oc=5",
+        "published": "Wed, 23 Dec 2026 13:00:35 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc3RKOXpZQlVxWTYySkJGTFNTa3lHQ1RXOWU2VlZ2UHkxQklXYnFjeEJfSGVxTWFoa2xGaW9rXzVHWUx4MEk4Y05DZVRCWG5scG5nbFpxV3ZuTXZSRFdvY3JobWxDNV9sRUJXWHBxemJKaUN5Vm5Mc0lVR1NaSEk?oc=5\" target=\"_blank\">【倒産】蓄電池や太陽光発電システムの販売・設置工事会社が破産開始決定 人件費・外注費・原材料価格の上昇などから資金繰りがひっ迫【東京商工リサーチ】（RKB毎日放送）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "蓄電池販売会社の倒産は市場の過熱と淘汰を示す重要指標",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "太陽光・蓄電池の販売施工業者「Lext」が経営破綻",
+        "一貫体制構築や部門移管などの延命策も、コスト高と競争激化に敗北",
+        "個人向け省エネ機器市場における、小規模事業者の収益モデル崩壊が鮮明化"
+      ],
+      "insight": "設置工事から販売へシフトする典型的な成長モデルを描いたが、実態は価格競争の渦中で薄利多売から抜け出せなかった。特に昨今の資材・人件費高騰は、固定費を抱える小規模施工店にとって致命的。今後は「販売・施工一貫」という武器が、逆に固定費負担としての足枷となり、地方の零細業者で淘汰が加速するだろう。"
+    }
+  },
+  {
+    "topic_name": "廃棄リチウム蓄電池の処理基準新設",
+    "article_ids": [
+      626126
+    ],
+    "articles": [
+      {
+        "id": 626126,
+        "title": "環境省、廃棄リチウム蓄電池の処理基準を新設へ。収集・運搬や保管時の火災防止策を政令で義務化 - Circular Economy Hub",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11OWZmYU9XbDZCeUxtd05tWERTTGh5WXctTmpMLVQ0YW9NR1l3UnpIYW1PZm14ZVVSN1dIZ1VpT0V1ckxRQWdsX3hrd1M1ajI1ZFk2M2tObXNWY2VHTmFMdWlBNTVTaTJhM2NjVTE2a2dnNTRjV3c?oc=5",
+        "published": "Wed, 23 Dec 2026 10:00:35 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE11OWZmYU9XbDZCeUxtd05tWERTTGh5WXctTmpMLVQ0YW9NR1l3UnpIYW1PZm14ZVVSN1dIZ1VpT0V1ckxRQWdsX3hrd1M1ajI1ZFk2M2tObXNWY2VHTmFMdWlBNTVTaTJhM2NjVTE2a2dnNTRjV3c?oc=5\" target=\"_blank\">環境省、廃棄リチウム蓄電池の処理基準を新設へ。収集・運搬や保管時の火災防止策を政令で義務化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Circular Economy Hub</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Regulation",
+        "reason": "廃棄蓄電池の処理基準新設は法規制強化の重要ニュース",
+        "score": 90,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "2027年4月施行の改正政令により、リチウム蓄電池の収集・保管・運搬基準が厳格化",
+        "年間約4万件に迫る処理施設での火災が背景、業界全体で「安全確保」が法的義務へ",
+        "「混載防止」と「物理的衝撃の排除」が重要管理項目となり、処理コストの上昇が避けられない"
+      ],
+      "insight": "単なる安全指針の提示ではなく、廃棄物処理法に基づく法的義務化は、リサイクル・静脈産業におけるゲームチェンジャーです。今後、各事業者は輸送車両の専用化や施設改修の設備投資を迫られます。法遵守はコスト増を招く一方、不適切処理業者を淘汰し、透明性の高いサーキュラーエコノミー構築に向けた不可逆的な適正化プロセスといえるでしょう。"
+    }
+  },
+  {
+    "topic_name": "四国における蓄電池産業クラスター形成計画",
+    "article_ids": [
+      287687
+    ],
+    "articles": [
+      {
+        "id": 287687,
+        "title": "四国で蓄電池の戦略産業クラスター形成 政府が計画策定 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tcEhUVDNnckV4REk0Z2xrTWVzSjFsVjlLNGpuaXpHT3AwcVl0MnhKTUFwZWluMzF0WnlVSEw4RXgtRnNiMlhPNzRxR1VKaDdBVUdLd0l6ZDRXQktvMUJudkI3dGc1Wi01MEVycw?oc=5",
+        "published": "Wed, 23 Dec 2026 07:30:07 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1tcEhUVDNnckV4REk0Z2xrTWVzSjFsVjlLNGpuaXpHT3AwcVl0MnhKTUFwZWluMzF0WnlVSEw4RXgtRnNiMlhPNzRxR1VKaDdBVUdLd0l6ZDRXQktvMUJudkI3dGc1Wi01MEVycw?oc=5\" target=\"_blank\">四国で蓄電池の戦略産業クラスター形成 政府が計画策定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Strategy",
+        "reason": "国主導の産業クラスター形成は重要政策",
+        "score": 85,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "四国全域を対象とした「蓄電池サーキュラーエコノミー」の国家戦略産業クラスター化",
+        "日亜化学、三菱ケミカル、住友金属鉱山など素材・リサイクル大手の投資を集約",
+        "2030年までに2500億円の官民投資と、将来的に3万人規模の専門人材育成を目指す"
+      ],
+      "insight": "四国が素材供給からリサイクルまでを完結させるサプライチェーンの要衝へ昇華します。特筆すべきは単なる製造拠点化ではなく、資源循環を主軸に置いた点。日亜化学らによる上流素材の国内回帰と電池のクローズドループ構築は、経済安保の観点から非常に強力です。物流インフラ整備と人材供給網の確立が、他地域に対する最大の競争優位性となるでしょう。"
+    }
+  },
+  {
+    "topic_name": "三次調整力②調達量6割減",
+    "article_ids": [
+      226226
+    ],
+    "articles": [
+      {
+        "id": 226226,
+        "title": "電気の余裕が小さい時間、三次調整力②の買う量は約6割減 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5",
+        "published": "Wed, 23 Dec 2026 13:06:37 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5\" target=\"_blank\">電気の余裕が小さい時間、三次調整力②の買う量は約6割減</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Data",
+        "reason": "需給調整市場の需給バランスデータは重要",
+        "score": 70,
+        "is_highly_important": false
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "需給逼迫時の三次調整力②の必要量を削減する新ルールが、市場調達量の大幅減（前年比約6割）に直結した",
+        "必要量自体を抑制する仕組みの導入により、市場での公募容量が意図的に絞り込まれている",
+        "予備率低下局面では二次調整力等も市場買付量が増えない制約があり、市場流動性への影響が顕著である"
+      ],
+      "insight": "需給逼迫時に三次調整力②を市場調達から「代替手段（小規模調整力等）」へシフトさせた結果、市場の買い注文が急減した。これは単なる市場縮小ではなく、広域機関による需給管理の最適化だが、市場参加者にとってはボラティリティ予測が困難になる構造的変化だ。特に予備率5%未満での調整力供出の減退は、系統運用の硬直化を招く潜在的リスクと言える。"
+    }
+  },
+  {
+    "topic_name": "米PJMの電力容量市場入札における価格高騰",
+    "article_ids": [
+      844506
+    ],
+    "articles": [
+      {
+        "id": 844506,
+        "title": "米最大の電力容量入札、落札価格が過去最高 供給不足は2倍超 - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlTC1YQTFzR0trVUhURE5wRVRtRUlHbWdmWFoyQy1uWFQtSDBHZEtjazVFUG9MYmdub0lVeDNaVTFNbTUwZzY2X2p1VUQ2TTFNRGpTczJtMXhScGJfSVhHSmgydk5uNHBnVlEwaVZB?oc=5",
+        "published": "Wed, 23 Dec 2026 02:18:05 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBlTC1YQTFzR0trVUhURE5wRVRtRUlHbWdmWFoyQy1uWFQtSDBHZEtjazVFUG9MYmdub0lVeDNaVTFNbTUwZzY2X2p1VUQ2TTFNRGpTczJtMXhScGJfSVhHSmgydk5uNHBnVlEwaVZB?oc=5\" target=\"_blank\">米最大の電力容量入札、落札価格が過去最高 供給不足は2倍超</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "海外市場の価格上昇は国内市場の将来予測に影響大",
+        "score": 80,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "PJM容量市場の落札価格が前年比11倍超の過去最高を記録",
+        "目標予備率20%に対し、実態は8%まで低下する深刻な供給力不足",
+        "データセンター需要の急拡大と、既存電源の供給力流出という需給のミスマッチが深刻化"
+      ],
+      "insight": "今回の結果は、脱炭素化に伴う老朽化火力廃止の速度に対し、再エネと蓄電池の接続が追いつかず、AI需要が追い打ちをかける「供給力クラッシュ」の予兆です。価格高騰は適正な市場シグナルですが、固定費回収の不安定さが供給投資を躊躇させるジレンマを生んでおり、容量市場制度そのものの再設計を余儀なくされる歴史的転換点と言えます。"
+    }
+  }
+]
