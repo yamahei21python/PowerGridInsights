@@ -1,64 +1,108 @@
 [
   {
-    "topic_name": "系統用蓄電池の需給調整市場におけるエリア別落札データ",
+    "topic_name": "容量市場の2030年度結果公表延期と蓄電所の収益試算",
     "article_ids": [
-      735093,
-      975545
+      321233,
+      873982
     ],
     "articles": [
       {
-        "id": 735093,
-        "title": "蓄電所（系統用蓄電池）2MW・1基の2026年11月の売上は、北海道で月1,641万円、東京で月588万円と、管区で約3倍の差でした（当社の計算・料金を引く前） - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02YmJNN25COHQ5a0Y0MGRvVGw2VmVXN2EwRDY3WFZ4UWlrN0N3X2N6b0FUSnpFTHF1MlFMMDFMbEp3N2x4SWJkZG4ybWVFXzFuRzNGckpzYnNoQUx5NFByRnNWRERZU2N3UHlsSXV6em52QQ?oc=5",
-        "published": "Wed, 23 Dec 2026 13:10:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE02YmJNN25COHQ5a0Y0MGRvVGw2VmVXN2EwRDY3WFZ4UWlrN0N3X2N6b0FUSnpFTHF1MlFMMDFMbEp3N2x4SWJkZG4ybWVFXzFuRzNGckpzYnNoQUx5NFByRnNWRERZU2N3UHlsSXV6em52QQ?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）2MW・1基の2026年11月の売上は、北海道で月1,641万円、東京で月588万円と、管区で約3倍の差でした（当社の計算・料金を引く前）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "id": 321233,
+        "title": "蓄電所（系統用蓄電池）も入る容量市場、2030年度分の結果は1月中の予定に延期 2027年度分の値段なら2MWで四国が月147万円、東京が月113万円 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMkU2c0RvdHhuVVI5d1VMOVVrSGx2XzlNa3NSdkxQUTZyYVhHVlY2SlhjY3BraVZ2dFdxc0RmQ0VpaU02MjhoU3Z2Vkw2dkRnNmkzbnZNWjFUalJ2WXpfTVN5VU9Hc09KbWlN?oc=5",
+        "published": "Thu, 24 Dec 2026 02:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMkU2c0RvdHhuVVI5d1VMOVVrSGx2XzlNa3NSdkxQUTZyYVhHVlY2SlhjY3BraVZ2dFdxc0RmQ0VpaU02MjhoU3Z2Vkw2dkRnNmkzbnZNWjFUalJ2WXpfTVN5VU9Hc09KbWlN?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）も入る容量市場、2030年度分の結果は1月中の予定に延期 2027年度分の値段なら2MWで四国が月147万円、東京が月113万円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Data",
-        "reason": "地域間の売上差を示唆する貴重な実データ",
-        "score": 70,
-        "is_highly_important": false
+        "primary_category": "Market Trend",
+        "reason": "容量市場動向と蓄電池収益の試算",
+        "score": 75,
+        "is_highly_important": true
       },
       {
-        "id": 975545,
-        "title": "需給調整市場の蓄電池向け枠、11月は東京1.13円・関西6.84円 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta0hBWEl4YXV5bHJFRWpDd0k5Y0RkR05SaGU2aEpsRnFuQXRsbjVzSFBJVGpRWXp6TnpXMkxZcERVcmxLT1RJ?oc=5",
-        "published": "Wed, 23 Dec 2026 13:06:37 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE8ta0hBWEl4YXV5bHJFRWpDd0k5Y0RkR05SaGU2aEpsRnFuQXRsbjVzSFBJVGpRWXp6TnpXMkxZcERVcmxLT1RJ?oc=5\" target=\"_blank\">需給調整市場の蓄電池向け枠、11月は東京1.13円・関西6.84円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "id": 873982,
+        "title": "容量市場の2030年度分結果が延期、蓄電所の月額を管区別に試算 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPTXNqOTlRWlF4UUN2el95Q2dYVXZSbzhucExKakV4WkxIRTJiWVVfdHNOaUkzdy13dEFDY3V1M3RTSW96ZkM4?oc=5",
+        "published": "Thu, 24 Dec 2026 02:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPTXNqOTlRWlF4UUN2el95Q2dYVXZSbzhucExKakV4WkxIRTJiWVVfdHNOaUkzdy13dEFDY3V1M3RTSW96ZkM4?oc=5\" target=\"_blank\">容量市場の2030年度分結果が延期、蓄電所の月額を管区別に試算</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Data",
-        "reason": "需給調整市場の価格データは市場状況の定点観測に有効",
-        "score": 75,
+        "primary_category": "Market Trend",
+        "reason": "容量市場結果の延期と影響分析",
+        "score": 70,
         "is_highly_important": true
       }
     ],
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "需給調整市場の価格形成において、管区間で最大3倍の売上格差が露呈し、市場の分断が鮮明化している。",
-        "東京エリアでは蓄電池の大量参入による供給過多で価格が1.13円まで急落し、超過供給による収益性の劣化が顕著である。",
-        "関西や北海道など、需給逼迫や枠に対する申し込み不足が発生するエリアでは依然として高単価が維持されており、裁定取引的視点が必要。"
+        "容量市場2030年度の公表延期は、監視委による入札精査が必要な市場の歪みや価格高騰懸念を示唆する。",
+        "蓄電所の収益性は「実効容量」の換算率に依存し、管区間で最大約30%の乖離がある。",
+        "東京エリアの換算率の低さは、kW価値の収益性において蓄電所の立地選定や投資回収計画の制約となる。"
       ],
-      "insight": "本データは系統用蓄電池の投資回収が「全国一律」ではなく、極めてローカルな需給バランスに依存する資産であることを証明しています。特に東京圏の収益低下は、調整力市場への過度な期待がリスクであることを示唆しており、今後は容量市場や卸電力市場での活用を含めた、マルチマーケットでの緻密なオペレーション能力が収益格差を分ける決定打となります。"
+      "insight": "容量市場の結果延期は、再エネ主力化に伴うkW価値の定義変容と供給力不足懸念の裏返しです。特に蓄電所において、出力ではなく管区ごとの『実効容量換算率』が収益を左右する現状は、一律の価格保証モデルを揺るがす構造的課題です。需給調整市場との兼ね合いも含め、投資回収期間の不確実性が高まっており、単なる設備投資ではなく、高度な市場最適化運用能力が資産価値を決定づけるフェーズに入ったと言えます。"
     }
   },
   {
-    "topic_name": "蓄電池販売業者が経営破綻",
+    "topic_name": "系統用蓄電池の売り案件数と地域別分布",
     "article_ids": [
-      954759
+      992810,
+      788758
     ],
     "articles": [
       {
-        "id": 954759,
-        "title": "【倒産】蓄電池や太陽光発電システムの販売・設置工事会社が破産開始決定 人件費・外注費・原材料価格の上昇などから資金繰りがひっ迫【東京商工リサーチ】（RKB毎日放送） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc3RKOXpZQlVxWTYySkJGTFNTa3lHQ1RXOWU2VlZ2UHkxQklXYnFjeEJfSGVxTWFoa2xGaW9rXzVHWUx4MEk4Y05DZVRCWG5scG5nbFpxV3ZuTXZSRFdvY3JobWxDNV9sRUJXWHBxemJKaUN5Vm5Mc0lVR1NaSEk?oc=5",
-        "published": "Wed, 23 Dec 2026 13:00:35 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc3RKOXpZQlVxWTYySkJGTFNTa3lHQ1RXOWU2VlZ2UHkxQklXYnFjeEJfSGVxTWFoa2xGaW9rXzVHWUx4MEk4Y05DZVRCWG5scG5nbFpxV3ZuTXZSRFdvY3JobWxDNV9sRUJXWHBxemJKaUN5Vm5Mc0lVR1NaSEk?oc=5\" target=\"_blank\">【倒産】蓄電池や太陽光発電システムの販売・設置工事会社が破産開始決定 人件費・外注費・原材料価格の上昇などから資金繰りがひっ迫【東京商工リサーチ】（RKB毎日放送）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "id": 992810,
+        "title": "大きな蓄電所（系統用蓄電池）の売り物はどこに 特別高圧の売り案件52件のうち34件が九州エリア、その34件はすべて権利渡し - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhSEhFMVlRUnV5a2hucXJxQXh1YmZxVTZUc084ZmNWQ2I0SlNwOXp4TUhhd05wVFowanE4bDFSOXloVnBaMDlOandFSlVVQm9VOEVma3hJQ0pPaG05Vi1IREJTNFBCRFNMU2dYcHBhRHQ0UQ?oc=5",
+        "published": "Wed, 23 Dec 2026 19:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBhSEhFMVlRUnV5a2hucXJxQXh1YmZxVTZUc084ZmNWQ2I0SlNwOXp4TUhhd05wVFowanE4bDFSOXloVnBaMDlOandFSlVVQm9VOEVma3hJQ0pPaG05Vi1IREJTNFBCRFNMU2dYcHBhRHQ0UQ?oc=5\" target=\"_blank\">大きな蓄電所（系統用蓄電池）の売り物はどこに 特別高圧の売り案件52件のうち34件が九州エリア、その34件はすべて権利渡し</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
         "primary_category": "Market Trend",
-        "reason": "蓄電池販売会社の倒産は市場の過熱と淘汰を示す重要指標",
+        "reason": "蓄電池事業のM&A・案件流通市場の分析",
+        "score": 70,
+        "is_highly_important": true
+      },
+      {
+        "id": 788758,
+        "title": "蓄電所（系統用蓄電池）の売り案件、2028年3月までに動き出す見込みは160件 2027年度の予定は中部と東京が24件ずつ、九州は7件 - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EN1ppdkZyTGlrTGRPNGZsMF9FRW1ZdFhPcERWQ0YxR0ZNbF9KaXRTZGE2VmlTUHhMOHR2bHdZZTByY0o5SDRlc1lYM2dwQXozOG1lZ2xucEJzQk42Z2ZtcFVTM29ZVFd6TWxQdVUwRVRuZw?oc=5",
+        "published": "Wed, 23 Dec 2026 16:15:31 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5EN1ppdkZyTGlrTGRPNGZsMF9FRW1ZdFhPcERWQ0YxR0ZNbF9KaXRTZGE2VmlTUHhMOHR2bHdZZTByY0o5SDRlc1lYM2dwQXozOG1lZ2xucEJzQk42Z2ZtcFVTM29ZVFd6TWxQdVUwRVRuZw?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）の売り案件、2028年3月までに動き出す見込みは160件 2027年度の予定は中部と東京が24件ずつ、九州は7件</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "蓄電池プロジェクトの動向予測",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": true,
+    "analysis": {
+      "summary_points": [
+        "特別高圧の系統用蓄電池案件が九州エリアに集中（52件中34件）しており、そのすべてが開発権利売却案件である。",
+        "2027年度の運転開始予定については、中部・東京が各24件と先行し、九州は7件に留まる。",
+        "特別高圧の連系までの期間中央値が32ヶ月に長期化しており、開発から収益化までのリードタイムが投資判断のネックとなっている。"
+      ],
+      "insight": "九州における特別高圧案件の偏在は、再エネ過多による出力制御対策の期待値の高さを示唆するが、権利売却主体である点は、開発業者が工事負担金支払後のリスク（工期遅延・コスト高）を回避したい思惑が見える。東京・中部で完工前進が見られる一方、九州は開発初期段階での流動性が高く、今後は連系リードタイムの解消速度が市場価値を左右する。"
+    }
+  },
+  {
+    "topic_name": "BlueBank、系統用蓄電池事業の第2号",
+    "article_ids": [
+      855676
+    ],
+    "articles": [
+      {
+        "id": 855676,
+        "title": "BlueBank、系統用蓄電池事業の第2号を2027年1月に開始へ - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9feTI0Zlcxd3ZpY2JmbGdQX2pVdXYyYUNnMnU5aEdUMTRWRUhMVFpNTVhKa2FCQklEdG5yelhSMTRheURfMzlCR2NCcFVTNFNGanRnby1VcU10b2VBZ192YWxXWUFocjdZZVQ0?oc=5",
+        "published": "Thu, 24 Dec 2026 07:20:32 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9feTI0Zlcxd3ZpY2JmbGdQX2pVdXYyYUNnMnU5aEdUMTRWRUhMVFpNTVhKa2FCQklEdG5yelhSMTRheURfMzlCR2NCcFVTNFNGanRnby1VcU10b2VBZ192YWxXWUFocjdZZVQ0?oc=5\" target=\"_blank\">BlueBank、系統用蓄電池事業の第2号を2027年1月に開始へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "系統用蓄電池の事業展開計画であり重要性が高い",
         "score": 75,
         "is_highly_important": true
       }
@@ -66,119 +110,89 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "太陽光・蓄電池の販売施工業者「Lext」が経営破綻",
-        "一貫体制構築や部門移管などの延命策も、コスト高と競争激化に敗北",
-        "個人向け省エネ機器市場における、小規模事業者の収益モデル崩壊が鮮明化"
+        "BlueBankが系統用蓄電池事業の第2号案件を2027年1月に始動",
+        "再生可能エネルギーの出力制御対策および電力市場の需給調整に寄与",
+        "第1号からの知見を活かし、開発・運用サイクルの加速を目指す"
       ],
-      "insight": "設置工事から販売へシフトする典型的な成長モデルを描いたが、実態は価格競争の渦中で薄利多売から抜け出せなかった。特に昨今の資材・人件費高騰は、固定費を抱える小規模施工店にとって致命的。今後は「販売・施工一貫」という武器が、逆に固定費負担としての足枷となり、地方の零細業者で淘汰が加速するだろう。"
+      "insight": "再エネ主力電源化に伴う調整力不足を背景に、単発のプロジェクトではなく『ポートフォリオ運用のスケール』を急ぐフェーズに入った。単なる設備投資ではなく、卸電力市場や容量市場、需給調整市場を横断する最適制御アルゴリズムの磨き込みこそが、BlueBankの真の競争優位性となるだろう。"
     }
   },
   {
-    "topic_name": "廃棄リチウム蓄電池の処理基準新設",
+    "topic_name": "東京ガスとヘキサ・エネルギーサービスの系統用蓄電池オフテイク契約",
     "article_ids": [
-      626126
+      928823
     ],
     "articles": [
       {
-        "id": 626126,
-        "title": "環境省、廃棄リチウム蓄電池の処理基準を新設へ。収集・運搬や保管時の火災防止策を政令で義務化 - Circular Economy Hub",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11OWZmYU9XbDZCeUxtd05tWERTTGh5WXctTmpMLVQ0YW9NR1l3UnpIYW1PZm14ZVVSN1dIZ1VpT0V1ckxRQWdsX3hrd1M1ajI1ZFk2M2tObXNWY2VHTmFMdWlBNTVTaTJhM2NjVTE2a2dnNTRjV3c?oc=5",
-        "published": "Wed, 23 Dec 2026 10:00:35 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE11OWZmYU9XbDZCeUxtd05tWERTTGh5WXctTmpMLVQ0YW9NR1l3UnpIYW1PZm14ZVVSN1dIZ1VpT0V1ckxRQWdsX3hrd1M1ajI1ZFk2M2tObXNWY2VHTmFMdWlBNTVTaTJhM2NjVTE2a2dnNTRjV3c?oc=5\" target=\"_blank\">環境省、廃棄リチウム蓄電池の処理基準を新設へ。収集・運搬や保管時の火災防止策を政令で義務化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Circular Economy Hub</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Regulation",
-        "reason": "廃棄蓄電池の処理基準新設は法規制強化の重要ニュース",
-        "score": 90,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "2027年4月施行の改正政令により、リチウム蓄電池の収集・保管・運搬基準が厳格化",
-        "年間約4万件に迫る処理施設での火災が背景、業界全体で「安全確保」が法的義務へ",
-        "「混載防止」と「物理的衝撃の排除」が重要管理項目となり、処理コストの上昇が避けられない"
-      ],
-      "insight": "単なる安全指針の提示ではなく、廃棄物処理法に基づく法的義務化は、リサイクル・静脈産業におけるゲームチェンジャーです。今後、各事業者は輸送車両の専用化や施設改修の設備投資を迫られます。法遵守はコスト増を招く一方、不適切処理業者を淘汰し、透明性の高いサーキュラーエコノミー構築に向けた不可逆的な適正化プロセスといえるでしょう。"
-    }
-  },
-  {
-    "topic_name": "四国における蓄電池産業クラスター形成計画",
-    "article_ids": [
-      287687
-    ],
-    "articles": [
-      {
-        "id": 287687,
-        "title": "四国で蓄電池の戦略産業クラスター形成 政府が計画策定 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tcEhUVDNnckV4REk0Z2xrTWVzSjFsVjlLNGpuaXpHT3AwcVl0MnhKTUFwZWluMzF0WnlVSEw4RXgtRnNiMlhPNzRxR1VKaDdBVUdLd0l6ZDRXQktvMUJudkI3dGc1Wi01MEVycw?oc=5",
-        "published": "Wed, 23 Dec 2026 07:30:07 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1tcEhUVDNnckV4REk0Z2xrTWVzSjFsVjlLNGpuaXpHT3AwcVl0MnhKTUFwZWluMzF0WnlVSEw4RXgtRnNiMlhPNzRxR1VKaDdBVUdLd0l6ZDRXQktvMUJudkI3dGc1Wi01MEVycw?oc=5\" target=\"_blank\">四国で蓄電池の戦略産業クラスター形成 政府が計画策定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Strategy",
-        "reason": "国主導の産業クラスター形成は重要政策",
-        "score": 85,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "四国全域を対象とした「蓄電池サーキュラーエコノミー」の国家戦略産業クラスター化",
-        "日亜化学、三菱ケミカル、住友金属鉱山など素材・リサイクル大手の投資を集約",
-        "2030年までに2500億円の官民投資と、将来的に3万人規模の専門人材育成を目指す"
-      ],
-      "insight": "四国が素材供給からリサイクルまでを完結させるサプライチェーンの要衝へ昇華します。特筆すべきは単なる製造拠点化ではなく、資源循環を主軸に置いた点。日亜化学らによる上流素材の国内回帰と電池のクローズドループ構築は、経済安保の観点から非常に強力です。物流インフラ整備と人材供給網の確立が、他地域に対する最大の競争優位性となるでしょう。"
-    }
-  },
-  {
-    "topic_name": "三次調整力②調達量6割減",
-    "article_ids": [
-      226226
-    ],
-    "articles": [
-      {
-        "id": 226226,
-        "title": "電気の余裕が小さい時間、三次調整力②の買う量は約6割減 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5",
-        "published": "Wed, 23 Dec 2026 13:06:37 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE91Q3J6V0h1aDhLcXQzX3NDNVlpa1dsU19XS0lULWhHcUJweDRjWkExZ2Jfak1ybnluSExMWXZ6UlJvZlE1UkRR?oc=5\" target=\"_blank\">電気の余裕が小さい時間、三次調整力②の買う量は約6割減</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Market Data",
-        "reason": "需給調整市場の需給バランスデータは重要",
-        "score": 70,
-        "is_highly_important": false
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "需給逼迫時の三次調整力②の必要量を削減する新ルールが、市場調達量の大幅減（前年比約6割）に直結した",
-        "必要量自体を抑制する仕組みの導入により、市場での公募容量が意図的に絞り込まれている",
-        "予備率低下局面では二次調整力等も市場買付量が増えない制約があり、市場流動性への影響が顕著である"
-      ],
-      "insight": "需給逼迫時に三次調整力②を市場調達から「代替手段（小規模調整力等）」へシフトさせた結果、市場の買い注文が急減した。これは単なる市場縮小ではなく、広域機関による需給管理の最適化だが、市場参加者にとってはボラティリティ予測が困難になる構造的変化だ。特に予備率5%未満での調整力供出の減退は、系統運用の硬直化を招く潜在的リスクと言える。"
-    }
-  },
-  {
-    "topic_name": "米PJMの電力容量市場入札における価格高騰",
-    "article_ids": [
-      844506
-    ],
-    "articles": [
-      {
-        "id": 844506,
-        "title": "米最大の電力容量入札、落札価格が過去最高 供給不足は2倍超 - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlTC1YQTFzR0trVUhURE5wRVRtRUlHbWdmWFoyQy1uWFQtSDBHZEtjazVFUG9MYmdub0lVeDNaVTFNbTUwZzY2X2p1VUQ2TTFNRGpTczJtMXhScGJfSVhHSmgydk5uNHBnVlEwaVZB?oc=5",
-        "published": "Wed, 23 Dec 2026 02:18:05 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBlTC1YQTFzR0trVUhURE5wRVRtRUlHbWdmWFoyQy1uWFQtSDBHZEtjazVFUG9MYmdub0lVeDNaVTFNbTUwZzY2X2p1VUQ2TTFNRGpTczJtMXhScGJfSVhHSmgydk5uNHBnVlEwaVZB?oc=5\" target=\"_blank\">米最大の電力容量入札、落札価格が過去最高 供給不足は2倍超</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "id": 928823,
+        "title": "東京ガス株式会社との宮崎県における系統用蓄電池事業に関する長期オフテイク契約締結について - シブヤ経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12Nk5XZjVreWZrX1M0dFVwS3lpWWNjekZmQ0pPbFk0d2FoRERxYURHRTN2TDMydTRtSF9tblJMMlllZ2R2MUdDbjI4YzlaMHhvT2JFWkR4dC1DRXNveTg4?oc=5",
+        "published": "Thu, 24 Dec 2026 10:11:27 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE12Nk5XZjVreWZrX1M0dFVwS3lpWWNjekZmQ0pPbFk0d2FoRERxYURHRTN2TDMydTRtSF9tblJMMlllZ2R2MUdDbjI4YzlaMHhvT2JFWkR4dC1DRXNveTg4?oc=5\" target=\"_blank\">東京ガス株式会社との宮崎県における系統用蓄電池事業に関する長期オフテイク契約締結について</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">シブヤ経済新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
         "primary_category": "Market Trend",
-        "reason": "海外市場の価格上昇は国内市場の将来予測に影響大",
+        "reason": "系統用蓄電池事業のオフテイク契約締結",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "ヘキサ・エネルギーサービスと東京ガスが宮崎県における系統用蓄電池の長期オフテイク契約を締結",
+        "福島県に続く2件目の契約であり、両社の提携関係が戦略的に深化している",
+        "開発・管理をヘキサが担い、東京ガスが運用権を保有する役割分担で収益最大化を目指す"
+      ],
+      "insight": "東京ガスが蓄電池資産を「所有」ではなく「オフテイク（運用権）」で確保する点は重要。再エネの出力制御増大に伴い、大手インカム勢がアセットを積み増す際、特定事業者と継続的な開発供給パイプラインを構築するモデルが定着しつつある。ボラティリティをヘッジしつつ、市場裁定で如何に利回り転換するかが、今後の事業継続性の試金石となる。"
+    }
+  },
+  {
+    "topic_name": "伊藤忠エネクスによる茨城県の系統用蓄電池事業への参画",
+    "article_ids": [
+      134973
+    ],
+    "articles": [
+      {
+        "id": 134973,
+        "title": "伊藤忠エネクス=茨城県で系統用蓄電池事業に参画、29年6月運転開始へ - リム情報開発株式会社",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pRDB0TDVYR19JNER6QWc3cUNsckJUR1d1OExaVm9PWHlTdHQxOUIteXNfdXROQmVsUmJlQ2ZvelVid253UXN6N3NIa180R3p0VEl6Z08wUmpmU3hyZjZHZ3VNVWdBd1U?oc=5",
+        "published": "Thu, 24 Dec 2026 09:31:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pRDB0TDVYR19JNER6QWc3cUNsckJUR1d1OExaVm9PWHlTdHQxOUIteXNfdXROQmVsUmJlQ2ZvelVid253UXN6N3NIa180R3p0VEl6Z08wUmpmU3hyZjZHZ3VNVWdBd1U?oc=5\" target=\"_blank\">伊藤忠エネクス=茨城県で系統用蓄電池事業に参画、29年6月運転開始へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">リム情報開発株式会社</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "大手による系統用蓄電池事業への参入",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "伊藤忠エネクスが茨城県神栖市で48.8MW/112.2MWhの系統用蓄電池事業へ参画",
+        "森トラストおよびグローバル・インフラ・マネジメントとの共同出資体制を構築",
+        "鹿島臨海工業地帯の電力需給調整ニーズと2029年運開を見据えた先行投資戦略"
+      ],
+      "insight": "商社らしい金融と事業のハイブリッドモデル。サフト製電池の採用による信頼性確保に加え、再エネ集積地（鹿島）というボラティリティの高いエリアを選択した点が秀逸。調整力市場での収益最大化に加え、需給調整市場の需給逼迫リスクを逆手に取った『場所の価値』を収益源に変える戦略的布石と言える。"
+    }
+  },
+  {
+    "topic_name": "AIアグリゲーション「かせぐり」による高圧系統用蓄電池の収益モデル",
+    "article_ids": [
+      283801
+    ],
+    "articles": [
+      {
+        "id": 283801,
+        "title": "高圧系統用蓄電池で月2,342万円の高収益（2026年10月中部エリア バックテスト）―AIアグリゲーション「かせぐり」、予測AIを開発しJEPX+需給調整市場で高収益モデルを構築 - Infoseek",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBOEdLUVlzVmlmUkdid2xKdjVVVnlYZkNNclk5UU5PLVFvSUxZVGpjbWJhakE5VFZWa3Z0Q0cydHd2cjJ4Y2NtVWhoZzJlZ3ZVVmpFRkExMDZwTGJJTjlJaTdUX2ludzh4a19lQk9jRU83dw?oc=5",
+        "published": "Thu, 24 Dec 2026 15:15:43 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBBOEdLUVlzVmlmUkdid2xKdjVVVnlYZkNNclk5UU5PLVFvSUxZVGpjbWJhakE5VFZWa3Z0Q0cydHd2cjJ4Y2NtVWhoZzJlZ3ZVVmpFRkExMDZwTGJJTjlJaTdUX2ludzh4a19lQk9jRU83dw?oc=5\" target=\"_blank\">高圧系統用蓄電池で月2,342万円の高収益（2026年10月中部エリア バックテスト）―AIアグリゲーション「かせぐり」、予測AIを開発しJEPX+需給調整市場で高収益モデルを構築</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "蓄電池アグリゲーションの収益モデル分析",
         "score": 80,
         "is_highly_important": true
       }
@@ -186,11 +200,131 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "PJM容量市場の落札価格が前年比11倍超の過去最高を記録",
-        "目標予備率20%に対し、実態は8%まで低下する深刻な供給力不足",
-        "データセンター需要の急拡大と、既存電源の供給力流出という需給のミスマッチが深刻化"
+        "需給調整市場の三次調整力2を用いた戦略が収益の約78%を占める",
+        "予測AIの導入で理論上限（完全予見）の約66%という高い精度を実現",
+        "アービトラージと調整力市場の複合運用による収益機会の最大化"
       ],
-      "insight": "今回の結果は、脱炭素化に伴う老朽化火力廃止の速度に対し、再エネと蓄電池の接続が追いつかず、AI需要が追い打ちをかける「供給力クラッシュ」の予兆です。価格高騰は適正な市場シグナルですが、固定費回収の不安定さが供給投資を躊躇させるジレンマを生んでおり、容量市場制度そのものの再設計を余儀なくされる歴史的転換点と言えます。"
+      "insight": "本モデルの肝は、三次調整力2の約定予測による「機会損失の回避」と「ポートフォリオ最適化」にある。従来のアービトラージ重視の運用から、調整力市場のボラティリティを戦略的に収益源へ組み替える移行が顕著だ。ただし、三次調整力2は市場流動性が低く、入札競争の激化に伴う「予測の陳腐化」が今後の大きなリスク要因となる。"
+    }
+  },
+  {
+    "topic_name": "長期脱炭素電源オークションの蓄電池落札状況",
+    "article_ids": [
+      57187
+    ],
+    "articles": [
+      {
+        "id": 57187,
+        "title": "蓄電所（系統用蓄電池）に20年の収入が決まる国の入札、落札した蓄電池は場所が読める分で東北775MW・北海道457MW、東京は0MW 当社が集計 - RBB TODAY",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VdExjTmJpaEVwOElvVWNELWs4NmxmODktNHAyMkZId1JMMTVVSGpuclE1dUdINkUzR0p5TmozdEhrb2JSQ0o0bGI4T1E5R2xtNjJzQnN1MG5LMHoxT0g1eERieVNLV2wtSDF4R2dqWS1KZ0tYZ0ViVQ?oc=5",
+        "published": "Thu, 24 Dec 2026 13:10:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1VdExjTmJpaEVwOElvVWNELWs4NmxmODktNHAyMkZId1JMMTVVSGpuclE1dUdINkUzR0p5TmozdEhrb2JSQ0o0bGI4T1E5R2xtNjJzQnN1MG5LMHoxT0g1eERieVNLV2wtSDF4R2dqWS1KZ0tYZ0ViVQ?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）に20年の収入が決まる国の入札、落札した蓄電池は場所が読める分で東北775MW・北海道457MW、東京は0MW 当社が集計</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RBB TODAY</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "国の蓄電池入札結果の分析",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "長期脱炭素電源オークションで蓄電池が計3,713MW落札されるも、地域偏在が顕著",
+        "系統制約の厳しい東北・北海道への集中に対し、東京管区の落札がゼロという不可解な結果",
+        "第3回以降の「6時間放電条件」により、リチウムイオン以外の長周期技術の台頭が加速"
+      ],
+      "insight": "本オークションは「価格」と「運用条件」の過酷な競争を浮き彫りにした。東京管区の落札ゼロは、用地確保の困難さと系統連系費用の高騰が収益モデルを圧迫している証左だ。特に第3回からの長時間放電義務化は、従来のリチウムイオン一辺倒の戦略を瓦解させ、次世代型蓄電池へのゲームチェンジャー的な転換を業界に突きつけている。"
+    }
+  },
+  {
+    "topic_name": "次世代蓄電池の技術開発",
+    "article_ids": [
+      963301
+    ],
+    "articles": [
+      {
+        "id": 963301,
+        "title": "LIB一色だった蓄電池の“多様化”が始まる - 日経クロステック",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTkFGeG9Lc25jLUpXd0ZtNUV3N3pCODhsTF9JSkd1YXR1N1p5b01yUkltU0s0aUtrU3BrdTkwRTk0ZjIzZVJEdGZRTUZfdkx0YVpmMktfOU9vUUFzbS1MclBUWWZPVTJYVjJ2bk9ZS1B5amtObV96UHhSSlNEdjYtdkVEaXR5YjVROUtwaWpsUk92WnNMOHpIaVJRTVRueHNsTlZYV2FRbENNeTZOM1h4QjY3S3dYd3lIZGtsZnlyNGxTbGNxSGprUQ?oc=5",
+        "published": "Thu, 24 Dec 2026 09:38:13 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTkFGeG9Lc25jLUpXd0ZtNUV3N3pCODhsTF9JSkd1YXR1N1p5b01yUkltU0s0aUtrU3BrdTkwRTk0ZjIzZVJEdGZRTUZfdkx0YVpmMktfOU9vUUFzbS1MclBUWWZPVTJYVjJ2bk9ZS1B5amtObV96UHhSSlNEdjYtdkVEaXR5YjVROUtwaWpsUk92WnNMOHpIaVJRTVRueHNsTlZYV2FRbENNeTZOM1h4QjY3S3dYd3lIZGtsZnlyNGxTbGNxSGprUQ?oc=5\" target=\"_blank\">LIB一色だった蓄電池の“多様化”が始まる</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経クロステック</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Technology",
+        "reason": "蓄電池技術の多様化に関するトレンド解説",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "リチウム依存脱却に向けたNa、Zn、Fe等へのキャリア多様化が加速",
+        "コスト追求型とエネルギー密度追求型の二極化が進む技術開発",
+        "CO2やアニオン利用など、従来のアプローチを覆すブレークスルーの台頭"
+      ],
+      "insight": "脱リチウムは単なる代替材料の選定ではない。Naイオンによる低コスト・量産シフトと、多価イオンやアニオン利用による容量の次元上昇が同時進行している。業界は『LIB一強』という資源的ボトルネックを、材料科学のパンドラの箱を開けることで解消し、エネルギー密度の限界突破と資源地政学リスクからの脱却という二正面作戦へ突入した。"
+    }
+  },
+  {
+    "topic_name": "需給調整市場における蓄電池向けの枠利用状況",
+    "article_ids": [
+      475426
+    ],
+    "articles": [
+      {
+        "id": 475426,
+        "title": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5",
+        "published": "Thu, 24 Dec 2026 22:18:55 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5\" target=\"_blank\">蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trend",
+        "reason": "蓄電池の系統混雑状況分析",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "需給調整市場の一次調整力オフライン枠において、東京・中部・九州で需給が極めて逼迫（枠の満杯率高騰）",
+        "蓄電池側の参入意欲は急加速し、半年で申し込み容量が約4.8倍に急増したが、枠自体は据え置かれる構造的ボトルネックが発生",
+        "関西・中国等での枠の利用率の低さと特定エリアへの集中という、地域間での「調整力調達のミスマッチ」が鮮明化"
+      ],
+      "insight": "蓄電池の急速な普及に対し、市場設計上の『枠』が追いつかず、需給調整市場が投資回収のボトルネック化しつつあります。特に東京・中部の逼迫は、単なる需給の問題ではなく、通信設備投資を回避したい小規模蓄電池の『オフライン枠への一極集中』を示唆。今後、政府には枠の拡大と、エリアを跨いだ調整力の相互融通（市場の広域化）という制度の抜本的見直しが不可避となるでしょう。"
+    }
+  },
+  {
+    "topic_name": "電力安定供給ワーキンググループにおける供給力確保策の検討",
+    "article_ids": [
+      824227
+    ],
+    "articles": [
+      {
+        "id": 824227,
+        "title": "厳しさを増す電力需給の見通し 短期・中長期の供給力確保策の動向：第9回「電力安定供給WG」（1/3 ページ） - スマートジャパン - ITmedia",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kVVE1NjNJeEUtaURQeW10Q0ZnOUk0enloaENoUnk0Rlpxby1KalpIS1FEUkpZYXN3b1NVVGVvM2Q1YkFrMFdFZ2dURWQ2anlDeS01UFZBMGVsTHMxR2lWWDRjVzluazE4d3h6dEVPS0xjMllf?oc=5",
+        "published": "Thu, 24 Dec 2026 22:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5kVVE1NjNJeEUtaURQeW10Q0ZnOUk0enloaENoUnk0Rlpxby1KalpIS1FEUkpZYXN3b1NVVGVvM2Q1YkFrMFdFZ2dURWQ2anlDeS01UFZBMGVsTHMxR2lWWDRjVzluazE4d3h6dEVPS0xjMllf?oc=5\" target=\"_blank\">厳しさを増す電力需給の見通し 短期・中長期の供給力確保策の動向：第9回「電力安定供給WG」（1/3 ページ） - スマートジャパン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ITmedia</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Policy",
+        "reason": "国による電力需給の安定供給施策",
+        "score": 85,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "需給逼迫エリアにおける予備率3%割れが現実味を帯び、補完オークションの導入が急務",
+        "休廃止予定の火力電源を囲い込む仕組みへと転換し、予備電源制度を統合・簡素化",
+        "データセンター等の需要急増と脱炭素電源のリードタイムの乖離が構造的なリスクに"
+      ],
+      "insight": "容量市場のメインオークションが『将来の供給力確保』として機能不全を起こしている証左だ。補完オークションは単なる延命措置ではなく、脱炭素と安定供給の二兎を追う過程で生じた『調整コスト』の顕在化。今後は予備率3％という最低ラインが実質的な投資指標となり、事業者の撤退戦略と政策誘導の綱引きが激化する。"
     }
   }
 ]
