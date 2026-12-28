@@ -1,64 +1,20 @@
 [
   {
-    "topic_name": "系統用蓄電池の投資・財務戦略",
+    "topic_name": "蓄電池・電源産業戦略の改定",
     "article_ids": [
-      609918,
-      709759
+      214650
     ],
     "articles": [
       {
-        "id": 609918,
-        "title": "電力会社と住宅・建設会社はなぜ組むのか――東京電力と大和ハウス工業の系統用蓄電所提携を読み解くウェビナーを開催 - PR TIMES",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpMllOSWo1YUJlVDhfUXpyOF9kS0RwREl5TlEzNzdacFFPZHhsRGtKMUg5RnRNOFRSamxKeTlxRk5SckpwRl80OXhQZVROQVlJdG5GMEZLM3NLd21za0lMSWFyN1czTk54VG13?oc=5",
-        "published": "Sat, 26 Dec 2026 09:00:01 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBpMllOSWo1YUJlVDhfUXpyOF9kS0RwREl5TlEzNzdacFFPZHhsRGtKMUg5RnRNOFRSamxKeTlxRk5SckpwRl80OXhQZVROQVlJdG5GMEZLM3NLd21za0lMSWFyN1czTk54VG13?oc=5\" target=\"_blank\">電力会社と住宅・建設会社はなぜ組むのか――東京電力と大和ハウス工業の系統用蓄電所提携を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "id": 214650,
+        "title": "国の蓄電池戦略はなぜ名称ごと変わったのか――「蓄電池・電源産業戦略」への改称を読み解くウェビナーを開催 - PR TIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XWkRkOVJQcV9wVTNiRGRjVUZ0VGxNTlMyc3IteUVrLWlTWWtYZEc2R0xHNVQ1Tk9GUlF0RmZkZm9rbXhQVjlfYmdLdnpqYnVzemlRaDhUdTZOWGFtVHFILUhaNnIteFgxb3RB?oc=5",
+        "published": "Sun, 27 Dec 2026 09:00:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5XWkRkOVJQcV9wVTNiRGRjVUZ0VGxNTlMyc3IteUVrLWlTWWtYZEc2R0xHNVQ1Tk9GUlF0RmZkZm9rbXhQVjlfYmdLdnpqYnVzemlRaDhUdTZOWGFtVHFILUhaNnIteFgxb3RB?oc=5\" target=\"_blank\">国の蓄電池戦略はなぜ名称ごと変わったのか――「蓄電池・電源産業戦略」への改称を読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "電力会社と建設会社の連携は蓄電所ビジネスのモデルケースとして重要。",
-        "score": 75,
-        "is_highly_important": true
-      },
-      {
-        "id": 709759,
-        "title": "公認会計士が読み解く「系統用蓄電池投資の財務・税務戦略」【第2回】大胆な投資促進税制と即時償却によるキャッシュフローへの影響 - 新電力ネット",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TQ0RaQlZITmdQTmFIM3N3OWlYQ0ZnemdXNTJMeFdYY3BDY0xnZ016T3RVSFoyS0ptMFB4Z19fTnV2TlhVRlNydQ?oc=5",
-        "published": "Fri, 25 Dec 2026 23:34:08 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TQ0RaQlZITmdQTmFIM3N3OWlYQ0ZnemdXNTJMeFdYY3BDY0xnZ016T3RVSFoyS0ptMFB4Z19fTnV2TlhVRlNydQ?oc=5\" target=\"_blank\">公認会計士が読み解く「系統用蓄電池投資の財務・税務戦略」【第2回】大胆な投資促進税制と即時償却によるキャッシュフローへの影響</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新電力ネット</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Finance",
-        "reason": "系統用蓄電池の投資・税務面の解説は実務者にとって極めて有用。",
-        "score": 85,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": true,
-    "analysis": {
-      "summary_points": [
-        "東電・大和ハウスの提携に見る『電力インフラ運用力』と『用地造成力』の相互補完による大規模開発の標準化",
-        "「大胆な投資促進税制」を活用した即時償却によるIRRの劇的な改善（10.9%→13.7%）が投資の呼び水となる",
-        "SPCを活用した外部資本の導入と、経産省の蓄電池戦略に基づく税制優遇が、系統用蓄電池の事業化を加速させる"
-      ],
-      "insight": "系統用蓄電池ビジネスは、単なる機器売買から「大規模プロジェクト開発×税務エンジニアリング」の融合へとフェーズが移行した。特に即時償却は単なる節税ではなく、初期のフリーキャッシュフローを最大化し、プロジェクトの加重平均資本コスト(WACC)を押し下げる戦略的ツールである。今後は、税務レバレッジを前提としたSPC組成能力と、調整力市場での収益最大化を両立できるプレイヤーだけが寡占的地位を築く。"
-    }
-  },
-  {
-    "topic_name": "容量市場における系統用蓄電池への拠出金",
-    "article_ids": [
-      429653
-    ],
-    "articles": [
-      {
-        "id": 429653,
-        "title": "蓄電所（系統用蓄電池）や発電所に払う「容量市場」のお金、電気の会社への仮の請求は2027年度分が約1兆4,606億円 前の年度の約1.6倍 - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ScnUxVXlHOV9fdl9IQmNXdE5nNHNLa3dJbHRHbzg2UG1EYThNY2hOSjljT1ZNZFJrVVFVWlZRYldZNE11eVhQSkxNX2tiT3dHdndYNHl3NGY3Qzk1Q2QwTHI5SGdyREVLVWtrdkpzcUtmQQ?oc=5",
-        "published": "Fri, 25 Dec 2026 20:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9ScnUxVXlHOV9fdl9IQmNXdE5nNHNLa3dJbHRHbzg2UG1EYThNY2hOSjljT1ZNZFJrVVFVWlZRYldZNE11eVhQSkxNX2tiT3dHdndYNHl3NGY3Qzk1Q2QwTHI5SGdyREVLVWtrdkpzcUtmQQ?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）や発電所に払う「容量市場」のお金、電気の会社への仮の請求は2027年度分が約1兆4,606億円 前の年度の約1.6倍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Policy & Regulation",
-        "reason": "容量市場の支払い増大は電力市場全体に与える影響が大きく重要。",
+        "primary_category": "Policy",
+        "reason": "国家戦略の方向性に関わる重要な制度変更の解説",
         "score": 85,
         "is_highly_important": true
       }
@@ -66,29 +22,29 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "容量拠出金が2027年度は約1.46兆円へ急増、前年度比1.6倍のインフレ圧力",
-        "長期脱炭素電源オークション（LDA）分が加わり、電源の固定費回収負担が増大",
-        "メインオークション単価が5,226円から7,847円へ上昇し、小売事業者の調達コストを押し上げ"
+        "「蓄電池産業戦略」から「蓄電池・電源産業戦略」への名称変更によるパラダイムシフト",
+        "電池単体製造から『電源システム全体』を最適化するソリューションビジネスへの転換",
+        "エネルギー密度至上主義から、パワー密度と信頼性重視への評価軸の再定義"
       ],
-      "insight": "容量拠出金の急増は、再エネ主力化に伴う調整力確保と電源脱炭素化という「エネルギー安全保障コスト」の顕在化です。2029年度には2兆円超も視野に入り、小売事業者の収益圧迫は不可避。託送料金や電気料金への転嫁が加速することで、蓄電池やDR（デマンドレスポンス）等の分散型リソースへの投資回収インセンティブと、需要家側の節電努力の二極化が一段と鮮明になるでしょう。"
+      "insight": "今回の戦略改称は、日本が「素材・電池単体」のコスト競争で中国勢に勝てない現実を直視し、電源制御やEMS、安全性を含む「システム統合力」で勝負する決意の表れです。特にAIデータセンターの急増で系統安定化（調整力）の重要性が増す中、安価な汎用品ではなく、高付加価値な信頼性市場を創出することで、市場成長率を上回るシェア獲得を狙う野心的な舵取りと言えます。"
     }
   },
   {
-    "topic_name": "住友化学による東レ韓国子会社買収",
+    "topic_name": "蓄電所投資の仕組みとリスク",
     "article_ids": [
-      883620
+      739830
     ],
     "articles": [
       {
-        "id": 883620,
-        "title": "住友化学、東レの韓国子会社買収の狙い…蓄電池向け基材拡充（ニュースイッチ） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tR1dHaVVrODV3YnA1VlJwWVFJblFkSm5WMUpOalRjUG5oWjkyYnRXbExDSUdCMWhSb19zOVVYNGF3WjVidnB5TV9KcEJVcmN6S1QwZmgxUzJEXzVpSmx0RmtRWTB0Si1HSW8zVDY1RUhlRnA1dzdJbGd5dTFHNU0?oc=5",
-        "published": "Sat, 26 Dec 2026 01:03:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1tR1dHaVVrODV3YnA1VlJwWVFJblFkSm5WMUpOalRjUG5oWjkyYnRXbExDSUdCMWhSb19zOVVYNGF3WjVidnB5TV9KcEJVcmN6S1QwZmgxUzJEXzVpSmx0RmtRWTB0Si1HSW8zVDY1RUhlRnA1dzdJbGd5dTFHNU0?oc=5\" target=\"_blank\">住友化学、東レの韓国子会社買収の狙い…蓄電池向け基材拡充（ニュースイッチ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "id": 739830,
+        "title": "30％超の高利回りうたう商品も、急拡大する「蓄電所」投資の仕組みとリスク - 楽待",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4QlhDVVcwYXN0dFV1WlppZlhqN2owYmVaTUpYTFhLTVJkMTlWbHpodjdYWW0zckN3QjgwMTMyLVVqcURQZkMtQUZabXBhcWhTck11bUF3?oc=5",
+        "published": "Sun, 27 Dec 2026 09:00:22 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4QlhDVVcwYXN0dFV1WlppZlhqN2owYmVaTUpYTFhLTVJkMTlWbHpodjdYWW0zckN3QjgwMTMyLVVqcURQZkMtQUZabXBhcWhTck11bUF3?oc=5\" target=\"_blank\">30％超の高利回りうたう商品も、急拡大する「蓄電所」投資の仕組みとリスク</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">楽待</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Supply Chain",
-        "reason": "蓄電池の部材供給網に関する戦略的な企業買収であり業界的に重要。",
+        "primary_category": "Market",
+        "reason": "投資市場の拡大とリスク啓発、社会的重要度大",
         "score": 70,
         "is_highly_important": true
       }
@@ -96,59 +52,29 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "住友化学が東レの韓国セパレーター拠点（TBSK）を買収し、基材調達から塗工までの一貫生産体制を構築",
-        "EV市場の停滞による赤字事業を東レが切り離し、住友化学が蓄電池の安全・高付加価値化に向けた戦略的リソースとして再定義",
-        "AIデータセンター向けバックアップ電源など、高耐熱が求められる蓄電池市場へアラミド塗工技術で攻勢を強める"
+        "需給調整市場のボラティリティを収益源とするアービトラージビジネスの定着",
+        "FIT/FIP制度の出口戦略としての蓄電所活用と、長期運用における劣化リスクの不透明性",
+        "利回り先行の投資勧誘に対し、系統接続制約やメンテナンスコストが収益を圧迫する構造的課題"
       ],
-      "insight": "EV成長鈍化で赤字に喘ぐセパレーター汎用品事業を、住友化学が「アラミドによる高耐熱化」という差別化のフックで再構築する動きだ。素材の垂直統合はコスト競争力だけでなく、次世代電池の設計自由度を握るための布石。汎用基材のコモディティ化が進む中で、耐熱性という付加価値を軸にした勝ち筋を見極めた、極めて実利的なM&Aと言える。"
+      "insight": "蓄電所投資は、単なる売電装置から電力市場のバランサーへと役割が変容しています。高利回りの裏側には、系統増強コストや充放電回数制限といった技術的制約が潜んでおり、収益モデルの持続可能性は市場価格のボラティリティと充放電効率に依存します。表面的な利回りに惑わされず、運用保守コストと耐用年数を考慮した『実効利回り』の精査が投資家には不可欠です。"
     }
   },
   {
-    "topic_name": "熊本県有施設への太陽光発電および蓄電池導入事業",
+    "topic_name": "AIデータセンター建設促進に向けた規制見直し答申",
     "article_ids": [
-      230329
+      324018
     ],
     "articles": [
       {
-        "id": 230329,
-        "title": "熊本県の県有2施設を対象とした太陽光発電・蓄電池導入に係るPPA事業者に選定 - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UTFdPUDllQWlyZ1RkTUZpaVFGZEVGdFhaancyODYyZTBYNVRVby1odEJ5TmlLT1dEb2FzcGkwUGw3QTliWXB3OUcwc0U2N0otUTlYcHdtOWRNbzFQV2pWZVlrdHFEQm9QSTNrOVF4MGJTdw?oc=5",
-        "published": "Fri, 25 Dec 2026 18:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9UTFdPUDllQWlyZ1RkTUZpaVFGZEVGdFhaancyODYyZTBYNVRVby1odEJ5TmlLT1dEb2FzcGkwUGw3QTliWXB3OUcwc0U2N0otUTlYcHdtOWRNbzFQV2pWZVlrdHFEQm9QSTNrOVF4MGJTdw?oc=5\" target=\"_blank\">熊本県の県有2施設を対象とした太陽光発電・蓄電池導入に係るPPA事業者に選定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+        "id": 324018,
+        "title": "ＡＩデータセンター建設促進へ 首相に規制見直しを答申 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MR2RaQWhJUjl4QjRVblR4aGNhMHBYMkF6TkV1STdsZzFJZmFUSzZpXzlFWVVJYnZLRTNmQlR3aWNrVXIyX3VXb1dGNjNTNHEwckVkYVRFSTBFblltTC1kTGUtaw?oc=5",
+        "published": "Sun, 27 Dec 2026 07:57:32 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MR2RaQWhJUjl4QjRVblR4aGNhMHBYMkF6TkV1STdsZzFJZmFUSzZpXzlFWVVJYnZLRTNmQlR3aWNrVXIyX3VXb1dGNjNTNHEwckVkYVRFSTBFblltTC1kTGUtaw?oc=5\" target=\"_blank\">ＡＩデータセンター建設促進へ 首相に規制見直しを答申</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Local News",
-        "reason": "自治体単位のPPA導入事例。地域情報の範疇。",
-        "score": 75,
-        "is_highly_important": false
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "熊本県の公共施設2カ所において、PPAモデルによる太陽光発電・蓄電池・V2X導入事業を始動",
-        "屋根設置が困難な施設に対し、利便性の高い「後方支持型ソーラーカーポート」を活用し設置の制約を克服",
-        "災害時のBCP強化を前提に、長期運用を見据えた高品質機器の選定とサイバーセキュリティ(JC-STAR)への対応を徹底"
-      ],
-      "insight": "本案件は、単なる再エネ導入を超え、蓄電池の劣化を考慮した長期容量担保と、V2Xによる防災拠点化を両立させた「公共インフラのレジリエンス強化」モデルです。特に古い建物への適応策としてソーラーカーポートを選択した点は重要で、今後の公共施設脱炭素化のボトルネックを解消する標準的なロールモデルとして高く評価できます。"
-    }
-  },
-  {
-    "topic_name": "デジタルグリッド柏井町蓄電所の受電開始",
-    "article_ids": [
-      156125
-    ],
-    "articles": [
-      {
-        "id": 156125,
-        "title": "デジタルグリッドの柏井町蓄電所が受電開始：時事ドットコム - 時事ドットコム",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNR0RqMVpYV1c2bW9pLVI4Z0E4QkZrbG9sMHBlVWxPcHdZamhlZER4N1FMQWxjbjc1ejVEVmJzelRyZmdSVFh4aUI4d25IckhHRnlQb0M5WEJfVzdJLVI5Ny1XOF9yckxDbG00?oc=5",
-        "published": "Fri, 25 Dec 2026 22:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBNR0RqMVpYV1c2bW9pLVI4Z0E4QkZrbG9sMHBlVWxPcHdZamhlZER4N1FMQWxjbjc1ejVEVmJzelRyZmdSVFh4aUI4d25IckhHRnlQb0M5WEJfVzdJLVI5Ny1XOF9yckxDbG00?oc=5\" target=\"_blank\">デジタルグリッドの柏井町蓄電所が受電開始：時事ドットコム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "具体的な系統用蓄電所の受電開始は市場成長を示す指標として重要。",
+        "primary_category": "Policy",
+        "reason": "AIデータセンター向け電力供給政策の議論",
         "score": 70,
         "is_highly_important": true
       }
@@ -156,11 +82,11 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "デジタルグリッドが千葉県柏井町にて2MW弱の系統用蓄電所を受電開始",
-        "自社アセット運用の内製化を加速、2027年7月までに自社保有30MW規模へ拡大",
-        "運用受託（300MW超）と自社開発、プラットフォーム事業の三位一体体制を構築"
+        "AIデータセンター設置に伴うリチウムイオン蓄電池（BESS）の設置規制の緩和",
+        "既存の消防法や危険物規制と最新技術の乖離を埋める制度の刷新",
+        "国内投資の呼び込みとインフラのボトルネック解消に向けた横断的アプローチ"
       ],
-      "insight": "同社はこれまで運用受託で培った市場分析力を、自社アセットという『実験場』で収益化する垂直統合モデルへ移行している。注目すべきは300MW規模の受託データを用いたアルゴリズムの磨き込みだ。金融工学の知見を強みに、市場のボラティリティを自社アセットでどう利益最大化させるか、その運用精度の高さが業界内での試金石となる。"
+      "insight": "データセンター建設の最大の壁であった消防法等の危険物規制にメスが入った意義は極めて大きい。特に蓄電池の火災リスク管理に対し、現状の画一的規制から『リスクベースアプローチ』への転換が進めば、設置スペースや設備コストの最適化が可能となる。電力需要の急増に対し、単なる送電網増強ではなく、蓄電池活用によるグリッド運用効率化がようやく国家戦略の主戦場となる。"
     }
   }
 ]
