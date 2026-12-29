@@ -1,0 +1,92 @@
+[
+  {
+    "topic_name": "廃棄リチウム蓄電池の適正処理に関する廃棄物処理法施行規則の改正",
+    "article_ids": [
+      382005
+    ],
+    "articles": [
+      {
+        "id": 382005,
+        "title": "環境省、廃棄リチウム蓄電池の処理委託時に契約書などへの明記を義務化。排出事業者の保管基準も強化 - Circular Economy Hub",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MzRtZXhwTWZhU3A1Wks1dlBrUXVWbmRZTmQ0cFdBRXJrT0VrYl96alNsemNYdXgwMzVsWEJLemtpZzB0Y05lUFNpamFvQmFVLVhkdXRSV1VoVVF6UUpXNEFVMFBwdFhzZ3RoX1FRMXlzaTM1cDUzaFk2MUM?oc=5",
+        "published": "Mon, 28 Dec 2026 01:00:11 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE03MzRtZXhwTWZhU3A1Wks1dlBrUXVWbmRZTmQ0cFdBRXJrT0VrYl96alNsemNYdXgwMzVsWEJLemtpZzB0Y05lUFNpamFvQmFVLVhkdXRSV1VoVVF6UUpXNEFVMFBwdFhzZ3RoX1FRMXlzaTM1cDUzaFk2MUM?oc=5\" target=\"_blank\">環境省、廃棄リチウム蓄電池の処理委託時に契約書などへの明記を義務化。排出事業者の保管基準も強化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Circular Economy Hub</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Policy/Regulation",
+        "reason": "環境省による廃棄電池の規制強化であり重要。",
+        "score": 85,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "リチウムイオン二次電池の廃棄に伴う火災リスク増大を受け、廃棄物処理法が実務レベルで厳格化",
+        "排出事業者に対する保管基準の明文化と、契約書およびマニフェストへの明記義務化が決定",
+        "2027年4月施行に向け、混入リスクへの免責定義や対象範囲の明確化など、運用上の猶予とガイドライン策定を並行"
+      ],
+      "insight": "年間約4万件もの火災事故は、静脈産業にとってコスト増とリスク増の両面で致命的だ。今回の規制は、単なる管理責任の転嫁ではなく、サプライチェーン全体でのトレーサビリティ強化を狙っている。今後は、排出時の「非破壊検査」や「AI検知」といった高度な選別ソリューションが、コンプライアンス遵守の必須要件として急速に市場化されるだろう。"
+    }
+  },
+  {
+    "topic_name": "系統用蓄電池の安全性評価指標に関するウェビナー開催",
+    "article_ids": [
+      371618
+    ],
+    "articles": [
+      {
+        "id": 371618,
+        "title": "蓄電池は容量だけで選べるのか――NITEが示した安全性の新しいものさしを読み解くウェビナーを開催 - イザ！",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41N0NkM1R4TzRHaWxIMlppSFJPV1ZfU0F6RllqclBQVmQ1WDF1OWpxTG9XNDlUMldoSmJfcFE0WV9GRTJLWmhpSjBiNWZ3TlFQVDFvRW8wWkw1Z29GUFB3TW9wRHZOcTZxY3dUU3EyczlvSzNUUEtOcTh3?oc=5",
+        "published": "Mon, 28 Dec 2026 09:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE41N0NkM1R4TzRHaWxIMlppSFJPV1ZfU0F6RllqclBQVmQ1WDF1OWpxTG9XNDlUMldoSmJfcFE0WV9GRTJLWmhpSjBiNWZ3TlFQVDFvRW8wWkw1Z29GUFB3TW9wRHZOcTZxY3dUU3EyczlvSzNUUEtOcTh3?oc=5\" target=\"_blank\">蓄電池は容量だけで選べるのか――NITEが示した安全性の新しいものさしを読み解くウェビナーを開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">イザ！</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Safety/Tech",
+        "reason": "NITEによる安全基準の見解は業界動向として重要。",
+        "score": 75,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "容量重視の発注から、NITEガイドラインに基づいた『Class（耐環境性）』と『Grade（継続稼働性）』という定量的安全性評価への転換。",
+        "重要インフラ15分野での導入拡大を想定し、発注側である自治体や事業者が仕様書へ容易に反映可能なフレームワークを提供。",
+        "海外製蓄電池による事故リスクと市場の急拡大を背景に、安全性能が調達選定の決定的な競争軸となるトレンド。"
+      ],
+      "insight": "蓄電池のコモディティ化が進む中、安価な海外製品の選定は火災リスクという負債を抱える懸念がある。今後は『容量単価』による単純比較は淘汰され、NITEガイドラインに準拠したレジリエンス評価（Grade）が、資産価値を担保する標準仕様となる。調達担当者の知識格差を埋める動きは、市場の健全な淘汰を加速させ、技術的優位性を持つ国内勢への再評価につながるだろう。"
+    }
+  },
+  {
+    "topic_name": "北海道・東北・東京間海底送電線の稼働時期予測と蓄電所立地への影響",
+    "article_ids": [
+      232708
+    ],
+    "articles": [
+      {
+        "id": 232708,
+        "title": "蓄電所（系統用蓄電池）の場所選びに 北海道・東北・東京を海底でつなぐ送電線、動き出すのは早くても10年近く先 公表の工期を当社が足した見通し - イザ！",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mUzZDN3RteFkxLWlYTnRna2ZrN0RoYnU3M3JMeW1nNUtCenVJdE12SFpHUGJZT3VrSnAxcE1oU2xsc3R3QU5hVmwyM0Zmb1BERnVwcnlLWDdnVS05YUdPdWx3VTJEUXdxcTQ3S2loNVY4YlpKT1UwZUFn?oc=5",
+        "published": "Mon, 28 Dec 2026 06:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1mUzZDN3RteFkxLWlYTnRna2ZrN0RoYnU3M3JMeW1nNUtCenVJdE12SFpHUGJZT3VrSnAxcE1oU2xsc3R3QU5hVmwyM0Zmb1BERnVwcnlLWDdnVS05YUdPdWx3VTJEUXdxcTQ3S2loNVY4YlpKT1UwZUFn?oc=5\" target=\"_blank\">蓄電所（系統用蓄電池）の場所選びに 北海道・東北・東京を海底でつなぐ送電線、動き出すのは早くても10年近く先 公表の工期を当社が足した見通し</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">イザ！</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Infrastructure",
+        "reason": "広域送電網の整備と蓄電池立地の関係性。",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "日本海ルート海底送電線の稼働は最短でも2037年末と予測",
+        "漁業権等の合意形成の難航が長期化の主要因であり、計画確定も2027年度末へ二度目の延期",
+        "地域間連系容量の増強が2030年代後半まで限定的となるため、系統用蓄電池の立地戦略に影響必至"
+      ],
+      "insight": "本プロジェクトの遅延は、北日本の再エネ開発と首都圏の需給調整に決定的な空白期間を生む。広域連系によるエリア調整力が期待できないため、蓄電池投資は「連系線待ち」の広域最適化モデルではなく、ボトルネック内での地産地消・局所的過負荷緩和を狙う「地域特化型」のフェーズへと戦術転換を余儀なくされるだろう。"
+    }
+  }
+]
