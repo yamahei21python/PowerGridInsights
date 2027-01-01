@@ -1,214 +1,64 @@
 [
   {
-    "topic_name": "日本蓄電池株式会社による鹿児島県姶良市の系統用蓄電所受電開始",
+    "topic_name": "各地で系統用蓄電所の建設本格化",
     "article_ids": [
-      190950,
-      817780
+      171558,
+      612244
     ],
     "articles": [
       {
-        "id": 190950,
-        "title": "【日本蓄電池株式会社】鹿児島県姶良市にて系統用蓄電施設「NC姶良市加治木町蓄電所」受電開始 - PR TIMES",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iclFyRS1MTnlzQ1g4UTNBU2dqd1hVaUpPaEhiY1JjWkFBQTBYNUx4WGtjY2ZaZnBtWUdJNzFoR0JEblE0TEszck9QblQta0NTRHFVWk9Ia2tQNF9BejdFWF8xOV9zdkVWX19J?oc=5",
-        "published": "Tue, 29 Dec 2026 01:00:01 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1iclFyRS1MTnlzQ1g4UTNBU2dqd1hVaUpPaEhiY1JjWkFBQTBYNUx4WGtjY2ZaZnBtWUdJNzFoR0JEblE0TEszck9QblQta0NTRHFVWk9Ia2tQNF9BejdFWF8xOV9zdkVWX19J?oc=5\" target=\"_blank\">【日本蓄電池株式会社】鹿児島県姶良市にて系統用蓄電施設「NC姶良市加治木町蓄電所」受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+        "id": 171558,
+        "title": "千歳に系統用蓄電所、27年1月稼働へ 市内で開所式 - 北海道新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlFPMjNQNllVb2h2VlFGQVJrUmdKbGdDZjVDUnJ0ZUptdkFxOTJfWUhxcjM5UnFwbjV3clhNUlhBYmlYcEFfek0zRnVNcndpTTF0NWlndFl2a01xd0xHQzBPZkdweTdsSFZQbnpqZ1FrOUVxNEZIR0FlNVhwTEZjTGEzVTQ4SU5P?oc=5",
+        "published": "Thu, 31 Dec 2026 14:34:25 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlFPMjNQNllVb2h2VlFGQVJrUmdKbGdDZjVDUnJ0ZUptdkFxOTJfWUhxcjM5UnFwbjV3clhNUlhBYmlYcEFfek0zRnVNcndpTTF0NWlndFl2a01xd0xHQzBPZkdweTdsSFZQbnpqZ1FrOUVxNEZIR0FlNVhwTEZjTGEzVTQ4SU5P?oc=5\" target=\"_blank\">千歳に系統用蓄電所、27年1月稼働へ 市内で開所式</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "蓄電所稼働",
-        "reason": "系統用蓄電所の受電開始は市場成長を示す重要な指標。",
-        "score": 75,
+        "primary_category": "Market Trends",
+        "reason": "北海道千歳市の系統用蓄電所の稼働開始という地域一次情報。",
+        "score": 80,
         "is_highly_important": true
       },
       {
-        "id": 817780,
-        "title": "日本蓄電池、鹿児島県姶良市加治木町の系統用蓄電所で受電開始 - とれまがニュース",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jVGZBTkNtaldSRUFmTGJxeDh2cm15SGg3eWYtSXZfZkpuZ0Zad0xodVp3X0Z6ZmJtcng1V2dFUlQzck5FQWpEbGVaT19fdzl5TTJ1Ym81WkxxcklMWVAzUUEwN0FaZw?oc=5",
-        "published": "Tue, 29 Dec 2026 03:53:03 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jVGZBTkNtaldSRUFmTGJxeDh2cm15SGg3eWYtSXZfZkpuZ0Zad0xodVp3X0Z6ZmJtcng1V2dFUlQzck5FQWpEbGVaT19fdzl5TTJ1Ym81WkxxcklMWVAzUUEwN0FaZw?oc=5\" target=\"_blank\">日本蓄電池、鹿児島県姶良市加治木町の系統用蓄電所で受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">とれまがニュース</font>",
+        "id": 612244,
+        "title": "【日本蓄電池株式会社】宮崎県都城市にて系統用蓄電施設「NC都城市大岩田町蓄電所」蓄電池設置開始 - 山口新聞 電子版",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yRDVyNDlTcThfT083NGdZWTd2VDUtc1hmYjh1bXRFTWN4RWNIc3JrN2ZMMnM2X0s3WlAyOFQ1TmtnTTZHRjlJbGlCUHBwbk9sMlVuaGhWRkp2Nzh5Nl9aSjhzQnFnTmJFWG9CM2EzQ3ZZN3lhRFl6Ng?oc=5",
+        "published": "Thu, 31 Dec 2026 08:40:29 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5yRDVyNDlTcThfT083NGdZWTd2VDUtc1hmYjh1bXRFTWN4RWNIc3JrN2ZMMnM2X0s3WlAyOFQ1TmtnTTZHRjlJbGlCUHBwbk9sMlVuaGhWRkp2Nzh5Nl9aSjhzQnFnTmJFWG9CM2EzQ3ZZN3lhRFl6Ng?oc=5\" target=\"_blank\">【日本蓄電池株式会社】宮崎県都城市にて系統用蓄電施設「NC都城市大岩田町蓄電所」蓄電池設置開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山口新聞 電子版</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "蓄電所稼働",
-        "reason": "系統用蓄電所の稼働に関するニュース。",
-        "score": 70,
+        "primary_category": "Market Trends",
+        "reason": "宮崎県での系統用蓄電所の建設開始という地域一次情報。",
+        "score": 80,
         "is_highly_important": true
       }
     ],
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "日本蓄電池株式会社が鹿児島県姶良市にて約2MW/8MWh規模の系統用蓄電所を受電開始",
-        "CATL製セルとTMEIC製PCSの組み合わせによる高効率・高信頼性のシステム構築",
-        "JEPX・需給調整市場・容量市場の3市場をマルチユースし、防災機能も兼ね備えた地域分散型拠点"
+        "北海道千歳市および宮崎県都城市において、系統用蓄電所の建設・稼働計画が加速している",
+        "再エネ導入拡大に伴う需給調整力の確保が、地域インフラとしての最優先課題となっている",
+        "専門事業者による開発から運営までの一貫したサプライチェーン構築が進展している"
       ],
-      "insight": "定格出力に対し約4時間の容量（8.1MWh）を持つ本施設は、卸売市場のアービトラージに加え、需給調整市場や容量市場での収益最大化を狙う標準的かつ堅実な構成です。CATL×TMEICという業界鉄板の組み合わせにより技術的リスクを極小化しつつ、地域分散型拠点としてレジリエンスを付加価値化するモデルは、今後の地方における系統用蓄電所の模範的なトレンドと言えます。"
+      "insight": "再エネ出力制御が常態化する中、系統用蓄電所の配置は『地産地消・局所調整』のフェーズへ移行した。特に北海道のような再エネ過多エリアと、九州のような系統制約が厳しいエリアでの同時展開は、全国規模でバランシングリソースの最適化が進んでいる証左だ。今後は単なる容量確保ではなく、卸電力市場や容量市場での収益性を考慮した高度な運用アルゴリズムの優劣が、事業者の生存を左右するだろう。"
     }
   },
   {
-    "topic_name": "米Zeo Energyの家庭用蓄電池販売",
+    "topic_name": "系統用蓄電池の参入条件変更",
     "article_ids": [
-      378073
+      954097
     ],
     "articles": [
       {
-        "id": 378073,
-        "title": "米Zeo Energy、連邦エネルギー制度改革をテコに家庭用蓄電池販売の拡大を狙う - BigGo ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yT0tXTXdzSXBZaDdwcDRTSFdabzRJV2FTUFFkdU5SekNXV0J6QzZOMEhrc0dPT29meURjbi15SjZONF80ZkhKWlhDZTNOMHhBRW5aVWVRQ3kxZ1FDSjRQTHoyOHk1THBUM29xWkVxLUVBUG5T?oc=5",
-        "published": "Tue, 29 Dec 2026 14:35:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1yT0tXTXdzSXBZaDdwcDRTSFdabzRJV2FTUFFkdU5SekNXV0J6QzZOMEhrc0dPT29meURjbi15SjZONF80ZkhKWlhDZTNOMHhBRW5aVWVRQ3kxZ1FDSjRQTHoyOHk1THBUM29xWkVxLUVBUG5T?oc=5\" target=\"_blank\">米Zeo Energy、連邦エネルギー制度改革をテコに家庭用蓄電池販売の拡大を狙う</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+        "id": 954097,
+        "title": "系統用蓄電池の接続検討と保証金10％、空押さえ対策で変わる参入条件 - Reinforz",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVUTZuWmI5MC1HMTdrMGhqRDZGSFkyQ2M2STcyaGt0U0U0NHJyMUtyTWlmUWtEenRNd0tNT1BrNnFIZy1yNzJHRHdBaVZRbXB4?oc=5",
+        "published": "Thu, 31 Dec 2026 12:59:43 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVUTZuWmI5MC1HMTdrMGhqRDZGSFkyQ2M2STcyaGt0U0U0NHJyMUtyTWlmUWtEenRNd0tNT1BrNnFIZy1yNzJHRHdBaVZRbXB4?oc=5\" target=\"_blank\">系統用蓄電池の接続検討と保証金10％、空押さえ対策で変わる参入条件</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reinforz</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "市場動向",
-        "reason": "米国の政策動向と家庭用蓄電池市場の動向。",
-        "score": 70,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "米連邦エネルギー制度改革を追い風とした家庭用蓄電池の市場浸透戦略",
-        "分散型エネルギーリソース（DER）としての家庭用蓄電池の価値最大化",
-        "規制緩和によるグリッド安定化と消費者側のコスト削減の両立"
-      ],
-      "insight": "Zeo Energyの動きは、単なるハード販売からVPP（仮想発電所）市場への参入へのシフトを意味する。米国のFERC指令等による市場開放は、蓄電池を単なるバックアップ電源から、周波数調整やピークシフトによる収益源へ変貌させた。今後は、ソフトウェアによる制御技術の優劣が、勝ち組を決める最大の差別化要因となるだろう。"
-    }
-  },
-  {
-    "topic_name": "熊本県のPPA事業者選定",
-    "article_ids": [
-      230329
-    ],
-    "articles": [
-      {
-        "id": 230329,
-        "title": "熊本県の県有2施設を対象とした太陽光発電・蓄電池導入に係るPPA事業者に選定 - Infoseek",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UTFdPUDllQWlyZ1RkTUZpaVFGZEVGdFhaancyODYyZTBYNVRVby1odEJ5TmlLT1dEb2FzcGkwUGw3QTliWXB3OUcwc0U2N0otUTlYcHdtOWRNbzFQV2pWZVlrdHFEQm9QSTNrOVF4MGJTdw?oc=5",
-        "published": "Tue, 29 Dec 2026 12:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9UTFdPUDllQWlyZ1RkTUZpaVFGZEVGdFhaancyODYyZTBYNVRVby1odEJ5TmlLT1dEb2FzcGkwUGw3QTliWXB3OUcwc0U2N0otUTlYcHdtOWRNbzFQV2pWZVlrdHFEQm9QSTNrOVF4MGJTdw?oc=5\" target=\"_blank\">熊本県の県有2施設を対象とした太陽光発電・蓄電池導入に係るPPA事業者に選定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "行政・PPA",
-        "reason": "自治体とのPPA導入案件は実需の好例。",
-        "score": 65,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "熊本県による県有施設へのPPA（電力販売契約）モデルの導入推進",
-        "太陽光発電と蓄電池を組み合わせたレジリエンス強化型パッケージ",
-        "公共施設を通じた地域マイクログリッドの基盤形成と再エネ普及"
-      ],
-      "insight": "本件は単なる再エネ導入ではなく、蓄電池を併設することでBCP対策と系統安定化を両立させる『賢い公有地活用』の好例です。自治体が自ら需要家としてPPAを先導することは、地域内の再エネ地産地消モデルを加速させます。今後は、導入後の運用データを用いたVPP（仮想発電所）への展開が、真の評価軸となるでしょう。"
-    }
-  },
-  {
-    "topic_name": "ベトナムの電力輸入拡大と送電線整備",
-    "article_ids": [
-      268871
-    ],
-    "articles": [
-      {
-        "id": 268871,
-        "title": "ベトナム副首相、2027年にラオス・中国から北部への電力輸入拡大へ 送電線整備を指示 - https://access-online.net/",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOenNvblhmblZrWWtDaE1RNk53ay1XLTZCRjdFTEdmTmtlM2czT3g5XzZybm5HSE9uMnhzdklubVh5dWs1U053S3ppU0lOWGpyZnlZbXRvLWwtUG9Fd0cwYVljRmpNNnQwTGRLS1FWX3dianliUHB3NHVoUk9IU1dwdQ?oc=5",
-        "published": "Tue, 29 Dec 2026 09:19:01 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOenNvblhmblZrWWtDaE1RNk53ay1XLTZCRjdFTEdmTmtlM2czT3g5XzZybm5HSE9uMnhzdklubVh5dWs1U053S3ppU0lOWGpyZnlZbXRvLWwtUG9Fd0cwYVljRmpNNnQwTGRLS1FWX3dianliUHB3NHVoUk9IU1dwdQ?oc=5\" target=\"_blank\">ベトナム副首相、2027年にラオス・中国から北部への電力輸入拡大へ 送電線整備を指示</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://access-online.net/</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "エネルギーインフラ",
-        "reason": "国家間の送電網拡大に関する重要ニュース。",
-        "score": 70,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "第8次電力開発計画の電源開発進捗が5%と極めて低調であり、特にLNG火力発電の遅延が深刻なボトルネックとなっている",
-        "エネルギー安全保障の緊急対応として、2027年を目途にラオス・中国からの電力輸入ルートを強化する送電網の緊急整備を指示",
-        "BESS（蓄電池）導入、原子力発電所の再検討、屋上太陽光の支援策など、電源ポートフォリオの多角化と法整備を急加速"
-      ],
-      "insight": "ベトナムは慢性的な電力不足を回避するため、国内の遅々とした電源開発を待たず、近隣諸国からの電力輸入による『送電網の国際連系』へ舵を切りました。特にLNG火力の停滞は投資リスクの顕在化を意味し、今後はBESSの制度化や原子力再考を通じた、より現実的かつ多層的な電力ポートフォリオ構築へと政策の重心が急速に移行すると分析します。"
-    }
-  },
-  {
-    "topic_name": "デジタルグリッド株式会社の柏井町蓄電所受電開始",
-    "article_ids": [
-      156125
-    ],
-    "articles": [
-      {
-        "id": 156125,
-        "title": "デジタルグリッドの柏井町蓄電所が受電開始：時事ドットコム - 時事ドットコム",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNR0RqMVpYV1c2bW9pLVI4Z0E4QkZrbG9sMHBlVWxPcHdZamhlZER4N1FMQWxjbjc1ejVEVmJzelRyZmdSVFh4aUI4d25IckhHRnlQb0M5WEJfVzdJLVI5Ny1XOF9yckxDbG00?oc=5",
-        "published": "Mon, 28 Dec 2026 22:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBNR0RqMVpYV1c2bW9pLVI4Z0E4QkZrbG9sMHBlVWxPcHdZamhlZER4N1FMQWxjbjc1ejVEVmJzelRyZmdSVFh4aUI4d25IckhHRnlQb0M5WEJfVzdJLVI5Ny1XOF9yckxDbG00?oc=5\" target=\"_blank\">デジタルグリッドの柏井町蓄電所が受電開始：時事ドットコム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "蓄電所稼働",
-        "reason": "新規系統用蓄電所の受電開始。",
-        "score": 70,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "デジタルグリッド社のグループ保有系統用蓄電所が千葉で受電開始",
-        "アグリゲーション受託300MWに加え、自社保有アセットの積上げを強化",
-        "運用・保有・取引プラットフォームの3軸で市場シェア拡大を狙う戦略"
-      ],
-      "insight": "単なる蓄電所開発に留まらず、金融市場で培ったアルゴリズム運用と「Battery Bridge」による市場流動性確保を組み合わせる点に同社の真骨頂がある。系統用蓄電池の収益化は需給調整市場や卸市場のボラティリティに依存するが、同社は300MW規模の運用知見を武器に、アセットオーナーと取引市場双方のハブとなる『蓄電プラットフォーマー』の地位を確固たるものにしようとしている。"
-    }
-  },
-  {
-    "topic_name": "ベトナムの家庭用太陽光発電支援政策",
-    "article_ids": [
-      491021
-    ],
-    "articles": [
-      {
-        "id": 491021,
-        "title": "2027年1月までに、太陽光発電システムを設置する家庭を支援する政策を早急に策定する。 - Vietnam.vn",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWxDRGx3eU13X2tNZTZBYTdrYVZ6eUdZYS0yLUJVTDdHYTNHTnZuNV9KYjBsWFk0Q1R5TTR6VENOWGtCTUp6eGR5Y3B2M2ZCbWRoeGxBYVRpYlVlaHlBckhfaWZTbFNibldVSTRCZVRiaklyMEstQ01fN3JkOGdqSHhSODlaX002RVU1SDA2VmV1TDdlb1Y4VWIxSFNxY3JxZm1IYnJuakxHN3J5NDZwZHFYV19jVlkwNG8zTENB?oc=5",
-        "published": "Tue, 29 Dec 2026 05:23:16 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxORWxDRGx3eU13X2tNZTZBYTdrYVZ6eUdZYS0yLUJVTDdHYTNHTnZuNV9KYjBsWFk0Q1R5TTR6VENOWGtCTUp6eGR5Y3B2M2ZCbWRoeGxBYVRpYlVlaHlBckhfaWZTbFNibldVSTRCZVRiaklyMEstQ01fN3JkOGdqSHhSODlaX002RVU1SDA2VmV1TDdlb1Y4VWIxSFNxY3JxZm1IYnJuakxHN3J5NDZwZHFYV19jVlkwNG8zTENB?oc=5\" target=\"_blank\">2027年1月までに、太陽光発電システムを設置する家庭を支援する政策を早急に策定する。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "制度改正",
-        "reason": "家庭用蓄電池導入支援の政策策定。",
-        "score": 80,
-        "is_highly_important": true
-      }
-    ],
-    "is_grouped": false,
-    "analysis": {
-      "summary_points": [
-        "2027年1月を期限とした家庭用太陽光発電への直接支援策と資金配分の明確化",
-        "エネルギー安全保障の切り札としてBESS（蓄電システム）政策の早期策定を指示",
-        "PDP8（第8次電力開発計画）の修正と原子力の再検討、および隣国からの輸入増強による逼迫回避"
-      ],
-      "insight": "ベトナムは急速な工業化に伴う電力需給の逼迫を、分散型電源の自立化とBESS導入によるグリッド安定化の両輪で解決する方針を鮮明にした。特に家庭用太陽光への直接支援は、EVNの送電負荷を軽減しつつ、FIT偏重からの脱却を図る意図がある。今後は蓄電池規制の具体化が、現地での日本メーカーの参入余地を左右する決定的なトリガーとなる。"
-    }
-  },
-  {
-    "topic_name": "2027年度電力容量拠出金の仮請求額",
-    "article_ids": [
-      231129
-    ],
-    "articles": [
-      {
-        "id": 231129,
-        "title": "容量拠出金の仮請求額、2027年度分は約1兆4,606億円 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Id1JDSXZCS2RrcUdzUzFtTHBRMzU2WXRybjA2UWhpWVVQQjRxMVhGbTgyWnEwc2RsTmJNWWpyVXB6ZHhXT1lN?oc=5",
-        "published": "Tue, 29 Dec 2026 13:36:18 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Id1JDSXZCS2RrcUdzUzFtTHBRMzU2WXRybjA2UWhpWVVQQjRxMVhGbTgyWnEwc2RsTmJNWWpyVXB6ZHhXT1lN?oc=5\" target=\"_blank\">容量拠出金の仮請求額、2027年度分は約1兆4,606億円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-        "site_name": "Googleニュース",
-        "source_type": "rss",
-        "primary_category": "制度改正",
-        "reason": "容量拠出金という制度コストの推移。",
+        "primary_category": "Market Trends",
+        "reason": "系統用蓄電池の参入規制変更に関する重要な制度動向。",
         "score": 85,
         "is_highly_important": true
       }
@@ -216,29 +66,29 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "2027年度の容量拠出金は1兆4,606億円と前年度比約1.6倍に急騰",
-        "kWあたりの平均価格が5,226円から7,847円へ大幅上昇",
-        "2029年度には総額2兆円超えが確実視される拡大局面"
+        "系統接続検討申し込みにおける保証金10%徴収による「空押さえ」の抑制",
+        "無秩序な枠の確保を排除し、実効性の高いプロジェクトへのリソース集中を促進",
+        "市場参入ハードルが「計画の具体性」重視へとシフト"
       ],
-      "insight": "容量拠出金の急騰は、脱炭素化による火力電源の退役と供給力不足の深刻化を象徴しています。kW単価上昇は、市場が逼迫時に向けた高い報酬を求めている証左です。しかし、2029年度の蓄電池申込が僅か1%に留まる現状では、投資誘発による供給力確保が遅れており、電気料金への転嫁が避けられない構造的なインフレ圧力が電力市場を蝕んでいます。"
+      "insight": "今回の制度変更は、系統容量という有限資源に対する投機的確保を封じ、事業化蓋然性の高いプレーヤーを優先させるスクリーニング機能の強化です。これまで「とりあえず枠を押さえる」動きで停滞していた系統活用が、今後は資金力と確実な計画を持つ事業者に淘汰・集約され、蓄電池ビジネスの成熟と収益性の適正化が進む重要な転換点となります。"
     }
   },
   {
-    "topic_name": "パワーGX戦略における系統用蓄電池の充電制限の影響",
+    "topic_name": "需給調整市場における蓄電池の取引実績分析",
     "article_ids": [
-      767171
+      973512
     ],
     "articles": [
       {
-        "id": 767171,
-        "title": "系統用蓄電池の充電制限、BALEENが事業計画への影響を分析 - Dellows News",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02YnJBOUd3M1FISkJQZ0dlUllyTVpKejJQZUIwWk94eDlWLWF5OHk3RDhDcmZabTN5M0wzLTNGQmxWaHV6dGQw?oc=5",
-        "published": "Wed, 30 Dec 2026 01:30:02 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE02YnJBOUd3M1FISkJQZ0dlUllyTVpKejJQZUIwWk94eDlWLWF5OHk3RDhDcmZabTN5M0wzLTNGQmxWaHV6dGQw?oc=5\" target=\"_blank\">系統用蓄電池の充電制限、BALEENが事業計画への影響を分析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "id": 973512,
+        "title": "プレスリリース：BALEEN、需給調整市場の「電源種別の内訳」を公開 複合商品の蓄電池、落札量は83%増・概算約定金額は32%減（PR TIMES） - 毎日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sREVJdDF3MWZCRWZMYVVPcXNIdE1rb3VOOEU1eWFMbmVDNlByTVpQaVBnY0hHR3lYUmRqd0hWc1MtLXNYNG5FUFFYM2s2SnZWMnRtTnVMeWxfOG5EbXVNZ2pNX1Atc3FU?oc=5",
+        "published": "Thu, 31 Dec 2026 02:52:40 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sREVJdDF3MWZCRWZMYVVPcXNIdE1rb3VOOEU1eWFMbmVDNlByTVpQaVBnY0hHR3lYUmRqd0hWc1MtLXNYNG5FUFFYM2s2SnZWMnRtTnVMeWxfOG5EbXVNZ2pNX1Atc3FU?oc=5\" target=\"_blank\">プレスリリース：BALEEN、需給調整市場の「電源種別の内訳」を公開 複合商品の蓄電池、落札量は83%増・概算約定金額は32%減（PR TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "制度・運用",
-        "reason": "系統用蓄電池の運用ルールに関する分析。",
+        "primary_category": "Market Trends",
+        "reason": "需給調整市場における蓄電池取引の実績データ公開。",
         "score": 75,
         "is_highly_important": true
       }
@@ -246,11 +96,41 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "パワーGX戦略により、蓄電池の送電線容量の一部が新規需要へ転用され、充電制限が事業リスクとして浮上した。",
-        "需給調整市場での収益計画に対し、充電機会の喪失や運用不確実性が無視できないインパクトを与える。",
-        "損失補償の範囲や機会損失の測定方法が未定であり、投資回収スキームの不透明感が高まっている。"
+        "需給調整市場の複合商品における蓄電池の落札量が半年間で83%急増し、市場シェアが約2倍に拡大",
+        "一方で加重平均落札価格が63%急落し、売上規模を示す概算約定金額は32%減少する収益の二極化が発生",
+        "パワーGX戦略に伴う「系統事故時の充電制限」という新たな稼働制約が、将来的な事業計画の収支シミュレーションに不可欠な変動要因として浮上"
       ],
-      "insight": "系統用蓄電池が『送電枠を独占する資産』から『系統の需給調整と増強の調整弁』へと役割を強制転換させられる局面です。特に、容量市場の対価以外で収益の柱となる需給調整市場での活動が充電制限で阻害されれば、IRRは大幅に毀損します。制度設計の不透明さは投資家を躊躇させる最大の要因であり、機会損失への明確な価格付けがなければ、長期間の資本投下は困難でしょう。"
+      "insight": "蓄電池の落札量増は市場への浸透を示す一方、単価急落による約定金額の減少は需給調整市場の「コモディティ化」の兆候です。今後、充電制限が導入されれば稼働可能時間が削られ、収益性はさらに圧迫されます。事業者は調整力市場一本足打法から脱却し、卸電力市場での裁定取引や容量市場、そして系統増強を待たずに活用できるバーチャルな送電線解放といった「付加価値の多重化」による収益源の再設計が急務となるでしょう。"
+    }
+  },
+  {
+    "topic_name": "韓国電池、米蓄電池で需要増",
+    "article_ids": [
+      530099
+    ],
+    "articles": [
+      {
+        "id": 530099,
+        "title": "韓国電池、米蓄電池需要に期待　EV向けは苦戦続く - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlVvRHZUTFZNYXBpMmFsYXFhUUl3S2QzZloyNWRENkVieEJvNFJSWlQ5UWJxeEhYR3hSTDloYy16dmRtdXlxWi00bTVjcVpRT2VGSEdFdkZRRk5LdXNUSm5DbHFyekZVMWdGNmNKS1AwWHZPR1d6NFBOWk8xMUEyNGx30gGWAUFVX3lxTFAzQzV0dm9lYi1rWThJZFhxREw2XzAtU29RZEVxNGJOY0ctc2RKTXBVR3RWLTkxSzJiWTRVZFNFaE80STdCVDloYVA4Q2hyeExWdXRSamJBMFNMdGxHdHczdFV3OEZiVEhXVE1Ob0lpODMyUGl2WVYzN002VEs0NlRWaDh5T1h6LWRhM1htbl95OW9tT0Nxdw?oc=5",
+        "published": "Thu, 31 Dec 2026 21:01:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlVvRHZUTFZNYXBpMmFsYXFhUUl3S2QzZloyNWRENkVieEJvNFJSWlQ5UWJxeEhYR3hSTDloYy16dmRtdXlxWi00bTVjcVpRT2VGSEdFdkZRRk5LdXNUSm5DbHFyekZVMWdGNmNKS1AwWHZPR1d6NFBOWk8xMUEyNGx30gGWAUFVX3lxTFAzQzV0dm9lYi1rWThJZFhxREw2XzAtU29RZEVxNGJOY0ctc2RKTXBVR3RWLTkxSzJiWTRVZFNFaE80STdCVDloYVA4Q2hyeExWdXRSamJBMFNMdGxHdHczdFV3OEZiVEhXVE1Ob0lpODMyUGl2WVYzN002VEs0NlRWaDh5T1h6LWRhM1htbl95OW9tT0Nxdw?oc=5\" target=\"_blank\">韓国電池、米蓄電池需要に期待　EV向けは苦戦続く</a>&nbsp;&nbsp;<font",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "Market Trends",
+        "reason": "韓国電池産業の動向分析でありグローバル供給網として重要。",
+        "score": 70,
+        "is_highly_important": true
+      }
+    ],
+    "is_grouped": false,
+    "analysis": {
+      "summary_points": [
+        "米国の電池需要はEVからESSへ転換し、ESS需要がEVを上回る逆転現象が定着",
+        "米国の対中規制により、韓国勢はESS市場で事実上の寡占状態となり供給不足が長期化",
+        "EV市場回復期も低価格LFP主導のため、NCMに固執する韓国勢の収益貢献は限定的"
+      ],
+      "insight": "韓国勢の戦略転換は急務です。米国のESS市場は高付加価値かつ地政学的優位性がある一方、EV向けはLFP普及によりCATL等の中国勢に価格競争力で完敗しています。今後はNCMのコスト競争力強化か、ESS向けリチウム鉄系電池への迅速なポートフォリオシフトが、中長期的な生存を分ける決定打となるでしょう。"
     }
   }
 ]

@@ -1,0 +1,31 @@
+[
+  {
+    "topic_name": "系統用蓄電所の個別施設建設および稼働計画",
+    "article_ids": [
+      171558,
+      612244
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "系統用蓄電池の接続検討と参入条件の変更",
+    "article_ids": [
+      954097
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "需給調整市場における蓄電池の取引実績分析",
+    "article_ids": [
+      973512
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "韓国電池メーカーの米国蓄電池需要動向",
+    "article_ids": [
+      530099
+    ],
+    "is_grouped": false
+  }
+]
