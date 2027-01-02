@@ -1,0 +1,32 @@
+[
+  {
+    "topic_name": "日本蓄電池株式会社による新規蓄電所の設置・受電開始",
+    "article_ids": [
+      7047,
+      170517,
+      762429
+    ],
+    "is_grouped": true
+  },
+  {
+    "topic_name": "ヘキサ・エネルギーサービスによる宮崎県での系統用蓄電事業",
+    "article_ids": [
+      304320
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "コスモエネルギーによる小豆島太陽光発電所への併設型蓄電池導入",
+    "article_ids": [
+      624685
+    ],
+    "is_grouped": false
+  },
+  {
+    "topic_name": "グリーンエナジー＆カンパニーとクラダシによる系統用蓄電池の合弁事業",
+    "article_ids": [
+      21008
+    ],
+    "is_grouped": false
+  }
+]

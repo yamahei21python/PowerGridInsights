@@ -1,94 +1,108 @@
 [
   {
-    "topic_name": "各地で系統用蓄電所の建設本格化",
+    "topic_name": "日本蓄電池の蓄電所展開",
     "article_ids": [
-      171558,
-      612244
+      7047,
+      170517,
+      762429
     ],
     "articles": [
       {
-        "id": 171558,
-        "title": "千歳に系統用蓄電所、27年1月稼働へ 市内で開所式 - 北海道新聞デジタル",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlFPMjNQNllVb2h2VlFGQVJrUmdKbGdDZjVDUnJ0ZUptdkFxOTJfWUhxcjM5UnFwbjV3clhNUlhBYmlYcEFfek0zRnVNcndpTTF0NWlndFl2a01xd0xHQzBPZkdweTdsSFZQbnpqZ1FrOUVxNEZIR0FlNVhwTEZjTGEzVTQ4SU5P?oc=5",
-        "published": "Thu, 31 Dec 2026 14:34:25 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlFPMjNQNllVb2h2VlFGQVJrUmdKbGdDZjVDUnJ0ZUptdkFxOTJfWUhxcjM5UnFwbjV3clhNUlhBYmlYcEFfek0zRnVNcndpTTF0NWlndFl2a01xd0xHQzBPZkdweTdsSFZQbnpqZ1FrOUVxNEZIR0FlNVhwTEZjTGEzVTQ4SU5P?oc=5\" target=\"_blank\">千歳に系統用蓄電所、27年1月稼働へ 市内で開所式</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
+        "id": 7047,
+        "title": "【日本蓄電池株式会社】静岡県富士市にて系統用蓄電施設「NC富士市大渕蓄電所」蓄電池設置開始 - 朝日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUEhYMUZESGdMY1BLanhMVmJaNldla1FoY05kY2FZTEd5R1FFR2VBNHctQVBVem5KLVpheWE3TWZLZWNqd1J6U25Nd050bTM2MXJpeHFaZ0RaVWM?oc=5",
+        "published": "Fri, 01 Jan 2027 09:07:54 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUEhYMUZESGdMY1BLanhMVmJaNldla1FoY05kY2FZTEd5R1FFR2VBNHctQVBVem5KLVpheWE3TWZLZWNqd1J6U25Nd050bTM2MXJpeHFaZ0RaVWM?oc=5\" target=\"_blank\">【日本蓄電池株式会社】静岡県富士市にて系統用蓄電施設「NC富士市大渕蓄電所」蓄電池設置開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "北海道千歳市の系統用蓄電所の稼働開始という地域一次情報。",
-        "score": 80,
+        "primary_category": "系統用蓄電池",
+        "reason": "具体的な系統用蓄電所の設置開始案件であり重要。",
+        "score": 75,
         "is_highly_important": true
       },
       {
-        "id": 612244,
-        "title": "【日本蓄電池株式会社】宮崎県都城市にて系統用蓄電施設「NC都城市大岩田町蓄電所」蓄電池設置開始 - 山口新聞 電子版",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yRDVyNDlTcThfT083NGdZWTd2VDUtc1hmYjh1bXRFTWN4RWNIc3JrN2ZMMnM2X0s3WlAyOFQ1TmtnTTZHRjlJbGlCUHBwbk9sMlVuaGhWRkp2Nzh5Nl9aSjhzQnFnTmJFWG9CM2EzQ3ZZN3lhRFl6Ng?oc=5",
-        "published": "Thu, 31 Dec 2026 08:40:29 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5yRDVyNDlTcThfT083NGdZWTd2VDUtc1hmYjh1bXRFTWN4RWNIc3JrN2ZMMnM2X0s3WlAyOFQ1TmtnTTZHRjlJbGlCUHBwbk9sMlVuaGhWRkp2Nzh5Nl9aSjhzQnFnTmJFWG9CM2EzQ3ZZN3lhRFl6Ng?oc=5\" target=\"_blank\">【日本蓄電池株式会社】宮崎県都城市にて系統用蓄電施設「NC都城市大岩田町蓄電所」蓄電池設置開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山口新聞 電子版</font>",
+        "id": 170517,
+        "title": "日本蓄電池、鹿児島県姶良市の蓄電施設が受電開始 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00SEhhTGVwSUQ4a1JRR0toVUw2YU05UkRuLUtLdEZnalNUZFR5MDlMel9IN1ZBdFcwZjhKZ3pFcmVkc0dhLXJn?oc=5",
+        "published": "Fri, 01 Jan 2027 16:07:36 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE00SEhhTGVwSUQ4a1JRR0toVUw2YU05UkRuLUtLdEZnalNUZFR5MDlMel9IN1ZBdFcwZjhKZ3pFcmVkc0dhLXJn?oc=5\" target=\"_blank\">日本蓄電池、鹿児島県姶良市の蓄電施設が受電開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "宮崎県での系統用蓄電所の建設開始という地域一次情報。",
-        "score": 80,
+        "primary_category": "系統用蓄電池",
+        "reason": "実案件の稼働開始は市場の進展を示す一次情報。",
+        "score": 75,
         "is_highly_important": true
+      },
+      {
+        "id": 762429,
+        "title": "日本蓄電池、奈良県高市郡の蓄電所に系統用蓄電池を設置 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5XLURvT0NLT2lhdXFtZTNuYmp3Nmh2ZHE1TEEtMElKcnRNcVd5OE9VdkNZN3NCOGQ0eGlZVG1UeUV5VmpwNlVJ?oc=5",
+        "published": "Fri, 01 Jan 2027 16:28:30 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5XLURvT0NLT2lhdXFtZTNuYmp3Nmh2ZHE1TEEtMElKcnRNcVd5OE9VdkNZN3NCOGQ0eGlZVG1UeUV5VmpwNlVJ?oc=5\" target=\"_blank\">日本蓄電池、奈良県高市郡の蓄電所に系統用蓄電池を設置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
+        "site_name": "Googleニュース",
+        "source_type": "rss",
+        "primary_category": "系統用蓄電池",
+        "reason": "実案件の設置情報は市場の拡大を示す。",
+        "score": 70,
+        "is_highly_important": false
       }
     ],
     "is_grouped": true,
     "analysis": {
       "summary_points": [
-        "北海道千歳市および宮崎県都城市において、系統用蓄電所の建設・稼働計画が加速している",
-        "再エネ導入拡大に伴う需給調整力の確保が、地域インフラとしての最優先課題となっている",
-        "専門事業者による開発から運営までの一貫したサプライチェーン構築が進展している"
+        "日本蓄電池による短期間での複数拠点（静岡・鹿児島・奈良）同時開発・設置の加速",
+        "CATL製電池とTMEIC製PCSの組み合わせによる標準化された高信頼性システムの構築",
+        "需給調整市場、JEPX、容量市場のマルチ活用による収益最大化モデルの確立"
       ],
-      "insight": "再エネ出力制御が常態化する中、系統用蓄電所の配置は『地産地消・局所調整』のフェーズへ移行した。特に北海道のような再エネ過多エリアと、九州のような系統制約が厳しいエリアでの同時展開は、全国規模でバランシングリソースの最適化が進んでいる証左だ。今後は単なる容量確保ではなく、卸電力市場や容量市場での収益性を考慮した高度な運用アルゴリズムの優劣が、事業者の生存を左右するだろう。"
+      "insight": "同社は地場エンジニアリング企業（鹿栄電設、カンドー等）と連携し、用地選定から系統連系までを一気通貫で手掛ける「開発デベロッパー型」の強みを発揮しています。特筆すべきは、単なる容量確保に留まらず、各市場での収益機会を最大化する標準化されたインフラ設計を全国展開している点です。今後は系統混雑エリアでの運用実績を武器に、インバランス回避等の高度なエネルギー管理技術へどこまで踏み込めるかが、事業競争力の分水嶺となるでしょう。"
     }
   },
   {
-    "topic_name": "系統用蓄電池の参入条件変更",
+    "topic_name": "ヘキサ・エネルギーサービスによる宮崎県での系統用蓄電事業",
     "article_ids": [
-      954097
+      304320
     ],
     "articles": [
       {
-        "id": 954097,
-        "title": "系統用蓄電池の接続検討と保証金10％、空押さえ対策で変わる参入条件 - Reinforz",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVUTZuWmI5MC1HMTdrMGhqRDZGSFkyQ2M2STcyaGt0U0U0NHJyMUtyTWlmUWtEenRNd0tNT1BrNnFIZy1yNzJHRHdBaVZRbXB4?oc=5",
-        "published": "Thu, 31 Dec 2026 12:59:43 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVUTZuWmI5MC1HMTdrMGhqRDZGSFkyQ2M2STcyaGt0U0U0NHJyMUtyTWlmUWtEenRNd0tNT1BrNnFIZy1yNzJHRHdBaVZRbXB4?oc=5\" target=\"_blank\">系統用蓄電池の接続検討と保証金10％、空押さえ対策で変わる参入条件</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reinforz</font>",
+        "id": 304320,
+        "title": "ヘキサ・エネルギーサービス、宮崎県の蓄電所で東京ガスと契約 - Dellows News",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NdmVKWnlBN1BYT1ZHTHJiSTVrZEpPQkE4OTFWZDBXSEhscFVWSnk1RXhEZVl3RU01MW44VGVDRkIzb0F1RmxF?oc=5",
+        "published": "Fri, 01 Jan 2027 00:59:24 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NdmVKWnlBN1BYT1ZHTHJiSTVrZEpPQkE4OTFWZDBXSEhscFVWSnk1RXhEZVl3RU01MW44VGVDRkIzb0F1RmxF?oc=5\" target=\"_blank\">ヘキサ・エネルギーサービス、宮崎県の蓄電所で東京ガスと契約</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "系統用蓄電池の参入規制変更に関する重要な制度動向。",
-        "score": 85,
-        "is_highly_important": true
+        "primary_category": "系統用蓄電池",
+        "reason": "具体的な供給・契約案件であり市場動向として重要。",
+        "score": 70,
+        "is_highly_important": false
       }
     ],
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "系統接続検討申し込みにおける保証金10%徴収による「空押さえ」の抑制",
-        "無秩序な枠の確保を排除し、実効性の高いプロジェクトへのリソース集中を促進",
-        "市場参入ハードルが「計画の具体性」重視へとシフト"
+        "ヘキサ・エネルギーと東京ガスの長期オフテイク契約が福島県に続き宮崎県でも成立",
+        "2030年度稼働予定、出力49.1MW・定格容量202.1MWhの大型蓄電所プロジェクト",
+        "開発・保有をヘキサ、運用権を東京ガスが担う分業モデルの定着"
       ],
-      "insight": "今回の制度変更は、系統容量という有限資源に対する投機的確保を封じ、事業化蓋然性の高いプレーヤーを優先させるスクリーニング機能の強化です。これまで「とりあえず枠を押さえる」動きで停滞していた系統活用が、今後は資金力と確実な計画を持つ事業者に淘汰・集約され、蓄電池ビジネスの成熟と収益性の適正化が進む重要な転換点となります。"
+      "insight": "東京ガスがヘキサのプロジェクト開発能力を確実に取り込み、20年間の長期契約で容量を確保する戦略が鮮明です。4時間強の定格容量を持つ本案件は、卸電力市場での裁定取引のみならず、将来的な容量市場や需給調整市場の価格形成力を意識した戦略的資産。電力小売り大手と独立系デベロッパーの協調関係が、日本の系統用蓄電池市場のデファクトスタンダードになりつつあります。"
     }
   },
   {
-    "topic_name": "需給調整市場における蓄電池の取引実績分析",
+    "topic_name": "コスモエネルギーによる小豆島太陽光発電所への併設型蓄電池導入",
     "article_ids": [
-      973512
+      624685
     ],
     "articles": [
       {
-        "id": 973512,
-        "title": "プレスリリース：BALEEN、需給調整市場の「電源種別の内訳」を公開 複合商品の蓄電池、落札量は83%増・概算約定金額は32%減（PR TIMES） - 毎日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sREVJdDF3MWZCRWZMYVVPcXNIdE1rb3VOOEU1eWFMbmVDNlByTVpQaVBnY0hHR3lYUmRqd0hWc1MtLXNYNG5FUFFYM2s2SnZWMnRtTnVMeWxfOG5EbXVNZ2pNX1Atc3FU?oc=5",
-        "published": "Thu, 31 Dec 2026 02:52:40 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sREVJdDF3MWZCRWZMYVVPcXNIdE1rb3VOOEU1eWFMbmVDNlByTVpQaVBnY0hHR3lYUmRqd0hWc1MtLXNYNG5FUFFYM2s2SnZWMnRtTnVMeWxfOG5EbXVNZ2pNX1Atc3FU?oc=5\" target=\"_blank\">プレスリリース：BALEEN、需給調整市場の「電源種別の内訳」を公開 複合商品の蓄電池、落札量は83%増・概算約定金額は32%減（PR TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+        "id": 624685,
+        "title": "小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTMk5LTlpuQmxuU000RGliTk1FNkwzbURERU5WWHNnVzl0eTY1OFVjYkxBVVdWS2xsekRBY3hielg4S1lmQURYSi1RdGJfUXhyN1RjUFptOEVRUEhYekJWeG00OHZMN0hPSTd0WnNXVQ?oc=5",
+        "published": "Thu, 31 Dec 2026 19:37:21 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBTMk5LTlpuQmxuU000RGliTk1FNkwzbURERU5WWHNnVzl0eTY1OFVjYkxBVVdWS2xsekRBY3hielg4S1lmQURYSi1RdGJfUXhyN1RjUFptOEVRUEhYekJWeG00OHZMN0hPSTd0WnNXVQ?oc=5\" target=\"_blank\">小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "需給調整市場における蓄電池取引の実績データ公開。",
+        "primary_category": "再生可能エネルギー",
+        "reason": "地域単位の再エネ・蓄電池導入案件として情報価値がある。",
         "score": 75,
         "is_highly_important": true
       }
@@ -96,41 +110,41 @@
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "需給調整市場の複合商品における蓄電池の落札量が半年間で83%急増し、市場シェアが約2倍に拡大",
-        "一方で加重平均落札価格が63%急落し、売上規模を示す概算約定金額は32%減少する収益の二極化が発生",
-        "パワーGX戦略に伴う「系統事故時の充電制限」という新たな稼働制約が、将来的な事業計画の収支シミュレーションに不可欠な変動要因として浮上"
+        "コスモエネルギー初の再エネ発電所併設型蓄電池の実証・商用化モデル",
+        "FITからFIPへの切り替えを見据えた卸・需給調整市場でのマルチユース運用",
+        "蓄電池併設による出力制御回避と収益最適化のモデルケース構築"
       ],
-      "insight": "蓄電池の落札量増は市場への浸透を示す一方、単価急落による約定金額の減少は需給調整市場の「コモディティ化」の兆候です。今後、充電制限が導入されれば稼働可能時間が削られ、収益性はさらに圧迫されます。事業者は調整力市場一本足打法から脱却し、卸電力市場での裁定取引や容量市場、そして系統増強を待たずに活用できるバーチャルな送電線解放といった「付加価値の多重化」による収益源の再設計が急務となるでしょう。"
+      "insight": "本件は、単なる蓄電池導入ではなく、FIP移行後の『アグリゲーション収益最大化』を狙う戦略的布石だ。特に需給調整市場への参入は、ボラティリティが高い電力市場での自律的な収益源確保を意味する。小豆島という系統制約が厳しい地域での実績は、今後急増する出力制御対策の有効なソリューションとして他案件へ波及する可能性が高い。"
     }
   },
   {
-    "topic_name": "韓国電池、米蓄電池で需要増",
+    "topic_name": "グリーンエナジー＆カンパニーとクラダシによる系統用蓄電池の合弁事業",
     "article_ids": [
-      530099
+      21008
     ],
     "articles": [
       {
-        "id": 530099,
-        "title": "韓国電池、米蓄電池需要に期待　EV向けは苦戦続く - Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlVvRHZUTFZNYXBpMmFsYXFhUUl3S2QzZloyNWRENkVieEJvNFJSWlQ5UWJxeEhYR3hSTDloYy16dmRtdXlxWi00bTVjcVpRT2VGSEdFdkZRRk5LdXNUSm5DbHFyekZVMWdGNmNKS1AwWHZPR1d6NFBOWk8xMUEyNGx30gGWAUFVX3lxTFAzQzV0dm9lYi1rWThJZFhxREw2XzAtU29RZEVxNGJOY0ctc2RKTXBVR3RWLTkxSzJiWTRVZFNFaE80STdCVDloYVA4Q2hyeExWdXRSamJBMFNMdGxHdHczdFV3OEZiVEhXVE1Ob0lpODMyUGl2WVYzN002VEs0NlRWaDh5T1h6LWRhM1htbl95OW9tT0Nxdw?oc=5",
-        "published": "Thu, 31 Dec 2026 21:01:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlVvRHZUTFZNYXBpMmFsYXFhUUl3S2QzZloyNWRENkVieEJvNFJSWlQ5UWJxeEhYR3hSTDloYy16dmRtdXlxWi00bTVjcVpRT2VGSEdFdkZRRk5LdXNUSm5DbHFyekZVMWdGNmNKS1AwWHZPR1d6NFBOWk8xMUEyNGx30gGWAUFVX3lxTFAzQzV0dm9lYi1rWThJZFhxREw2XzAtU29RZEVxNGJOY0ctc2RKTXBVR3RWLTkxSzJiWTRVZFNFaE80STdCVDloYVA4Q2hyeExWdXRSamJBMFNMdGxHdHczdFV3OEZiVEhXVE1Ob0lpODMyUGl2WVYzN002VEs0NlRWaDh5T1h6LWRhM1htbl95OW9tT0Nxdw?oc=5\" target=\"_blank\">韓国電池、米蓄電池需要に期待　EV向けは苦戦続く</a>&nbsp;&nbsp;<font",
+        "id": 21008,
+        "title": "【再エネ時代の電力インフラ構築へ】グリーンエナジー＆カンパニーとクラダシ、系統用蓄電池の普及に向けた合弁事業の実施に基本合意 - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmFrS3IzdmNudlhyUmdrVUdYRm0xUXJvZFVvWXEzVTRkdlp5bEZQZ3hjVDVVb2V6QzR4TGpVVWdZZmZmQnVMQmQxTG5IQzg0ajlHMlR3cFV4V194dEVEbDJSa3ZRMXpDT2tDblRVM2FRZlpTNG1JaUpCQ1RKZ0N1MmdJOUlnejZxXzZqQnZn?oc=5",
+        "published": "Fri, 01 Jan 2027 16:25:03 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmFrS3IzdmNudlhyUmdrVUdYRm0xUXJvZFVvWXEzVTRkdlp5bEZQZ3hjVDVVb2V6QzR4TGpVVWdZZmZmQnVMQmQxTG5IQzg0ajlHMlR3cFV4V194dEVEbDJSa3ZRMXpDT2tDblRVM2FRZlpTNG1JaUpCQ1RKZ0N1MmdJOUlnejZxXzZqQnZn?oc=5\" target=\"_blank\">【再エネ時代の電力インフラ構築へ】グリーンエナジー＆カンパニーとクラダシ、系統用蓄電池の普及に向けた合弁事業の実施に基本合意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
         "site_name": "Googleニュース",
         "source_type": "rss",
-        "primary_category": "Market Trends",
-        "reason": "韓国電池産業の動向分析でありグローバル供給網として重要。",
-        "score": 70,
+        "primary_category": "系統用蓄電池",
+        "reason": "合弁事業による系統用蓄電池の普及施策として重要。",
+        "score": 80,
         "is_highly_important": true
       }
     ],
     "is_grouped": false,
     "analysis": {
       "summary_points": [
-        "米国の電池需要はEVからESSへ転換し、ESS需要がEVを上回る逆転現象が定着",
-        "米国の対中規制により、韓国勢はESS市場で事実上の寡占状態となり供給不足が長期化",
-        "EV市場回復期も低価格LFP主導のため、NCMに固執する韓国勢の収益貢献は限定的"
+        "グリーンエナジー＆カンパニーとクラダシが50:50の比率で系統用蓄電池事業の合弁を基本合意",
+        "GK-TKスキームを採用し、プロジェクトファイナンスと外部投資家の導入により資本効率を最大化",
+        "2027年度中の5基稼働を皮切りに、再エネインフラ投資の新たなモデル構築を志向"
       ],
-      "insight": "韓国勢の戦略転換は急務です。米国のESS市場は高付加価値かつ地政学的優位性がある一方、EV向けはLFP普及によりCATL等の中国勢に価格競争力で完敗しています。今後はNCMのコスト競争力強化か、ESS向けリチウム鉄系電池への迅速なポートフォリオシフトが、中長期的な生存を分ける決定打となるでしょう。"
+      "insight": "再エネ発電開発の実績を持つ実業家と、ソーシャルビジネスでブランドを築いたクラダシの協業は、蓄電池市場のコモディティ化を見越した「出口戦略」の高度化を意味します。単なる設備投資ではなく、GK-TKスキームを通じた金融商品化により、機関投資家の資金を呼び込む『資産運用型インフラ事業』への進化が、業界の新たな勝ち筋となるでしょう。"
     }
   }
 ]
